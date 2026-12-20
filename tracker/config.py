@@ -1,13 +1,13 @@
 """All tunable settings live here. Edit this file, not the code."""
 
 # ---- Price rules (EUR, purchase price) --------------------------------------
-PRICE_MIN = 210_000          # below this = suspicious, dropped
+PRICE_MIN = 225_000          # below this = suspicious, dropped
 PRICE_MAX = 280_000          # main list
 NEAR_MISS_MAX = 290_000      # near-miss section: PRICE_MAX < price <= this
 
 # ---- Flat rules -------------------------------------------------------------
 ROOMS = (3, 3.5)             # 3-room and 3,5-room flats
-MIN_AREA = 60                # m²
+MIN_AREA = 66                # m²
 MIN_FLOOR = 2                # 2. poschodie and higher (prízemie / zvýšené prízemie = 0)
 # Cellar is shown as a column only, never used to filter.
 STALE_DAYS = 45             # listed this long -> marked "negotiable" on the page
