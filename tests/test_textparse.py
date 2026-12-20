@@ -110,3 +110,40 @@ def test_unavailable():
     assert tp.is_unavailable("PREDANÉ - 3 izbový byt")
     assert not tp.is_unavailable("Predaj 3-izbového bytu")
     assert not tp.is_unavailable("Predám 3 izbový byt")
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("Poschodie: 10. zo 13 v bytovom dome", 13),
+    ("byt na 3. poschodí z 8", 8),
+    ("3. poschodie / 8", 8),
+    ("poschodie: 5/8", 8),
+    ("na treťom poschodí 8-poschodového domu", 8),
+    ("v 12 poschodovom dome", 12),
+    ("v 9-podlažnom dome", 8),
+    ("byt sa nachádza na 3. poschodí z celkovo 8", 8),
+    ("na 16. poschodí zo 17", 17),
+    ("byt na 4. poschodí", None),
+    ("loggia 3 m², pivnica 2 m²", None),
+])
+def test_total_floors(text, expected):
+    assert tp.total_floors(text) == expected
+
+
+@pytest.mark.parametrize("podlazie,floor,expected", [
+    ("11/14 + výťah", 10, 13),   # portal counts ground as 1
+    ("5/8", 5, 8),               # seller used poschodie numbering
+    ("5/8", None, 7),
+    ("prízemie", 0, None),
+])
+def test_structured_total(podlazie, floor, expected):
+    assert tp.structured_total(podlazie, floor) == expected
+
+
+@pytest.mark.parametrize("text,expected", [
+    ("je situovaný na najvyššom 12. poschodí", True),
+    ("byt na poslednom poschodí", True),
+    ("Posledné nadzemné podlažie", True),
+    ("Ďalšie nadzemné podlažie", False),
+])
+def test_top_floor(text, expected):
+    assert tp.is_top_floor(text) == expected

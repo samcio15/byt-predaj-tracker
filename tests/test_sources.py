@@ -48,6 +48,7 @@ def test_medvedova_end_to_end():
     assert (e["district"], e["rooms"], e["floor"], e["balcony"], e["cellar"], e["condition"]) == \
         ("Petržalka", 3, 10, True, True, "renovated")
     assert e["ppm2"] == 3988
+    assert e["floors_total"] == 13      # "Poschodie: 10. zo 13"
 
 
 def test_rules():
