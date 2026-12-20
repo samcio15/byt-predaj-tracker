@@ -55,3 +55,31 @@ def test_matches_split_by_condition():
     assert page_section({"section": "match", "condition": "new"}) == "match_full"
     assert page_section({"section": "match", "condition": "partial"}) == "match_partial"
     assert page_section({"section": "near", "condition": "partial"}) == "near"
+
+
+def test_telegram_failure_does_not_crash(monkeypatch):
+    import requests
+    from tracker import notify
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x")
+    monkeypatch.setenv("TELEGRAM_CHAT_ID", "1")
+    monkeypatch.setattr(notify.time, "sleep", lambda s: None)
+    calls = []
+
+    def boom(*a, **k):
+        calls.append(1)
+        raise requests.ConnectionError("Connection reset by peer")
+    monkeypatch.setattr(notify.requests, "post", boom)
+    assert notify.send(["hello"]) is False      # no exception
+    assert len(calls) == 4                      # retried
+
+    class Ok:
+        ok, status_code, text = True, 200, ""
+    seq = iter([requests.ConnectionError("reset"), Ok()])
+
+    def flaky(*a, **k):
+        x = next(seq)
+        if isinstance(x, Exception):
+            raise x
+        return x
+    monkeypatch.setattr(notify.requests, "post", flaky)
+    assert notify.send(["hello"]) is True       # recovered on retry
