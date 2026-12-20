@@ -60,6 +60,13 @@ def evaluate(rec: dict) -> dict:
     elif fl < config.MIN_FLOOR:
         excluded.append("prízemie" if fl == 0 else f"{fl}. poschodie")
 
+    total = tp.total_floors(full) or tp.structured_total(params.get("Podlažie"), fl)
+    if total is None and fl is not None and (
+            tp.is_top_floor(full) or tp.is_top_floor(params.get("Umiestnenie", ""))):
+        total = fl
+    if total is not None and fl is not None and total < fl:
+        total = None  # contradictory, don't show
+
     bal = tp.balcony(full)
     if bal is False:
         excluded.append("no balcony")
@@ -89,6 +96,7 @@ def evaluate(rec: dict) -> dict:
         "price": price,
         "ppm2": round(price / area) if price and area else None,
         "floor": fl,
+        "floors_total": total,
         "balcony": bal,
         "cellar": tp.cellar(full),
         "condition": cond,

@@ -124,6 +124,12 @@ function historyCell(r){
   const pct = (total / first * 100).toFixed(1).replace(".", ",");
   return `<span class="sub ${total > 0 ? "drop" : "rise"}">${total > 0 ? "−" + eur(total) + " (−" + pct + " %)" : "+" + eur(-total)}</span><span class="sub">${steps}</span>`;
 }
+function floorCell(r){
+  if (r.floor == null) return '<span class="unk">?</span>';
+  if (r.floors_total == null) return `${r.floor} / <span class="muted">?</span>`;
+  const top = r.floor === r.floors_total ? '<span class="sub">top floor</span>' : "";
+  return `${r.floor} / ${r.floors_total}${top}`;
+}
 function row(r, sec){
   const days = r.days;
   const w = Math.min(100, days / (STALE * 2) * 100);
@@ -137,7 +143,7 @@ function row(r, sec){
     <td class="num"><span class="eff">${eur(r.price)}</span></td>
     <td class="num">${r.area ?? "?"}</td>
     <td class="num">${eur(r.ppm2)}</td>
-    <td class="num">${r.floor ?? '<span class="unk">?</span>'}</td>
+    <td class="num">${floorCell(r)}</td>
     <td>${yn(r.balcony)}</td>
     <td>${r.cellar === true ? "Yes" : r.cellar === false ? "No" : '<span class="muted">not stated</span>'}</td>
     <td>${cond[r.condition] ?? '<span class="unk">?</span>'}</td>
@@ -146,7 +152,7 @@ function row(r, sec){
     <td>${r.flags.map(f => `<span class="flag">${esc(f)}</span>`).join("")}${notes}</td>
   </tr>`;
 }
-const COLS = [["Listing","title",23],["Price","price",10],["m²","area",6],["€/m²","ppm2",8],["Floor","floor",5],
+const COLS = [["Listing","title",21],["Price","price",10],["m²","area",6],["€/m²","ppm2",8],["Floor","floor",7],
   ["Balcony",null,7],["Cellar",null,8],["Condition",null,9],["Listed / price drops","days",13],["Notes",null,11]];
 
 function table(sec, rows){

@@ -143,6 +143,38 @@ def structured_floor(podlazie: str | None, umiestnenie: str | None) -> tuple[int
     return None, ""
 
 
+def total_floors(text: str) -> int | None:
+    """Number of above-ground floors (poschodia) in the building, from free text:
+    'Poschodie: 10. zo 13', '3. poschodie z 8', 'poschodie: 5/8', '8-poschodový dom'."""
+    t = norm(text)
+    of = r"\s*(?:zo|z|/)\s*(?:celkovo\s+|celkom\s+)?(\d{1,2})\b"
+    for p in (r"poschodie\s*:\s*\d{1,2}\s*\.?" + of,
+              r"\d{1,2}\s*\.\s*poschod\w*" + of,
+              r"\b(\d{1,2})\s*-?\s*poschodov\w*",
+              r"\b(\d{1,2})\s*-?\s*podlazn\w*"):
+        m = re.search(p, t)
+        if m:
+            n = int(m.group(1))
+            if 1 <= n <= 40:
+                return n - 1 if "podlazn" in p else n
+    return None
+
+
+def is_top_floor(text: str) -> bool:
+    """'na najvyššom 12. poschodí', 'posledné poschodie', 'Posledné nadzemné podlažie'."""
+    return re.search(r"(?:najvyss|posledn)\w*\s+(?:\d{1,2}\s*\.\s*)?(?:poschod|nadzemn)", norm(text)) is not None
+
+
+def structured_total(podlazie: str | None, floor: int | None) -> int | None:
+    """Portal field 'Podlažie: 11/14'. The two numbers use the same counting,
+    so the total is shifted the same way the floor was (11 -> 10. poschodie => 14 -> 13)."""
+    m = re.match(r"\s*(-?\d{1,2})\s*/\s*(\d{1,2})", podlazie or "")
+    if not m:
+        return None
+    a, b = int(m.group(1)), int(m.group(2))
+    return b if floor == a else b - 1
+
+
 # --------------------------------------------------------------------------- #
 # Balcony and cellar
 # --------------------------------------------------------------------------- #

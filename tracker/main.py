@@ -82,7 +82,7 @@ def build_rows(state: dict, today: str) -> list[dict]:
         rows.append({
             "section": section, "title": rep["title"], "group": gid,
             "district": e["district"], "rooms": e["rooms"], "area": e["area"], "price": e["price"],
-            "ppm2": e["ppm2"], "floor": e["floor"], "balcony": e["balcony"], "cellar": e["cellar"],
+            "ppm2": e["ppm2"], "floor": e["floor"], "floors_total": e.get("floors_total"), "balcony": e["balcony"], "cellar": e["cellar"],
             "condition": e["condition"], "flags": e["flags"], "unknown": e["unknown"],
             "excluded": e["excluded"], "history": rep["price_history"],
             "drop": (prices[0] - prices[-1]) if len(prices) > 1 else 0,

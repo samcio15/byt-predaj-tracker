@@ -20,7 +20,8 @@ def _row(r: dict) -> str:
     bits = [r.get("district") or "?",
             f"{r['area']:g} m²" if r.get("area") else None,
             f"{eur(r['ppm2'])}/m²" if r.get("ppm2") else None,
-            f"{r['floor']}. posch." if r.get("floor") is not None else None,
+            (f"{r['floor']}/{r['floors_total']} posch." if r.get("floors_total")
+             else f"{r['floor']}. posch.") if r.get("floor") is not None else None,
             "pivnica" if r.get("cellar") else None]
     line = f"<b>{html.escape(eur(r['price']))}</b>  " + html.escape(", ".join(b for b in bits if b))
     url = r["links"][0]["url"]
