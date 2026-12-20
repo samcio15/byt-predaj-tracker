@@ -162,6 +162,7 @@ def run(fetcher, today: str, send_alerts: bool = True) -> dict:
         rec["eval"] = evaluate(rec)
 
     rows = build_rows(state, today)
+    notified_before = list(state.get("notified", []))
     new, drops, new_check = diff_alerts(state, rows, today)
     if send_alerts:
         page = os.getenv("PAGE_URL")
@@ -170,7 +171,10 @@ def run(fetcher, today: str, send_alerts: bool = True) -> dict:
             msgs = notify.build_messages([], [], 0, page, first_run_total=total)
         else:
             msgs = notify.build_messages(new, drops, new_check, page)
-        notify.send(warnings + msgs)
+        if not notify.send(warnings + msgs):
+            # Telegram unreachable: keep these listings un-notified so the next run alerts again.
+            log.error("Some Telegram messages could not be sent; they will be retried next run.")
+            state["notified"] = notified_before
 
     state["runs"] = (state["runs"] + [{"date": today, "cards": len(cards), "complete": complete,
                                        "details": details}])[-60:]

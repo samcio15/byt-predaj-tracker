@@ -4,6 +4,7 @@ from __future__ import annotations
 import html
 import logging
 import os
+import time
 
 import requests
 
@@ -61,16 +62,33 @@ def build_messages(new: list[dict], drops: list[tuple[dict, float]], new_check: 
     return msgs
 
 
-def send(messages: list[str]) -> None:
+def send(messages: list[str], retries: int = 4) -> bool:
+    """Send all messages. Network hiccups are retried; never raises.
+    Returns False if any message could not be delivered."""
     token, chat = os.getenv("TELEGRAM_BOT_TOKEN"), os.getenv("TELEGRAM_CHAT_ID")
     if not token or not chat:
         log.info("Telegram not configured; would send %d message(s):", len(messages))
         for m in messages:
             log.info("\n%s", m)
-        return
+        return True
+    ok = True
     for m in messages:
-        r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data={
-            "chat_id": chat, "text": m, "parse_mode": "HTML",
-            "disable_web_page_preview": "true"}, timeout=20)
+        for attempt in range(1, retries + 1):
+            try:
+                r = requests.post(f"https://api.telegram.org/bot{token}/sendMessage", data={
+                    "chat_id": chat, "text": m, "parse_mode": "HTML",
+                    "disable_web_page_preview": "true"}, timeout=20)
+                if r.ok:
+                    break
+                log.warning("Telegram error %s (attempt %d): %s", r.status_code, attempt, r.text[:300])
+                if 400 <= r.status_code < 500 and r.status_code != 429:
+                    break  # bad request, retrying won't help
+            except requests.RequestException as e:
+                log.warning("Telegram connection problem (attempt %d): %s", attempt, e)
+            time.sleep(5 * attempt)
+        else:
+            ok = False
+            continue
         if not r.ok:
-            log.error("Telegram error %s: %s", r.status_code, r.text[:300])
+            ok = False
+    return ok
