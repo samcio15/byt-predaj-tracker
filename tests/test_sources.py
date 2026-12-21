@@ -73,3 +73,28 @@ def test_rules():
     # Price on request -> needs check
     e = evaluate({**base, "price": None, "price_on_request": True})
     assert e["status"] == "check" and "price (on request)" in e["unknown"]
+
+
+def test_live_html_with_react_comments():
+    """Live pages split labels with <!-- -->; the saved test pages don't (JujMbuD4S08, Dec 2026)."""
+    d = n.parse_detail(read("live_detail_snippet.html"))
+    assert d["params"]["Podlažie"] == "8/12 + výťah"
+    assert d["params"]["Plocha bytu"] == "74 m²"
+    assert d["detail_price"] == 234900
+    rec = {**d, "source": "nehnutelnosti", "title": "Svetlý 3-izbový byt s loggiou a pivnicou",
+           "room_line": "3 izbový byt", "area": 74, "price": 234900}
+    e = evaluate(rec)
+    assert (e["floor"], e["floors_total"], e["balcony"], e["cellar"]) == (7, 11, True, True)
+    assert e["status"] == "match"
+
+
+def test_unknown_floor_or_balcony_is_not_a_manual_check():
+    base = {"source": "nehnutelnosti", "title": "3-izbový byt", "room_line": "3 izbový byt",
+            "location": "Exnárova, Bratislava-Ružinov, okres Bratislava II", "area": 75,
+            "price": 250000, "structured_condition": "Kompletná rekonštrukcia", "detail_text": "Pekný byt."}
+    e = evaluate(base)
+    assert e["status"] == "match"
+    assert e["floor"] is None and e["balcony"] is None
+    assert "floor not stated" in e["flags"] and "balcony not mentioned" in e["flags"]
+    # A floor that IS stated and too low still excludes
+    assert evaluate({**base, "detail_text": "Byt na 1. poschodí."})["status"] == "excluded"
