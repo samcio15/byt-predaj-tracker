@@ -8,7 +8,7 @@ from __future__ import annotations
 import logging
 import re
 
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Comment
 
 from .. import config
 from ..fetch import dump_debug
@@ -16,10 +16,35 @@ from ..textparse import area_line, norm, price_line
 
 log = logging.getLogger(__name__)
 SOURCE = "nehnutelnosti"
+# Bump when detail parsing changes, so stored listings get their detail page re-read once.
+PARSER_VERSION = 2
 _DETAIL_RE = re.compile(r"/detail/([A-Za-z0-9_-]{6,})/")
 _CONDITIONS = ("Kompletná rekonštrukcia", "Čiastočná rekonštrukcia", "Novostavba",
                "Pôvodný stav", "Vo výstavbe")
 _BADGES = {"PREMIUM", "TOP", "NOVÉ", "NOVINKA", "Info v RK"}
+
+
+def _soup(html: str) -> BeautifulSoup:
+    """Parse and join text the site splits with React comments:
+    'Podlažie<!-- -->: ' must read as 'Podlažie: ', not 'Podlažie' + ':'."""
+    soup = BeautifulSoup(html, "lxml")
+    for c in soup.find_all(string=lambda x: isinstance(x, Comment)):
+        c.extract()
+    soup.smooth()
+    return soup
+
+
+def _lines(soup: BeautifulSoup) -> list[str]:
+    out = []
+    for ln in soup.get_text("\n", strip=True).split("\n"):
+        ln = ln.strip()
+        if not ln:
+            continue
+        if out and ln.startswith(":"):          # stray colon on its own line
+            out[-1] = out[-1] + ln
+        else:
+            out.append(ln)
+    return out
 
 
 def _location(lines: list[str]) -> str:
@@ -44,7 +69,7 @@ def _card_facts(lines: list[str]) -> dict:
 
 
 def parse_list(html: str, category: int | None = None) -> list[dict]:
-    soup = BeautifulSoup(html, "lxml")
+    soup = _soup(html)
     out, seen = [], set()
     for a in soup.find_all("a", href=True):
         href = a["href"]
@@ -64,7 +89,7 @@ def parse_list(html: str, category: int | None = None) -> list[dict]:
             if others:
                 break
             node = node.parent
-        lines = [ln.strip() for ln in node.get_text("\n", strip=True).split("\n") if ln.strip()]
+        lines = _lines(node)
         title = next((ln for ln in lines if ln not in _BADGES and len(ln) > 15), "")
         url = href if href.startswith("http") else "https://www.nehnutelnosti.sk" + href
         out.append({
@@ -102,10 +127,11 @@ def _params(lines: list[str]) -> dict[str, str]:
 
 
 def parse_detail(html: str) -> dict:
-    soup = BeautifulSoup(html, "lxml")
+    soup = _soup(html)
     for t in soup(["script", "style", "svg", "noscript"]):
         t.decompose()
-    lines = [ln.strip() for ln in soup.get_text("\n", strip=True).split("\n") if ln.strip()]
+    soup.smooth()
+    lines = _lines(soup)
     text = "\n".join(lines)
 
     desc = ""
