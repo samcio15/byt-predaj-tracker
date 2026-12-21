@@ -135,14 +135,14 @@ def run(fetcher, today: str, send_alerts: bool = True) -> dict:
             continue
         rec = dict(card)
         need_detail = (old is None or not old.get("detail_text")
-                       or old.get("parser_version") != config.PARSER_VERSION)
+                       or old.get("parser_version") != source.PARSER_VERSION)
         if need_detail:
             html = fetcher.get(card["url"])
             details += 1
             if html:
                 d = source.parse_detail(html)
                 rec.update({k: v for k, v in d.items() if v not in (None, "", {})})
-                rec["parser_version"] = config.PARSER_VERSION
+                rec["parser_version"] = source.PARSER_VERSION
         else:
             for k in ("detail_text", "params", "is_agency", "structured_condition", "inactive",
                       "detail_price", "parser_version"):

@@ -56,7 +56,8 @@ def evaluate(rec: dict) -> dict:
         fl, note2 = tp.structured_floor(params.get("Podlažie"), params.get("Umiestnenie"))
         note = note or note2
     if fl is None:
-        unknown.append("floor" + (f" ({note})" if note else ""))
+        # Not a reason for a manual check: shown as "?" and noted.
+        flags.append("floor not stated" + (f" ({note})" if note else ""))
     elif fl < config.MIN_FLOOR:
         excluded.append("prízemie" if fl == 0 else f"{fl}. poschodie")
 
@@ -71,7 +72,7 @@ def evaluate(rec: dict) -> dict:
     if bal is False:
         excluded.append("no balcony")
     elif bal is None:
-        unknown.append("balcony")
+        flags.append("balcony not mentioned")
 
     cond = tp.condition(full, rec.get("structured_condition"))
     if cond == "original":
