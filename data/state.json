@@ -124,7 +124,7 @@
    ],
    "group": "nehnutelnosti:Ju9yJj3QrRx",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -290,7 +290,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuYnD0kuTOw",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -1044,7 +1044,7 @@
     ]
    ],
    "group": "nehnutelnosti:JupbFkGjGM2",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -1163,7 +1163,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuzdDdIbS1q",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -1275,7 +1275,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jus1jeo-xsm",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -1341,7 +1341,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju-oniipsae",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null,
@@ -1461,7 +1461,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juz40VNgh6L",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -1623,7 +1623,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju-D6Afpg9N",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -1685,7 +1685,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuO9KqdNI2s",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -1747,7 +1747,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju0RuOsqtVO",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -2129,7 +2129,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuQjbssXUj5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -2188,7 +2188,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuBDfR4QSJI",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -2247,7 +2247,7 @@
     ]
    ],
    "group": "nehnutelnosti:JurHmWxCW5J",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -2358,7 +2358,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuGBN4k3OKK",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -2417,7 +2417,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuBxGV8beYc",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -2479,7 +2479,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuvdlBfHFl7",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -2638,7 +2638,7 @@
    ],
    "group": "nehnutelnosti:JuSC5OC20Mx",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -2809,7 +2809,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju1RTsYVUhr",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -2981,7 +2981,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuDGUTVabCr",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -3413,9 +3413,9 @@
    ],
    "group": "nehnutelnosti:Ju6nDKTGQ5w",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JusxZPxhVmj": {
    "id": "nehnutelnosti:JusxZPxhVmj",
@@ -3584,15 +3584,24 @@
    "area": 61.79,
    "room_line": "3 izbový byt",
    "price_on_request": false,
-   "detail_text": ": 62 m²\nPonúkam na predaj 3izbový byt o výmere 61,79m2 na Súhvezdnej 8.  Je situovaný na I . poschodí – II.nadzemnom podlaží 4-poschodového bytového domu.  Pozostáva z troch izieb, kuchyne, predsiene, kúpelňe a WC. Súčasťou bytu je aj pivničná kobka umiestnená v suteréne obytného domu a benefitom je balkón o výmere 1,8m2. V izbách sú drevené parkety a v ďaľších miestnostiach keramická dlažba. Vykurovanie je riešené radiátormi. Okná a balkónové dvere sú plastové s hliníkovými žalúziami , vchodové dvere sú bezpečnostné, protipožiarne. V r. 2019 boli v bytovom dome menené stúpačky, v r. 2013 rekonštruovaná strecha.\nByt je vhodný na rekonštrukciu podľa vlastných predstáv.",
+   "detail_text": "Plocha bytu: 62 m²\nPodlažie: 2/5\nRok výstavby: 1967\nEnergetický certifikát: nie je\nVýhľad: Mesto\nPlocha balkóna: 1,8 m²\nPlocha pivnice: 2,1 m²\nRok kolaudácie: 1967\nUmiestnenie: Zvýšené prízemie\nVlastníctvo: Osobné\nPonúkam na predaj 3izbový byt o výmere 61,79m2 na Súhvezdnej 8.  Je situovaný na I . poschodí – II.nadzemnom podlaží 4-poschodového bytového domu.  Pozostáva z troch izieb, kuchyne, predsiene, kúpelňe a WC. Súčasťou bytu je aj pivničná kobka umiestnená v suteréne obytného domu a benefitom je balkón o výmere 1,8m2. V izbách sú drevené parkety a v ďaľších miestnostiach keramická dlažba. Vykurovanie je riešené radiátormi. Okná a balkónové dvere sú plastové s hliníkovými žalúziami , vchodové dvere sú bezpečnostné, protipožiarne. V r. 2019 boli v bytovom dome menené stúpačky, v r. 2013 rekonštruovaná strecha.\nByt je vhodný na rekonštrukciu podľa vlastných predstáv.",
    "params": {
-    "": "62 m²"
+    "Plocha bytu": "62 m²",
+    "Podlažie": "2/5",
+    "Rok výstavby": "1967",
+    "Energetický certifikát": "nie je",
+    "Výhľad": "Mesto",
+    "Plocha balkóna": "1,8 m²",
+    "Plocha pivnice": "2,1 m²",
+    "Rok kolaudácie": "1967",
+    "Umiestnenie": "Zvýšené prízemie",
+    "Vlastníctvo": "Osobné"
    },
    "structured_condition": "Pôvodný stav",
-   "detail_price": 259000.0,
+   "detail_price": 249900.0,
    "is_agency": true,
    "inactive": false,
-   "parser_version": 1,
+   "parser_version": 2,
    "eval": {
     "status": "excluded",
     "district": "Ružinov",
@@ -3613,7 +3622,7 @@
     "unknown": [],
     "flags": []
    },
-   "fp": "5792f4a619fc3c60",
+   "fp": "d3cf1f3b5c340fc4",
    "first_seen": "2026-10-25",
    "price_history": [
     [
@@ -3626,10 +3635,10 @@
     ]
    ],
    "group": "nehnutelnosti:JuQ1m0nf6TO",
-   "last_seen": "2026-12-03",
-   "missed_runs": 2,
-   "active": false,
-   "removed_on": "2026-12-16"
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
   },
   "nehnutelnosti:JunRIZlyLNB": {
    "id": "nehnutelnosti:JunRIZlyLNB",
@@ -3858,7 +3867,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju653uLU2ZO",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -3928,7 +3937,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jul3pETFWzR",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -3999,15 +4008,24 @@
    "area": 68.0,
    "room_line": "3 izbový byt",
    "price_on_request": false,
-   "detail_text": ": 68 m²\nPonúkame Vám na predaj 3 izb. byt s loggiou v mestskej časti BA Rača, na ulici Žarnovická.\nByt má výmeru cca 63,8 m2 + loggia 2,76 m2 + latková pivnica 1,5 m2. Byt sa nachádza na 13 poschodí z 14, v oddelenej časti s uzamykateľnými dverami, spolu s ďalšími 5 bytmi.\nByt je orientovaný na východ. Panelový bytový dom je zateplený, prebehla výmena stúpačiek, rekonštrukcia vchodu ( spoločné priestory sú monitorované kamerovým systémom ) a 2. výťahmi (nákladný aj osobný ).\nV byte prebehla kvalitná REKONŠTRUKCIA:\n- sádrokartónové stropy so zabudovaným bodovým LED osvetlením na chodbe, WC a v kúpeľni\n- nová vodoinštalácia i odpad, v kúpeľni dlažba a obklad v nadčasovom drevodekore + biela mat, výhodou vaňa 170cm a praktický sprchový kút a termostatický sprchový set\n- samostatné WC podomietkové\n- v celom byte je nová elektroinštalácia s novom poistkovou skriňou, zásuvky a vypínače nemeckej značky Schneider electric\n- plastové okná s novými žalúziami a sieťkami proti hmyzu\n- nové plné interiérové dvere s obložkovými zárubňami\n- 10-bodové certifikované bezpečnostné vchodové dvere zn. Assa Abloy -Sherlock\n- nové plávajúce podlahy o hrábke 8 mm\n-  kuchynská linka na mieru (kvalitný laminát i prac. doska zn. Egger) so vstavanými spotrebičmi zn. Whirpool a Gorenje (teplovzdušná elektrická rúra, sklokeramická varná doska, mikrovlnná rúra, chladnička s mrazničkou, umývačka riadu a vstavaný digestor), multifunkčný drez o šírke 80 cm s flexibilnou termostatickou batériou a sprškou s displejom a ukazovateľom teploty vody\n- kvalitná nová stierka v celom byte Baumit, v obývačke klimatizácia, vymaľovaný Primalex Plus\nNízke mesačné náklady - len 148 Eur vrátane fondu opráv/ 1 osobu\nÚstredné vyregulované kúrenie. Alikvotná časť pozemku odkúpená do OV. List vlastníctva bez tiarch.\nByt je kúpou voľný.\nCena 284 900 €\nPROVÍZIA PRE RK: +3.000,- EUR PROVÍZIA ZAHŔŇA: KOMPLETNÝ PORADENSKÝ SERVIS KOMPLETNÝ PRÁVNY SERVIS NOTÁRSKE POPLATKY KATASTRÁLNE SPRÁVNE POPLATKY MOŽNOSŤ AUTORIZÁCIE ZMLÚV ADVOKÁTOM (podľa sadzobníka advokáta)\nV prípade záujmu kontaktujte tel. číslo:\n...\n/ email:\n...",
+   "detail_text": "Plocha bytu: 68 m²\nPodlažie: 13/14 + výťah\nRok výstavby: 1970 - 1989\nEnergetický certifikát: V príprave\nVybavenie: Výťah\nPočet lodžií: 1\nPočet pivníc: 1\nVlastníctvo: Osobné\nVykurovanie: Ústredné\nPrechodová izba: Nie\nPonúkame Vám na predaj 3 izb. byt s loggiou v mestskej časti BA Rača, na ulici Žarnovická.\nByt má výmeru cca 63,8 m2 + loggia 2,76 m2 + latková pivnica 1,5 m2. Byt sa nachádza na 13 poschodí z 14, v oddelenej časti s uzamykateľnými dverami, spolu s ďalšími 5 bytmi.\nByt je orientovaný na východ. Panelový bytový dom je zateplený, prebehla výmena stúpačiek, rekonštrukcia vchodu ( spoločné priestory sú monitorované kamerovým systémom ) a 2. výťahmi (nákladný aj osobný ).\nV byte prebehla kvalitná REKONŠTRUKCIA:\n- sádrokartónové stropy so zabudovaným bodovým LED osvetlením na chodbe, WC a v kúpeľni\n- nová vodoinštalácia i odpad, v kúpeľni dlažba a obklad v nadčasovom drevodekore + biela mat, výhodou vaňa 170cm a praktický sprchový kút a termostatický sprchový set\n- samostatné WC podomietkové\n- v celom byte je nová elektroinštalácia s novom poistkovou skriňou, zásuvky a vypínače nemeckej značky Schneider electric\n- plastové okná s novými žalúziami a sieťkami proti hmyzu\n- nové plné interiérové dvere s obložkovými zárubňami\n- 10-bodové certifikované bezpečnostné vchodové dvere zn. Assa Abloy -Sherlock\n- nové plávajúce podlahy o hrábke 8 mm\n-  kuchynská linka na mieru (kvalitný laminát i prac. doska zn. Egger) so vstavanými spotrebičmi zn. Whirpool a Gorenje (teplovzdušná elektrická rúra, sklokeramická varná doska, mikrovlnná rúra, chladnička s mrazničkou, umývačka riadu a vstavaný digestor), multifunkčný drez o šírke 80 cm s flexibilnou termostatickou batériou a sprškou s displejom a ukazovateľom teploty vody\n- kvalitná nová stierka v celom byte Baumit, v obývačke klimatizácia, vymaľovaný Primalex Plus\nNízke mesačné náklady - len 148 Eur vrátane fondu opráv/ 1 osobu\nÚstredné vyregulované kúrenie. Alikvotná časť pozemku odkúpená do OV. List vlastníctva bez tiarch.\nByt je kúpou voľný.\nCena 267 000 €\nPROVÍZIA PRE RK: +3.000,- EUR PROVÍZIA ZAHŔŇA: KOMPLETNÝ PORADENSKÝ SERVIS KOMPLETNÝ PRÁVNY SERVIS NOTÁRSKE POPLATKY KATASTRÁLNE SPRÁVNE POPLATKY MOŽNOSŤ AUTORIZÁCIE ZMLÚV ADVOKÁTOM (podľa sadzobníka advokáta)\nV prípade záujmu kontaktujte tel. číslo:\n...\n/ email:\n...",
    "params": {
-    "": "68 m²"
+    "Plocha bytu": "68 m²",
+    "Podlažie": "13/14 + výťah",
+    "Rok výstavby": "1970 - 1989",
+    "Energetický certifikát": "V príprave",
+    "Vybavenie": "Výťah",
+    "Počet lodžií": "1",
+    "Počet pivníc": "1",
+    "Vlastníctvo": "Osobné",
+    "Vykurovanie": "Ústredné",
+    "Prechodová izba": "Nie"
    },
    "structured_condition": "Kompletná rekonštrukcia",
-   "detail_price": 284900.0,
+   "detail_price": 267000.0,
    "is_agency": true,
    "inactive": false,
-   "parser_version": 1,
+   "parser_version": 2,
    "eval": {
     "status": "match",
     "district": "Rača",
@@ -4016,7 +4034,7 @@
     "price": 267000.0,
     "ppm2": 3926,
     "floor": 13,
-    "floors_total": null,
+    "floors_total": 14,
     "balcony": true,
     "cellar": true,
     "condition": "renovated",
@@ -4024,7 +4042,7 @@
     "unknown": [],
     "flags": []
    },
-   "fp": "cea19325262dded7",
+   "fp": "9d83a73ec19a1dd0",
    "first_seen": "2026-10-25",
    "price_history": [
     [
@@ -4041,10 +4059,10 @@
     ]
    ],
    "group": "nehnutelnosti:JukfepyzscG",
-   "last_seen": "2026-12-20",
-   "missed_runs": 2,
-   "active": false,
-   "removed_on": "2026-12-24"
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
   },
   "nehnutelnosti:JuBs1UQM3jQ": {
    "id": "nehnutelnosti:JuBs1UQM3jQ",
@@ -4538,7 +4556,7 @@
     ]
    ],
    "group": "nehnutelnosti:JujjdQZB7kl",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -4759,7 +4777,7 @@
     ]
    ],
    "group": "nehnutelnosti:JugKPbm58xc",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -4819,7 +4837,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuUujR4249V",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -4945,7 +4963,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuZJSEqzpXZ7",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -5056,7 +5074,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuvMH-Su4MI",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -5553,7 +5571,7 @@
     ]
    ],
    "group": "nehnutelnosti:JukepEZwOD_",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -5614,7 +5632,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju2Tz9A5pkv",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -5728,7 +5746,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuQgw7mrZXK",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -5790,7 +5808,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juibbf76Pxb",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -6056,7 +6074,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuxVszb2M7a",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -6117,7 +6135,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juh8-iM1YXk",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -6228,7 +6246,7 @@
    ],
    "group": "nehnutelnosti:JudPBACLgEK",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -6340,7 +6358,7 @@
     ]
    ],
    "group": "nehnutelnosti:JutYJVZuryi",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -6407,7 +6425,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju_yAGPDx_Q",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null,
@@ -6479,7 +6497,7 @@
     ]
    ],
    "group": "nehnutelnosti:JujKIgEDe5X",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -6707,7 +6725,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuXNdrYo4cL",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -6769,7 +6787,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuRv-iGmGg3",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -6883,7 +6901,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuFHc7MwDLL",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -6995,7 +7013,7 @@
     ]
    ],
    "group": "nehnutelnosti:JumK3HqrEB_",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -7274,7 +7292,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju_bg7ci-OW",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -7390,7 +7408,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuSF02PZjNY",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -7453,7 +7471,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuSF02PZjNY",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -7669,7 +7687,7 @@
     ]
    ],
    "group": "nehnutelnosti:JutEA65vcub",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -7731,7 +7749,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuAQlhF7omp",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -7846,7 +7864,7 @@
    "url": "https://www.nehnutelnosti.sk/detail/JuVUcmp0qTk/halo-reality-predaj-trojizbovy-byt-bratislava-karlova-ves-jamnickeho",
    "title": "HALO reality - Predaj, trojizbový byt Bratislava Karlova Ves, Jamnického - ZNÍŽENÁ CENA",
    "location": "Bratislava-Karlova Ves, okres Bratislava IV",
-   "card_text": "HALO reality - Predaj, trojizbový byt Bratislava Karlova Ves, Jamnického - ZNÍŽENÁ CENA\nBratislava-Karlova Ves, okres Bratislava IV\n3 izbový byt\n67 m²\nRealitná kancelária HALO reality a Mgr.art. Mária Markus, kontakt: 0905 731 533, nehnuteľnosť s ID: BA-73830:\nPonúkame na predaj priestranný svetlý dispozične výborne riešený 3 izbový byt v Bratislave, mestská časť Karlova Ves na ulici Jamnického. Ulica sa nachádza v tichej rezidenčnej časti, dostatočne vzdialenej od rušných ulíc.\nByt sa nachádza na 11. poschodí v 12 poschodovom bytovom dome. Celková plocha bytu je 69 m2 z toho loggia cca 2 m2 plus pivnica cca 1,8 m2 a spoločná miestnosť pre dva byty na poschodí vedľa bytu. Orientácia je na juhozápad a západ. V byte je zavedený internet UPS. Náklady na bývanie sú 140 eur plus el.a plyn.Vyhodou je bezbarierový vstup až do bytu.\nTento architektonicky dobre premyslený byt sa predáva vyprataný, s kuchynskou linkou a vstavaným nábytkom. / S možnosťou úplného vypratania./\nVizualizácie sú pre inšpiráciu nového majiteľa, ako by sa dal byt prerobiť v moderné mestské bývanie.\nCena je konečná vrátane právneho servisu, katastra a provízie RK.\nPri rýchlom jednaní dohoda o cene možná.\nDISPOZÍCIA:  Oproti vstupu je dispozične najväčšia miestnosť bytu s východom na loggiu, vhodná na obývaciu izbu. Napravo je kúpeľňa a samostatné WC. Oproti je samostatná priestranná kuchyňa. Napravo od kuchyne sú dve miestnosti, vhodné ako spálňa a detská izba alebo pracovňa. Všetky miestnosti sú nepriechodné so samostatným vstupom.\nSTAV NEHNUTEĽNOSTI:  Byt je v pôvodnom stave, prešiel len malými úpravami pred rokmi, euro okna, vstavaný nábytok, kuchynská linka z masívu, stúpačky. Orientácia na dve svetové strany umožňuje dobré prevetranie bytu. Rozmery loggie umožňujú rozmiestnenie vonkajšieho nábytku, pestovanie rastlín, oddych a relax po  práci.\nBYTOVÝ DOM: Bytový dom prešiel rekonštrukciou, fasáda, stúpačky, vstupné a spoločné priestory domu, dva nové výťahy, 1 malý, 1 veľký, vstupná brána, schránky, vnútorné dvere, bezpečnosť zabezpečuje vstup na čip a kamerový systém. Bytový dom má vlastnú kotolňu, čo znižuje náklady na bývanie.\nVÝHODY:  - priestrannosť\n- výborná dispozícia\n- nepriechodné izby so samostatným vstupom\n- veľká samostatná kuchyňa\n- loggia\n- pivnica\n- veľká miestnosť pre dva byty na poschodí\nvedľa bytu\n- detské ihrisko pri dome\n- byt je vyprataný, pripravený na rekonštrukciu\n-- bezbarierový vstup až do bytu\nMESAČNÉ NÁKLADY: 140\nLOKALITA:   - kompletná občianska vybavenosť\n- v pešej dostupnosti potraviny, Billa, Terno, Tesco, MŠ, ZŠ, ihriská reštaurácie,\nlekáreň, obchody, služby\n- výborné prepojenie do mesta MHD\n- v blízkosti lesy Malých Karpát , ideálne na prechádzky, cyklistiku či beh\nNÁZOR MAKLÉRA:  Architektonicky výborne riešený priestranný byt s veľkými možnosťami na prerábku v moderné mestské bývanie. Jeho rozloženie a miestnosti sa samostatným vstupom zabezpečia súkromie pre každého člena rodiny alebo dávajú možnosť na pasívny príjem z prenájmu. Lokalita je ideálna pre ľudí. ktorí chcú mať v blízkosti všetku občiansku a sociálnu vybavenosť, mesto aj prírodu.\n.\nCena za nehnuteľnosť je KONEČNÁ, vrátane provízie, právneho servisu zabezpečeného advokátom, poradenstva, základného správneho poplatku na katastri a hypotekárnych služieb (viac na našej webovej stránke).\nU NÁS MÁTE ISTOTU: --------------------------------------------------------\n- sme JEDNOTKA na SLOVENSKOM REALITNOM TRHU, predávame 1 000 nehnuteľností ročne\n- prvotriedny servis a služby po celom Slovensku, predávali sme už viac ako 70 000 NEHNUTEĽNOSTÍ\n- na našom webe nájdete už viac ako 5500 recenzií aj s fotkami našich spokojných klientov\n- pre vašu bezpečnosť sme nestranná strana pri prevode nehnuteľnosti\n- profesionálne obhliadky s pravidelne preškolovanými profesionálnymi maklérmi\n- už vo väčšine lokalít robíme aj 3D skeny, videoobhliadky a pôdorysy nehnuteľnosti\n- zmluvy garantované právnikom, dohľad nad prevodom nehnuteľnosti podľa zákona\n- poradíme vám ako najlepšie predať/kúpiť nehnuteľnosť\n- bezplatné hypotekárne služby našich partnerov\n- sme členom ZDRUŽENIA REALITNÝCH KANCELÁRIÍ SLOVENSKA - ZRKS\n-----------------------------------------------------------------------------\nNehnuteľnosť predávate/kupujete jeden-dvakrát za život, nechajte to na profesionálov v realitách, ktorým DÔVERUJÚ TISÍCE PREDÁVAJÚCICH PO CELOM SLOVENSKU.\n231 000 €\n3 447,76 €/m²\nHALO reality, s.r.o.\n3 izbový byt Bratislava-Karlova Ves Predaj\n231 000 €\n3 447,76 €/m²",
+   "card_text": "HALO reality - Predaj, trojizbový byt Bratislava Karlova Ves, Jamnického - ZNÍŽENÁ CENA\nBratislava-Karlova Ves, okres Bratislava IV\n3 izbový byt\n67 m²\nRealitná kancelária HALO reality a Mgr.art. Mária Markus, kontakt: 0905 731 533, nehnuteľnosť s ID: BA-73830:\nPonúkame na predaj priestranný svetlý dispozične výborne riešený 3 izbový byt v Bratislave, mestská časť Karlova Ves na ulici Jamnického. Ulica sa nachádza v tichej rezidenčnej časti, dostatočne vzdialenej od rušných ulíc.\nByt sa nachádza na 11. poschodí v 12 poschodovom bytovom dome. Celková plocha bytu je 69 m2 z toho loggia cca 2 m2 plus pivnica cca 1,8 m2 a spoločná miestnosť pre dva byty na poschodí vedľa bytu. Orientácia je na juhozápad a západ. V byte je zavedený internet UPS. Náklady na bývanie sú 140 eur plus el.a plyn.Vyhodou je bezbarierový vstup až do bytu.\nTento architektonicky dobre premyslený byt sa predáva vyprataný, s kuchynskou linkou a vstavaným nábytkom. / S možnosťou úplného vypratania./\nVizualizácie sú pre inšpiráciu nového majiteľa, ako by sa dal byt prerobiť v moderné mestské bývanie.\nCena je konečná vrátane právneho servisu, katastra a provízie RK.\nPri rýchlom jednaní dohoda o cene možná.\nDISPOZÍCIA:  Oproti vstupu je dispozične najväčšia miestnosť bytu s východom na loggiu, vhodná na obývaciu izbu. Napravo je kúpeľňa a samostatné WC. Oproti je samostatná priestranná kuchyňa. Napravo od kuchyne sú dve miestnosti, vhodné ako spálňa a detská izba alebo pracovňa. Všetky miestnosti sú nepriechodné so samostatným vstupom.\nSTAV NEHNUTEĽNOSTI:  Byt je v pôvodnom stave, prešiel len malými úpravami pred rokmi, euro okna, vstavaný nábytok, kuchynská linka z masívu, stúpačky. Orientácia na dve svetové strany umožňuje dobré prevetranie bytu. Rozmery loggie umožňujú rozmiestnenie vonkajšieho nábytku, pestovanie rastlín, oddych a relax po  práci.\nBYTOVÝ DOM: Bytový dom prešiel rekonštrukciou, fasáda, stúpačky, vstupné a spoločné priestory domu, dva nové výťahy, 1 malý, 1 veľký, vstupná brána, schránky, vnútorné dvere, bezpečnosť zabezpečuje vstup na čip a kamerový systém. Bytový dom má vlastnú kotolňu, čo znižuje náklady na bývanie.\nVÝHODY:  - priestrannosť\n- výborná dispozícia\n- nepriechodné izby so samostatným vstupom\n- veľká samostatná kuchyňa\n- loggia\n- pivnica\n- veľká miestnosť pre dva byty na poschodí\nvedľa bytu\n- detské ihrisko pri dome\n- byt je vyprataný, pripravený na rekonštrukciu\n-- bezbarierový vstup až do bytu\nMESAČNÉ NÁKLADY: 140\nLOKALITA:   - kompletná občianska vybavenosť\n- v pešej dostupnosti potraviny, Billa, Terno, Tesco, MŠ, ZŠ, ihriská reštaurácie,\nlekáreň, obchody, služby\n- výborné prepojenie do mesta MHD\n- v blízkosti lesy Malých Karpát , ideálne na prechádzky, cyklistiku či beh\nNÁZOR MAKLÉRA:  Architektonicky výborne riešený priestranný byt s veľkými možnosťami na prerábku v moderné mestské bývanie. Jeho rozloženie a miestnosti sa samostatným vstupom zabezpečia súkromie pre každého člena rodiny alebo dávajú možnosť na pasívny príjem z prenájmu. Lokalita je ideálna pre ľudí. ktorí chcú mať v blízkosti všetku občiansku a sociálnu vybavenosť, mesto aj prírodu.\n.\nCena za nehnuteľnosť je KONEČNÁ, vrátane provízie, právneho servisu zabezpečeného advokátom, poradenstva, základného správneho poplatku na katastri a hypotekárnych služieb (viac na našej webovej stránke).\nU NÁS MÁTE ISTOTU: --------------------------------------------------------\n- sme JEDNOTKA na SLOVENSKOM REALITNOM TRHU, predávame 1 000 nehnuteľností ročne\n- prvotriedny servis a služby po celom Slovensku, predávali sme už viac ako 70 000 NEHNUTEĽNOSTÍ\n- na našom webe nájdete už viac ako 5500 recenzií aj s fotkami našich spokojných klientov\n- pre vašu bezpečnosť sme nestranná strana pri prevode nehnuteľnosti\n- profesionálne obhliadky s pravidelne preškolovanými profesionálnymi maklérmi\n- už vo väčšine lokalít robíme aj 3D skeny, videoobhliadky a pôdorysy nehnuteľnosti\n- zmluvy garantované právnikom, dohľad nad prevodom nehnuteľnosti podľa zákona\n- poradíme vám ako najlepšie predať/kúpiť nehnuteľnosť\n- bezplatné hypotekárne služby našich partnerov\n- sme členom ZDRUŽENIA REALITNÝCH KANCELÁRIÍ SLOVENSKA - ZRKS\n-----------------------------------------------------------------------------\nNehnuteľnosť predávate/kupujete jeden-dvakrát za život, nechajte to na profesionálov v realitách, ktorým DÔVERUJÚ TISÍCE PREDÁVAJÚCICH PO CELOM SLOVENSKU - u nás nájdete viac ako 1 300 aktuálnych ponúk.\n231 000 €\n3 447,76 €/m²\nHALO reality, s.r.o.\n3 izbový byt Bratislava-Karlova Ves Predaj\n231 000 €\n3 447,76 €/m²",
    "category": 3,
    "price": 231000.0,
    "area": 67.0,
@@ -7905,7 +7923,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuVUcmp0qTk",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -8021,7 +8039,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuKKAouovvw",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -8133,7 +8151,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juun_ca5eod",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -8301,7 +8319,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju0QZ8zSuL5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -8473,7 +8491,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju4hKe28oaG",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -8535,7 +8553,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju3AivXrzkA",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -8592,7 +8610,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuyIRkiB_oO",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -8765,7 +8783,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juxd-_efAM7",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -8829,7 +8847,7 @@
     ]
    ],
    "group": "nehnutelnosti:JufAWiJfPkY",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -9838,7 +9856,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuU4PYlqc4h",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -10059,7 +10077,7 @@
    "url": "https://www.nehnutelnosti.sk/detail/JuK6VjsPNi6/3i-byt-po-ciastocnej-rekonstrukcii-s-lodziou-na-ulici-rovniankova",
    "title": "3i byt s lodžiou a pekným výhľadom na ulici Rovniankova",
    "location": "Rovniankova, Bratislava-Petržalka, okres Bratislava V",
-   "card_text": "PREMIUM\n3i byt s lodžiou a pekným výhľadom na ulici Rovniankova\nRovniankova, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n72 m²\n3i BYT | PETRŽALKA | BRATISLAVA\n3 izbový byt na 9. poschodí s lodžiou a pekným výhľadom v Bratislave - Petržalke, na ulici Rovniankova, v časti Zrkadlový Háj, ponúka exkluzívne realitná kancelária KARIN & PARTNERS na PREDAJ\n- výmera bytu 72m2 (z toho lodžia 5m2), 9 poschodie (z 12)\n- čiastočná rekonštrukcia: vymenené okná (rok 2008), murované bytové jadro, bezpečnostné dvere\n- okná z dvoch izieb a kuchyne situované severne, s výhľadom na hrad a TV vežu Kamzík. Obývačka a balkón situované južne. Slnečné izby vďaka veľkým oknám\n- jadro bytu murované, samostatný záchod, izby nepriechodné\n- pivničná kobka s murovanými stenami\n- bytový dom prešiel zateplením, v minulosti menené výťahy (osobný aj nákladný), plastové okná v spoločných priestoroch, kamerový systém, vchodové dvere na čip.\n- voľné parkovanie v okolí bytového domu (nie PAAS)\n- zastávka novej trate električky č.3 vzdialená iba 350m\n- kompletná občianska vybavenosť v pešej dostupnosti, lekáreň, Kaufland, kultúrny dom, kaviarne, servis automobilov, zdravotné stredisko, reštaurácie. Materská škola priamo pri dome. Neďaleko cyklocesta s napojením na Rakúsko, jazero Veľký Draždiak, športová multifunkčná hala\n- mesačné náklady: 190,-€ / 1 osoba + energie\nBYT KÚPOU IHNEĎ VOĽNÝ\nV cene sú zahrnuté služby realitnej kancelárie /zmluvy, kataster, prepis energií/, ako aj provízia za sprostredkovanie predaja.\nMaklér: Milan Polóny, 0903112255, polony@karinpartners.sk\n229 900 €\n3 193,06 €/m²\nKARIN & PARTNERS, s.r.o.\n3 izbový byt Slovensko Predaj\n229 900 €\n3 193,06 €/m²",
+   "card_text": "3i byt s lodžiou a pekným výhľadom na ulici Rovniankova\nRovniankova, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n72 m²\n3i BYT | PETRŽALKA | BRATISLAVA\n3 izbový byt na 9. poschodí s lodžiou a pekným výhľadom v Bratislave - Petržalke, na ulici Rovniankova, v časti Zrkadlový Háj, ponúka exkluzívne realitná kancelária KARIN & PARTNERS na PREDAJ\n- výmera bytu 72m2 (z toho lodžia 5m2), 9 poschodie (z 12)\n- čiastočná rekonštrukcia: vymenené okná (rok 2008), murované bytové jadro, bezpečnostné dvere\n- okná z dvoch izieb a kuchyne situované severne, s výhľadom na hrad a TV vežu Kamzík. Obývačka a balkón situované južne. Slnečné izby vďaka veľkým oknám\n- jadro bytu murované, samostatný záchod, izby nepriechodné\n- pivničná kobka s murovanými stenami\n- bytový dom prešiel zateplením, v minulosti menené výťahy (osobný aj nákladný), plastové okná v spoločných priestoroch, kamerový systém, vchodové dvere na čip.\n- voľné parkovanie v okolí bytového domu (nie PAAS)\n- zastávka novej trate električky č.3 vzdialená iba 350m\n- kompletná občianska vybavenosť v pešej dostupnosti, lekáreň, Kaufland, kultúrny dom, kaviarne, servis automobilov, zdravotné stredisko, reštaurácie. Materská škola priamo pri dome. Neďaleko cyklocesta s napojením na Rakúsko, jazero Veľký Draždiak, športová multifunkčná hala\n- mesačné náklady: 190,-€ / 1 osoba + energie\nBYT KÚPOU IHNEĎ VOĽNÝ\nV cene sú zahrnuté služby realitnej kancelárie /zmluvy, kataster, prepis energií/, ako aj provízia za sprostredkovanie predaja.\nMaklér: Milan Polóny, 0903112255, polony@karinpartners.sk\n229 900 €\n3 193,06 €/m²\nKARIN & PARTNERS, s.r.o.\n3 izbový byt Slovensko Predaj\n229 900 €\n3 193,06 €/m²",
    "category": 3,
    "price": 229900.0,
    "area": 72.0,
@@ -10114,7 +10132,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuK6VjsPNi6",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -10386,7 +10404,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuKuOVAhZd5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -10449,7 +10467,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju9daQgPF26",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -10508,7 +10526,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuwIEIEncDH",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -10668,7 +10686,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuWiHryieh9",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -10885,7 +10903,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuibO4ghdHl",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -10946,9 +10964,9 @@
    ],
    "group": "nehnutelnosti:JuJjqosuOSR",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuJqutj_o1B": {
    "id": "nehnutelnosti:JuJqutj_o1B",
@@ -11057,7 +11075,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju8-q3_5DZ5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -11236,7 +11254,7 @@
     ]
    ],
    "group": "nehnutelnosti:JunPWyqrEn_",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -11305,7 +11323,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jur4qTt4cbW",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null,
@@ -11538,7 +11556,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juea3kjK0Hf",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -11596,7 +11614,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju9kOWRVOCf",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -11709,7 +11727,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jus8uFN8Lym",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -11772,9 +11790,9 @@
    ],
    "group": "nehnutelnosti:Jubd4gYJZZt",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JujvmSdDy4z": {
    "id": "nehnutelnosti:JujvmSdDy4z",
@@ -12087,7 +12105,7 @@
    ],
    "group": "nehnutelnosti:JuLVKzccHnG",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -12363,7 +12381,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuBUrmT5UYI",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -12426,7 +12444,7 @@
     ]
    ],
    "group": "nehnutelnosti:JugnS4-xgWK",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -12866,7 +12884,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju1OcWutTR0",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -13032,7 +13050,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju0iX0eh30M",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -13141,8 +13159,8 @@
     ]
    ],
    "group": "nehnutelnosti:JuyUYkukF3_",
-   "last_seen": "2026-12-21",
-   "missed_runs": 1,
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
    "active": true,
    "removed_on": null
   },
@@ -13254,7 +13272,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuSrvegD_fe",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -13424,7 +13442,7 @@
     ]
    ],
    "group": "nehnutelnosti:Junk39zD8yF",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -13544,7 +13562,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuS8x1TkjZq",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -13767,7 +13785,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuezU2PdKlv",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -14145,7 +14163,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuRrV0cGyT2",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -14736,7 +14754,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuyJ2pTsO2j",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -15391,7 +15409,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuT5sh8-ySu",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -15452,7 +15470,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuaF3qOjB7A",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -16096,7 +16114,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuVBJyAehvk",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -16536,7 +16554,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuDFKY-9RKk",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -17980,9 +17998,9 @@
    ],
    "group": "nehnutelnosti:JurL-PSWAEs",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuAEtHm1ilY": {
    "id": "nehnutelnosti:JuAEtHm1ilY",
@@ -18151,9 +18169,9 @@
    "url": "https://www.nehnutelnosti.sk/detail/JuDyOBDjbI7/tiche-miesto-v-centre-ktore-moze-byt-vasim-novym-domovom",
    "title": "Pod stromček nový domov – útulné bývanie v Ružinove.",
    "location": "Gregorovej, Bratislava-Ružinov, okres Bratislava II",
-   "card_text": "PREMIUM\nPod stromček nový domov – útulné bývanie v Ružinove.\nGregorovej, Bratislava-Ružinov, okres Bratislava II\n3 izbový byt\n67 m²\nPonúkam na predaj svetlý a útulný 3-izbový byt s praktickou dispozíciou a výmerou 67 m², obklopený zeleňou, vo vyhľadávanej lokalite Bratislava – Ružinov, časť Pošeň, na Gregorovej ulici.\nByt sa nachádza v tichej slepej ulici na zvýšenom prízemí štvorpodlažného zatepleného bytového domu. Dom je z oboch strán obklopený zeleňou a parkom, čo vytvára príjemné a pokojné prostredie na bývanie.\nDispozícia a stav bytu\nZrekonštruovaný byt: Byt má vybudované murované jadro, zrekonštruovanú kúpeľňu, samostatné WC a nové stupačky.\nObojstranná orientácia (východ/západ): Okná orientované na dve svetové strany zabezpečujú dostatok denného svetla a dobré priečne vetranie.\nPriestranná predsieň:\nCentrálna vstupná časť umožňuje praktický prístup do všetkých miestností.\nTri samostatné izby a kuchyňa: Dve izby sú orientované do pokojnej predzáhradky pred domom, tretia izba a samostatná kuchyňa smerujú do parku za domom.\nVýhody bytu a okolia\nBezpečnosť: Certifikované bezpečnostné vstupné dvere a plastové okná vybavené vonkajšími bezpečnostnými roletami.\nZateplený bytový dom: Obnovená fasáda a udržiavané spoločné priestory.\n​Šport a relax\nHneď pred bytom máte možnosť cvičiť vonku v prírode, k dispozícii je bezplatná outdoorová telocvičňa a workoutové ihrisko.\nObčianska vybavenosť:\nV pešej dostupnosti sa nachádzajú školy, materské školy, detské ihriská, obchody a zastávky MHD (autobusy a trolejbusy).\nParkovanie:\nMožnosť jednoduchého parkovania v rámci rezidentskej parkovacej zóny PAAS. Pri novom parkovisku je stále voľné miesto!\nKontakt a obhliadka\nV prípade záujmu o bližšie informácie alebo dohodnutie termínu obhliadky ma neváhajte kontaktovať 0948115003, 0948448088\n235 000 €\n3 507,46 €/m²\n3 izbový byt Slovensko Predaj\n235 000 €\n3 507,46 €/m²",
+   "card_text": "PREMIUM\nPod stromček nový domov – útulné bývanie v Ružinove.\nGregorovej, Bratislava-Ružinov, okres Bratislava II\n3 izbový byt\n67 m²\nPonúkam na predaj svetlý a útulný 3-izbový byt s praktickou dispozíciou a výmerou 67 m², obklopený zeleňou, vo vyhľadávanej lokalite Bratislava – Ružinov, časť Pošeň, na Gregorovej ulici.\nByt sa nachádza v tichej slepej ulici na zvýšenom prízemí štvorpodlažného zatepleného bytového domu. Dom je z oboch strán obklopený zeleňou a parkom, čo vytvára príjemné a pokojné prostredie na bývanie.\nDispozícia a stav bytu\nZrekonštruovaný byt: Byt má vybudované murované jadro, zrekonštruovanú kúpeľňu, samostatné WC a nové stupačky.\nObojstranná orientácia (východ/západ): Okná orientované na dve svetové strany zabezpečujú dostatok denného svetla a dobré priečne vetranie.\nPriestranná predsieň:\nCentrálna vstupná časť umožňuje praktický prístup do všetkých miestností.\nTri samostatné izby a kuchyňa: Dve izby sú orientované do pokojnej predzáhradky pred domom, tretia izba a samostatná kuchyňa smerujú do parku za domom.\nVýhody bytu a okolia\nBezpečnosť: Certifikované bezpečnostné vstupné dvere a plastové okná vybavené vonkajšími bezpečnostnými roletami.\nZateplený bytový dom: Obnovená fasáda a udržiavané spoločné priestory.\n​Šport a relax\nHneď pred bytom máte možnosť cvičiť vonku v prírode, k dispozícii je bezplatná outdoorová telocvičňa a workoutové ihrisko.\nObčianska vybavenosť:\nV pešej dostupnosti sa nachádzajú školy, materské školy, detské ihriská, obchody a zastávky MHD (autobusy a trolejbusy).\nParkovanie:\nMožnosť jednoduchého parkovania v rámci rezidentskej parkovacej zóny PAAS. Pri novom parkovisku je stále voľné miesto!\nKontakt a obhliadka\nV prípade záujmu o bližšie informácie alebo dohodnutie termínu obhliadky ma neváhajte kontaktovať 0948115003, 0948448088\n230 000 €\n3 432,84 €/m²\n3 izbový byt Slovensko Predaj\n230 000 €\n3 432,84 €/m²",
    "category": 3,
-   "price": 235000.0,
+   "price": 230000.0,
    "area": 67.0,
    "room_line": "3 izbový byt",
    "price_on_request": false,
@@ -18170,8 +18188,8 @@
     "district": "Ružinov",
     "rooms": 3,
     "area": 67.0,
-    "price": 235000.0,
-    "ppm2": 3507,
+    "price": 230000.0,
+    "ppm2": 3433,
     "floor": 0,
     "floors_total": null,
     "balcony": null,
@@ -18207,10 +18225,14 @@
     [
      "2026-12-24",
      235000.0
+    ],
+    [
+     "2026-12-27",
+     230000.0
     ]
    ],
    "group": "nehnutelnosti:JuDyOBDjbI7",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -18594,7 +18616,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuNO_CADd_c",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -18653,7 +18675,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuiF7zKvIIe",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -18711,7 +18733,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuG31Go7Q4S",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -19304,7 +19326,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuZW_Uy2-p-",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null,
@@ -19473,7 +19495,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuyJtQ6Agia",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -19642,7 +19664,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuovCMwi910",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -20135,7 +20157,7 @@
    "url": "https://www.nehnutelnosti.sk/detail/Ju8EW5DEZie/na-predaj-bezbarierovy-3-izbovy-byt-v-bratislave-ruzinov",
    "title": "NA PREDAJ BEZBARIEROVÝ 3 IZBOVÝ BYT V BRATISLAVE-RUŽINOV",
    "location": "Andreja Mráza, Bratislava-Ružinov, okres Bratislava II",
-   "card_text": "NA PREDAJ BEZBARIEROVÝ 3 IZBOVÝ BYT V BRATISLAVE-RUŽINOV\nAndreja Mráza, Bratislava-Ružinov, okres Bratislava II\n3 izbový byt\n69.74 m²\nPonúkame na predaj bezbariérový 3-izbový byt po čiastočnej rekonštrukcií  v Bratislave – Ružinove časť Pošeň. Nachádza sa na zvýšenom prízemí zatepleného bytového domu. Úžitková plocha bytu bez pivnice je 69,74 m².\nByt prešiel čiastočnou rekonštrukciou a je ihneď obývateľný. Zároveň ponúka priestor upraviť si interiér podľa vlastného vkusu.\nDispozícia:\nObývačka prepojená s kuchyňou\nNepriechodná spálňa\nNepriechodná detská izba\nPredsieň, ktorá je uspôsobená aj na parkovanie bicykla priamo na chodbe\nChodba z ktorej sa vchádza do všetkých izieb\nKúpeľna\nSamostatné WC\nŠatňa s výmerou 5,45 m²\nMurovaná pivnica s výmerou 2,60 m².\nVšetky okná sú orientované na východ s výhľadom na zeleň.\nStav a vybavenie:\nKúpeľňa je kompletne zrekonštruovaná. Má veľkoformátový obklad, sprchovací kút typu walk-in so sklenenou zástenou a lineárnym odtokom, umývadlo so skrinkou a zrkadlovú skrinku. Samostatné WC má závesnú misu so zabudovanou nádržkou.\nV obývacej izbe a časti chodby sú parkety zbrúsené a nanovo lakované. V spálni a detskej izbe sa zachovali pôvodné drevené parkety, ktoré boli dlhodobo chránené kobercom. V predsieni a časti chodby je dlažba.\nKuchynská linka je pôvodná a plne funkčná. Súčasťou vybavenia je vstavaná umývačka riadu, práčka, elektrická rúra a plynová varná doska.\nÚložný priestor poskytujú vstavané skrine na chodbe a veľká šatníková skriňa s posuvnými dverami v predsieni.\nV byte je medená elektroinštalácia; prívodné vedenie do poistkovej skrine bolo nedávno vymenené. Interiérové dvere a zárubne sú drevené, v tmavom odtieni.\nBezpečnosť a bytový dom:\nDo bytu vedie bezbariérový prístup. Vstupné dvere do bytu sú bezpečnostné, značky Sherlock. Okná majú vymenené kovania s bezpečnostnými prvkami proti vlámaniu. Vstup do bytového domu je na čip a v pivničnej časti boli osadené nové bezpečnostné dvere.\nBytový dom je zateplený, má vymenené stúpačky a nový výťah.\nLokalita a parkovanie:\nPošeň ponúka kompletnú občiansku vybavenosť. Základná škola sa nachádza priamo oproti domu; materská škola, obchody, lekáreň, pošta aj zastávky MHD sú v pešej dostupnosti. V blízkosti je Štrkovecké jazero.\nParkovanie funguje v rezidenčnej zóne PAAS. Nový majiteľ si po prihlásení trvalého pobytu môže vybaviť rezidenčnú parkovaciu kartu.\nCena a podmienky predaja:\nCena: 244 900 € + Provízia pre RK\nMesačné náklady: približne 220 €\nByt je v osobnom vlastníctve, bez tiarch a hypotéky. Súčasťou predaja je spoluvlastnícky podiel na pozemku. Byt je voľný ihneď po podpise zmlúv. Predáva sa bez nábytku; ponechanie časti zariadenia je možné po dohode.\nPre viac informácií alebo dohodnutie obhliadky ma neváhajte kontaktovať.\n244 900 €\n3 511,61 €/m²\nRealitné kancelárie SR\n3 izbový byt Slovensko Predaj\n244 900 €\n3 511,61 €/m²",
+   "card_text": "PREMIUM\nNA PREDAJ BEZBARIEROVÝ 3 IZBOVÝ BYT V BRATISLAVE-RUŽINOV\nAndreja Mráza, Bratislava-Ružinov, okres Bratislava II\n3 izbový byt\n69.74 m²\nPonúkame na predaj bezbariérový 3-izbový byt po čiastočnej rekonštrukcií  v Bratislave – Ružinove časť Pošeň. Nachádza sa na zvýšenom prízemí zatepleného bytového domu. Úžitková plocha bytu bez pivnice je 69,74 m².\nByt prešiel čiastočnou rekonštrukciou a je ihneď obývateľný. Zároveň ponúka priestor upraviť si interiér podľa vlastného vkusu.\nDispozícia:\nObývačka prepojená s kuchyňou\nNepriechodná spálňa\nNepriechodná detská izba\nPredsieň, ktorá je uspôsobená aj na parkovanie bicykla priamo na chodbe\nChodba z ktorej sa vchádza do všetkých izieb\nKúpeľna\nSamostatné WC\nŠatňa s výmerou 5,45 m²\nMurovaná pivnica s výmerou 2,60 m².\nVšetky okná sú orientované na východ s výhľadom na zeleň.\nStav a vybavenie:\nKúpeľňa je kompletne zrekonštruovaná. Má veľkoformátový obklad, sprchovací kút typu walk-in so sklenenou zástenou a lineárnym odtokom, umývadlo so skrinkou a zrkadlovú skrinku. Samostatné WC má závesnú misu so zabudovanou nádržkou.\nV obývacej izbe a časti chodby sú parkety zbrúsené a nanovo lakované. V spálni a detskej izbe sa zachovali pôvodné drevené parkety, ktoré boli dlhodobo chránené kobercom. V predsieni a časti chodby je dlažba.\nKuchynská linka je pôvodná a plne funkčná. Súčasťou vybavenia je vstavaná umývačka riadu, práčka, elektrická rúra a plynová varná doska.\nÚložný priestor poskytujú vstavané skrine na chodbe a veľká šatníková skriňa s posuvnými dverami v predsieni.\nV byte je medená elektroinštalácia; prívodné vedenie do poistkovej skrine bolo nedávno vymenené. Interiérové dvere a zárubne sú drevené, v tmavom odtieni.\nBezpečnosť a bytový dom:\nDo bytu vedie bezbariérový prístup. Vstupné dvere do bytu sú bezpečnostné, značky Sherlock. Okná majú vymenené kovania s bezpečnostnými prvkami proti vlámaniu. Vstup do bytového domu je na čip a v pivničnej časti boli osadené nové bezpečnostné dvere.\nBytový dom je zateplený, má vymenené stúpačky a nový výťah.\nLokalita a parkovanie:\nPošeň ponúka kompletnú občiansku vybavenosť. Základná škola sa nachádza priamo oproti domu; materská škola, obchody, lekáreň, pošta aj zastávky MHD sú v pešej dostupnosti. V blízkosti je Štrkovecké jazero.\nParkovanie funguje v rezidenčnej zóne PAAS. Nový majiteľ si po prihlásení trvalého pobytu môže vybaviť rezidenčnú parkovaciu kartu.\nCena a podmienky predaja:\nCena: 244 900 € + Provízia pre RK\nMesačné náklady: približne 220 €\nByt je v osobnom vlastníctve, bez tiarch a hypotéky. Súčasťou predaja je spoluvlastnícky podiel na pozemku. Byt je voľný ihneď po podpise zmlúv. Predáva sa bez nábytku; ponechanie časti zariadenia je možné po dohode.\nPre viac informácií alebo dohodnutie obhliadky ma neváhajte kontaktovať.\n244 900 €\n3 511,61 €/m²\nRealitné kancelárie SR\n3 izbový byt Slovensko Predaj\n244 900 €\n3 511,61 €/m²",
    "category": 3,
    "price": 244900.0,
    "area": 69.74,
@@ -20187,7 +20209,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuhMeQXRI7i",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -20773,7 +20795,7 @@
    "url": "https://www.nehnutelnosti.sk/detail/Ju_h5GM-CUR/halo-reality-predaj-trojizbovy-byt-bratislava-nove-mesto-vajnorska-ulica-exkluzivne-halo-reality",
    "title": "HALO reality - Predaj, trojizbový byt Bratislava Nové Mesto, Vajnorská ulica - EXKLUZÍVNE HALO REALITY",
    "location": "Vajnorská, Bratislava-Nové Mesto, okres Bratislava III",
-   "card_text": "HALO reality - Predaj, trojizbový byt Bratislava Nové Mesto, Vajnorská ulica - EXKLUZÍVNE HALO REALITY\nVajnorská, Bratislava-Nové Mesto, okres Bratislava III\n3 izbový byt\n62 m²\nRealitná kancelária HALO reality a Iveta Molnárová, kontakt: 0903 379 150, nehnuteľnosť s ID: BA-74357:\nPonúkame Vám na predaj priestranný 3 izbový byt v Bratislave s krásnym výhľadom na Kamzík a Malé Karpaty. Nehnuteľnosť sa nachádza vo vyhľadávanej lokalite v mestskej časti Nové Mesto - Vajnorská ulica.\nPriestranný a presvetlený byt s rozlohou 62,12 m2 s pivnicou 1,56 m2 + priestranná loggia 7 m2. Nehnuteľnosť sa nachádza na 8./13 poschodí bytového domu s dvomi výťahmi.\nVychutnajte si komfort bývania v atraktívnej mestskej časti, ktorá má príjemnú južnú a západnú orientáciu. Lokalita ponúka kvalitné bývanie za rozumnú cenu. Nehnuteľnosť sa nachádza v blízkosti jazera Kuchajda - ideálne na prechádzky.\nSamotný byt aj okolie ponúka príjemné bývanie.\nMESAČNÉ PLATBY:\nPredstavujú 169 eur správca + elektrika + plyn na mesiac.\nDISPOZÍCIA:\n- vstupná chodba\n- technická miestnosť\n- kuchyňa / nepriechodná\n- komora\n- obývacia izba s výstupom na loggiu\n- spálňa / nepriechodná izba\n- izba / nepriechodná izba\n- kúpeľňa s vaňou\n- samostatná toaleta\n- pivnica\nSTAV NEHNUTEĽNOSTI:\nByt prešiel v minulosti rekonštrukciou: plastové okná so sieťkami proti hmyzu žalúzie, pôvodné drevené parkety (potrebná renovacia parkiet), staršia dlažba a obklad, staršia kuchynská linka na mieru. Byt zostáva zariadený podľa dohody.\nPARKOVANIE:\nParkovanie je pri bytovom dome - rezidenčné parkovanie (PAAS systém).\nBYTOVÝ DOM:\nPo rekonštrukcii loggií, vymaľovaný, 2 x výťah, nové  stúpačky. Vstup do domu zabezpečí vstupná brána na čip.\nLOKALITA:\nOkolie ponúka kompletnú občiansku vybavenosť pri dome: reštaurácie, kaviarne, škôlka, škola, lekárne, zmrzlina, cukráreň, pizzéria, detské ihrisko, Mestský úrad, pošta, ŽST Nové Mesto, OC POLUS, OD Slimák, poliklinika Tehelné Pole, kúpalisko Tehelné pole, fitnes klub, tenisové kurty, futbalový štadión, plaváreň Pasienky, jazero Kuchajda, kostol, zástavka MHD pri dome.\nLokalita Vám zabezpečí kultúrne, športové vyžitie a relax. Je vyhľadávaná pre jej pokojnú polohu bývania, ktorá je spojená s mestom.\nDobrá dostupnosť do centra hl. mesta a na diaľničný obchvat.\nNeváhajte a dohodnite si obhliadku nehnuteľnosti ešte dnes...\nCena za nehnuteľnosť je KONEČNÁ, vrátane provízie, právneho servisu zabezpečeného advokátom, poradenstva, základného správneho poplatku na katastri a hypotekárnych služieb (viac na našej webovej stránke).\nU NÁS MÁTE ISTOTU: --------------------------------------------------------\n- sme JEDNOTKA na SLOVENSKOM REALITNOM TRHU, predávame 1 000 nehnuteľností ročne\n- prvotriedny servis a služby po celom Slovensku, predávali sme už viac ako 70 000 NEHNUTEĽNOSTÍ\n- na našom webe nájdete už viac ako 5500 recenzií aj s fotkami našich spokojných klientov\n- pre vašu bezpečnosť sme nestranná strana pri prevode nehnuteľnosti\n- profesionálne obhliadky s pravidelne preškolovanými profesionálnymi maklérmi\n- už vo väčšine lokalít robíme aj 3D skeny, videoobhliadky a pôdorysy nehnuteľnosti\n- zmluvy garantované právnikom, dohľad nad prevodom nehnuteľnosti podľa zákona\n- poradíme vám ako najlepšie predať/kúpiť nehnuteľnosť\n- bezplatné hypotekárne služby našich partnerov\n- sme členom ZDRUŽENIA REALITNÝCH KANCELÁRIÍ SLOVENSKA - ZRKS\n-----------------------------------------------------------------------------\nNehnuteľnosť predávate/kupujete jeden-dvakrát za život, nechajte to na profesionálov v realitách, ktorým DÔVERUJÚ TISÍCE PREDÁVAJÚCICH PO CELOM SLOVENSKU.\n236 000 €\n3 806,45 €/m²\nHALO reality, s.r.o.\n3 izbový byt Slovensko Predaj\n236 000 €\n3 806,45 €/m²",
+   "card_text": "HALO reality - Predaj, trojizbový byt Bratislava Nové Mesto, Vajnorská ulica - EXKLUZÍVNE HALO REALITY\nVajnorská, Bratislava-Nové Mesto, okres Bratislava III\n3 izbový byt\n62 m²\nRealitná kancelária HALO reality a Iveta Molnárová, kontakt: 0903 379 150, nehnuteľnosť s ID: BA-74357:\nPonúkame Vám na predaj priestranný 3 izbový byt v Bratislave s krásnym výhľadom na Kamzík a Malé Karpaty. Nehnuteľnosť sa nachádza vo vyhľadávanej lokalite v mestskej časti Nové Mesto - Vajnorská ulica.\nPriestranný a presvetlený byt s rozlohou 62,12 m2 s pivnicou 1,56 m2 + priestranná loggia 7 m2. Nehnuteľnosť sa nachádza na 8./13 poschodí bytového domu s dvomi výťahmi.\nVychutnajte si komfort bývania v atraktívnej mestskej časti, ktorá má príjemnú južnú a západnú orientáciu. Lokalita ponúka kvalitné bývanie za rozumnú cenu. Nehnuteľnosť sa nachádza v blízkosti jazera Kuchajda - ideálne na prechádzky.\nSamotný byt aj okolie ponúka príjemné bývanie.\nMESAČNÉ PLATBY:\nPredstavujú 169 eur správca + elektrika + plyn na mesiac.\nDISPOZÍCIA:\n- vstupná chodba\n- technická miestnosť\n- kuchyňa / nepriechodná\n- komora\n- obývacia izba s výstupom na loggiu\n- spálňa / nepriechodná izba\n- izba / nepriechodná izba\n- kúpeľňa s vaňou\n- samostatná toaleta\n- pivnica\nSTAV NEHNUTEĽNOSTI:\nByt prešiel v minulosti rekonštrukciou: plastové okná so sieťkami proti hmyzu žalúzie, pôvodné drevené parkety (potrebná renovacia parkiet), staršia dlažba a obklad, staršia kuchynská linka na mieru. Byt zostáva zariadený podľa dohody.\nPARKOVANIE:\nParkovanie je pri bytovom dome - rezidenčné parkovanie (PAAS systém).\nBYTOVÝ DOM:\nPo rekonštrukcii loggií, vymaľovaný, 2 x výťah, nové  stúpačky. Vstup do domu zabezpečí vstupná brána na čip.\nLOKALITA:\nOkolie ponúka kompletnú občiansku vybavenosť pri dome: reštaurácie, kaviarne, škôlka, škola, lekárne, zmrzlina, cukráreň, pizzéria, detské ihrisko, Mestský úrad, pošta, ŽST Nové Mesto, OC POLUS, OD Slimák, poliklinika Tehelné Pole, kúpalisko Tehelné pole, fitnes klub, tenisové kurty, futbalový štadión, plaváreň Pasienky, jazero Kuchajda, kostol, zástavka MHD pri dome.\nLokalita Vám zabezpečí kultúrne, športové vyžitie a relax. Je vyhľadávaná pre jej pokojnú polohu bývania, ktorá je spojená s mestom.\nDobrá dostupnosť do centra hl. mesta a na diaľničný obchvat.\nNeváhajte a dohodnite si obhliadku nehnuteľnosti ešte dnes...\nCena za nehnuteľnosť je KONEČNÁ, vrátane provízie, právneho servisu zabezpečeného advokátom, poradenstva, základného správneho poplatku na katastri a hypotekárnych služieb (viac na našej webovej stránke).\nU NÁS MÁTE ISTOTU: --------------------------------------------------------\n- sme JEDNOTKA na SLOVENSKOM REALITNOM TRHU, predávame 1 000 nehnuteľností ročne\n- prvotriedny servis a služby po celom Slovensku, predávali sme už viac ako 70 000 NEHNUTEĽNOSTÍ\n- na našom webe nájdete už viac ako 5500 recenzií aj s fotkami našich spokojných klientov\n- pre vašu bezpečnosť sme nestranná strana pri prevode nehnuteľnosti\n- profesionálne obhliadky s pravidelne preškolovanými profesionálnymi maklérmi\n- už vo väčšine lokalít robíme aj 3D skeny, videoobhliadky a pôdorysy nehnuteľnosti\n- zmluvy garantované právnikom, dohľad nad prevodom nehnuteľnosti podľa zákona\n- poradíme vám ako najlepšie predať/kúpiť nehnuteľnosť\n- bezplatné hypotekárne služby našich partnerov\n- sme členom ZDRUŽENIA REALITNÝCH KANCELÁRIÍ SLOVENSKA - ZRKS\n-----------------------------------------------------------------------------\nNehnuteľnosť predávate/kupujete jeden-dvakrát za život, nechajte to na profesionálov v realitách, ktorým DÔVERUJÚ TISÍCE PREDÁVAJÚCICH PO CELOM SLOVENSKU - u nás nájdete viac ako 1 300 aktuálnych ponúk.\n236 000 €\n3 806,45 €/m²\nHALO reality, s.r.o.\n3 izbový byt Slovensko Predaj\n236 000 €\n3 806,45 €/m²",
    "category": 3,
    "price": 236000.0,
    "area": 62.0,
@@ -20829,7 +20851,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju_h5GM-CUR",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -20886,7 +20908,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju72qrSwppR",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -20950,7 +20972,7 @@
     ]
    ],
    "group": "nehnutelnosti:JumV6UMOINX",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -21500,7 +21522,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuQiY8bRnJg",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -21626,7 +21648,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju3RsvD7hO9",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -21679,7 +21701,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuZdJBJpqx4",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -21838,7 +21860,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jug5hfIfD2x",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -22058,7 +22080,7 @@
     ]
    ],
    "group": "nehnutelnosti:JudH0JtZcsm",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -22117,7 +22139,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuKy1rk1aiZ",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -22177,7 +22199,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuwuA7rI7V-",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -22237,7 +22259,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jus3BCVCLrY",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -22354,7 +22376,7 @@
     ]
    ],
    "group": "nehnutelnosti:JubOMhGKBIR",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -22472,7 +22494,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuSNmU1EUiG",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -22741,7 +22763,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju44PBzmhe0",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -23226,7 +23248,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuFKY3HvPYZ",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -23668,7 +23690,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju1Hq9mRerB",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -23777,7 +23799,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jugdm-MG72X",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -24213,7 +24235,7 @@
    ],
    "group": "nehnutelnosti:JuVerdXoYA9",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -24276,9 +24298,9 @@
    ],
    "group": "nehnutelnosti:JusoekfvNl2",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null,
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27",
    "detail_price": 274900.0
   },
   "nehnutelnosti:JuRfzeDtblQ": {
@@ -24336,7 +24358,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuRfzeDtblQ",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -24607,7 +24629,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jui5Iam8YVY",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -25088,7 +25110,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuKr-zyRZ37",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -25150,7 +25172,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuGAG5BUnYu",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -25271,7 +25293,7 @@
    "url": "https://www.nehnutelnosti.sk/detail/JuFm43s2u-T/3-izbovy-byt-s-loggiou-jungmannova-ulica-zaciatok-petrzalky",
    "title": "3-izbový byt na predaj začiatok Petržalky",
    "location": "Jungmannova, Bratislava-Petržalka, okres Bratislava V",
-   "card_text": "PREMIUM\n3-izbový byt na predaj začiatok Petržalky\nJungmannova, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n76.91 m²\nPonúkame na predaj čiastočne zrekonštruovaný 3-izbový byt so zasklenou loggiou na Jungmannovej ulici v Petržalke. Nachádza sa na 2. poschodí z 12 v bytovom dome s dvoma výťahmi, s orientáciou na severozápad a juh.\nCelková výmera 76,91 m² zahŕňa byt (70,01 m²), zasklenú loggiu (5,02 m²) a pivnicu (1,88 m²). Dispozíciu tvorí obývacia izba, dve spálne, samostatná kuchyňa, chodba, kúpeľňa a samostatné WC.\nByt má murované jadro s vymenenými rozvodmi vody, kanalizácie a elektroinštalácie v jadre, plastové okná, bezpečnostné dvere, laminátové podlahy a nové radiátory. K vybaveniu patrí klimatizácia, moderná kuchynská linka so vstavanými spotrebičmi vrátane umývačky riadu, murovaný sprchový kút a vstavané skrine.\nVýhodou je vynikajúca občianska vybavenosť a výborná dopravná dostupnosť vrátane električkovej zastávky priamo pri dome.\nMesačné náklady sú 205 € vrátane energií.\nByt je bez tiarch a voľný ihneď.\nBližšie informácie a obhliadky Vám radi poskytneme na vyžiadanie na našich telefónnych číslach.\nText a fotografie podliehajú autorskému právu BOND Reality.\n258 900 €\n3 366,27 €/m²\nBOND Reality - franchisingová sieť, s.r.o.\n3 izbový byt Slovensko Predaj\n258 900 €\n3 366,27 €/m²",
+   "card_text": "3-izbový byt na predaj začiatok Petržalky\nJungmannova, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n76.91 m²\nPonúkame na predaj čiastočne zrekonštruovaný 3-izbový byt so zasklenou loggiou na Jungmannovej ulici v Petržalke. Nachádza sa na 2. poschodí z 12 v bytovom dome s dvoma výťahmi, s orientáciou na severozápad a juh.\nCelková výmera 76,91 m² zahŕňa byt (70,01 m²), zasklenú loggiu (5,02 m²) a pivnicu (1,88 m²). Dispozíciu tvorí obývacia izba, dve spálne, samostatná kuchyňa, chodba, kúpeľňa a samostatné WC.\nByt má murované jadro s vymenenými rozvodmi vody, kanalizácie a elektroinštalácie v jadre, plastové okná, bezpečnostné dvere, laminátové podlahy a nové radiátory. K vybaveniu patrí klimatizácia, moderná kuchynská linka so vstavanými spotrebičmi vrátane umývačky riadu, murovaný sprchový kút a vstavané skrine.\nVýhodou je vynikajúca občianska vybavenosť a výborná dopravná dostupnosť vrátane električkovej zastávky priamo pri dome.\nMesačné náklady sú 205 € vrátane energií.\nByt je bez tiarch a voľný ihneď.\nBližšie informácie a obhliadky Vám radi poskytneme na vyžiadanie na našich telefónnych číslach.\nText a fotografie podliehajú autorskému právu BOND Reality.\n258 900 €\n3 366,27 €/m²\nBOND Reality - franchisingová sieť, s.r.o.\n3 izbový byt Slovensko Predaj\n258 900 €\n3 366,27 €/m²",
    "category": 3,
    "price": 258900.0,
    "area": 76.91,
@@ -25324,7 +25346,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuFm43s2u-T",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -25443,7 +25465,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuY2esplB5j",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -25669,7 +25691,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuhFtGcWGPq",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -26046,7 +26068,7 @@
     ]
    ],
    "group": "nehnutelnosti:JucCCT9nqTJ",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -26104,7 +26126,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuzCs9D_Hn5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -26164,7 +26186,7 @@
     ]
    ],
    "group": "nehnutelnosti:JujTWHKsC3j",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -26175,7 +26197,7 @@
    "url": "https://www.nehnutelnosti.sk/detail/JuBplyTGtyK/nestor-capital-3-izbovy-byt-v-petrzalke-po-kompletnej-rekonstrukcii",
    "title": "Nestor Capital-3-izbový byt v Petržalke po kompletnej rekonštrukcii",
    "location": "Lietavská, Bratislava-Petržalka, okres Bratislava V",
-   "card_text": "Nestor Capital-3-izbový byt v Petržalke po kompletnej rekonštrukcii\nLietavská, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n70 m²\nNie každý deň sa na trhu objaví 3-izbový byt, ktorého kompletná rekonštrukcia bola dokončená len pred niekoľkými dňami. Navyše ponúka príjemných 70 m², praktickú dispozíciu a nachádza sa v obľúbenej časti Petržalky.\nByt prešiel kompletnou rekonštrukciou, v rámci ktorej bola vymenená elektroinštalácia aj vodoinštalácia, položené nové podlahy, osadené nové okná a zrealizované nové stierky.\nJe tak pripravený na zariadenie podľa predstáv nového majiteľa bez potreby ďalších stavebných úprav a investícií. Stačí si už len vybrať nábytok, doplnky a vytvoriť si bývanie podľa vlastného vkusu.\nCelková výmera bytu je 70 m². Dispozične pozostáva zo vstupnej chodby s predsieňou, samostatnej kúpeľne, oddeleného WC, kuchyne a troch samostatných nepriechodných izieb.\nTri nepriechodné izby poskytujú dostatok súkromia a zároveň ponúkajú široké možnosti využitia. Môžu slúžiť ako obývacia izba, spálňa a detská izba, prípadne ako pracovňa či hosťovská izba. Všetko závisí od potrieb a predstáv nového majiteľa.\nByt sa nachádza na Lietavskej ulici v mestskej časti Lúky, ktorá ponúka kompletnú občiansku vybavenosť a pohodlné každodenné fungovanie.\nV pešej dostupnosti sa nachádzajú obchody, supermarkety, školy, materské školy, zdravotnícke zariadenia a ďalšie služby.\nPre aktívny oddych alebo chvíle v prírode je veľkou výhodou blízkosť Veľkého Draždiaka a Chorvátskeho ramena. Okolie ponúka možnosti na prechádzky, beh, bicyklovanie či letný oddych pri vode.\nVýhodou je tiež dostupnosť mestskej hromadnej dopravy a dobré dopravné napojenie na ostatné časti Bratislavy.\nAk hľadáte priestranný 3-izbový byt po kompletnej rekonštrukcii, s praktickou dispozíciou a kompletnou občianskou vybavenosťou v obľúbenej časti Petržalky, tento byt môže byť tou správnou voľbou.\nKontaktovať nás môžete prostredníctvom e-mailu: guttmannova.nestorcapital@gmail.com alebo na telefónnom čísle: +421 917 311 331.V cene nehnuteľnosti je zahrnutá provízia pre realitnú kanceláriu, právny servis a služby nášho hypotekárneho špecialistu.\nDostali ste sa do situácie, keď máte vybranú novú nehnuteľnosť, ale ešte ste nepredali tú svoju? S nami to už nie je problém!\nAko profesionálna realitná kancelária ponúkame rýchly výkup nehnuteľností, vďaka ktorému môžete získať potrebné finančné prostriedky na kúpu nového bývania bez zbytočného čakania. Vyriešte predaj bez stresu a zabezpečte si financie pre svoj nový domov. Kontaktujte nás a my nájdeme riešenie, vďaka ktorému bude váš prechod do nového bývania plynulý a bezproblémový.\n259 900 €\n3 712,86 €/m²\nNestor Capital s.r.o.\n3 izbový byt Slovensko Predaj\n259 900 €\n3 712,86 €/m²",
+   "card_text": "PREMIUM\nNestor Capital-3-izbový byt v Petržalke po kompletnej rekonštrukcii\nLietavská, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n70 m²\nNie každý deň sa na trhu objaví 3-izbový byt, ktorého kompletná rekonštrukcia bola dokončená len pred niekoľkými dňami. Navyše ponúka príjemných 70 m², praktickú dispozíciu a nachádza sa v obľúbenej časti Petržalky.\nByt prešiel kompletnou rekonštrukciou, v rámci ktorej bola vymenená elektroinštalácia aj vodoinštalácia, položené nové podlahy, osadené nové okná a zrealizované nové stierky.\nJe tak pripravený na zariadenie podľa predstáv nového majiteľa bez potreby ďalších stavebných úprav a investícií. Stačí si už len vybrať nábytok, doplnky a vytvoriť si bývanie podľa vlastného vkusu.\nCelková výmera bytu je 70 m². Dispozične pozostáva zo vstupnej chodby s predsieňou, samostatnej kúpeľne, oddeleného WC, kuchyne a troch samostatných nepriechodných izieb.\nTri nepriechodné izby poskytujú dostatok súkromia a zároveň ponúkajú široké možnosti využitia. Môžu slúžiť ako obývacia izba, spálňa a detská izba, prípadne ako pracovňa či hosťovská izba. Všetko závisí od potrieb a predstáv nového majiteľa.\nByt sa nachádza na Lietavskej ulici v mestskej časti Lúky, ktorá ponúka kompletnú občiansku vybavenosť a pohodlné každodenné fungovanie.\nV pešej dostupnosti sa nachádzajú obchody, supermarkety, školy, materské školy, zdravotnícke zariadenia a ďalšie služby.\nPre aktívny oddych alebo chvíle v prírode je veľkou výhodou blízkosť Veľkého Draždiaka a Chorvátskeho ramena. Okolie ponúka možnosti na prechádzky, beh, bicyklovanie či letný oddych pri vode.\nVýhodou je tiež dostupnosť mestskej hromadnej dopravy a dobré dopravné napojenie na ostatné časti Bratislavy.\nAk hľadáte priestranný 3-izbový byt po kompletnej rekonštrukcii, s praktickou dispozíciou a kompletnou občianskou vybavenosťou v obľúbenej časti Petržalky, tento byt môže byť tou správnou voľbou.\nKontaktovať nás môžete prostredníctvom e-mailu: guttmannova.nestorcapital@gmail.com alebo na telefónnom čísle: +421 917 311 331.V cene nehnuteľnosti je zahrnutá provízia pre realitnú kanceláriu, právny servis a služby nášho hypotekárneho špecialistu.\nDostali ste sa do situácie, keď máte vybranú novú nehnuteľnosť, ale ešte ste nepredali tú svoju? S nami to už nie je problém!\nAko profesionálna realitná kancelária ponúkame rýchly výkup nehnuteľností, vďaka ktorému môžete získať potrebné finančné prostriedky na kúpu nového bývania bez zbytočného čakania. Vyriešte predaj bez stresu a zabezpečte si financie pre svoj nový domov. Kontaktujte nás a my nájdeme riešenie, vďaka ktorému bude váš prechod do nového bývania plynulý a bezproblémový.\n259 900 €\n3 712,86 €/m²\nNestor Capital s.r.o.\n3 izbový byt Slovensko Predaj\n259 900 €\n3 712,86 €/m²",
    "category": 3,
    "price": 259900.0,
    "area": 70.0,
@@ -26232,7 +26254,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuBplyTGtyK",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -26294,7 +26316,7 @@
     ]
    ],
    "group": "nehnutelnosti:JutSlUyyMD5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -26357,7 +26379,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuW5e62ZyYT",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -26416,7 +26438,7 @@
     ]
    ],
    "group": "nehnutelnosti:JugxUN8hlzl",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -26798,9 +26820,9 @@
    "id": "nehnutelnosti:JuwRXR6VVQh",
    "source": "nehnutelnosti",
    "url": "https://www.nehnutelnosti.sk/detail/JuwRXR6VVQh/bosen-35-izbovy-byt-pri-oc-retro-a-jazere-rohlik",
-   "title": "BOSEN | NOVÁ CENA 3,5 izbový byt pri OC Retro",
+   "title": "BOSEN | Tichý 3,5 izbový byt, 1 stena so susedom, OC Retro",
    "location": "Sedmokrásková, Bratislava-Ružinov, okres Bratislava II",
-   "card_text": "PREMIUM\nBOSEN | NOVÁ CENA 3,5 izbový byt pri OC Retro\nSedmokrásková, Bratislava-Ružinov, okres Bratislava II\n3 izbový byt\n69.63 m²\nBosen Group Vám ponúka na predaj 3,5 izbový byt s výmerou 69 m² na Sedmokráskovej ulici 2 v Ružinove, vo vyhľadávanej rodinnej lokalite v tesnej blízkosti OC Retro a jazera Rohlík. Byt je v peknom stave a pripravený na okamžité nasťahovanie.\nBYT: Byt s výmerou 69 m² sa nachádza na 12. poschodí. Pôvodná loggia bola pripojená k obytnému priestoru, vďaka čomu je byt priestrannejší a získal viac využiteľnej plochy. Je v dobrom stave a nevyžaduje žiadne investície, takže sa doň môžete nasťahovať hneď. Vďaka praktickému rozloženiu s pracovňou a samostatnou detskou izbou je ideálny pre rodinu s deťmi aj pre ľudí, ktorí pracujú z domu.\nDISPOZÍCIA: Vstupná chodba, samostatná toaleta, kúpeľňa a priestranná obývacia izba, z ktorej je prístup do kuchyne, pracovne, detskej izby a spálne.\nLOKALITA: Sedmokrásková ulica patrí k najobľúbenejším adresám v Ružinove. Hneď vedľa je OC Retro s obchodmi, službami, reštauráciami a športovým centrom s fitnes a wellness. Pár minút pešo je jazero Rohlík, ktorého okolie mesto revitalizuje na oddychovú zónu pre rodičov s deťmi, športovcov aj seniorov. Pešo sa dostanete do obchodov, materských aj základných škôl a k zastávkam MHD, ktoré vás rýchlo dovezú do centra mesta. Je to pokojná a zelená lokalita s kompletnou občianskou vybavenosťou, ktorú vyhľadávajú najmä rodiny.\nCENA: 274.000 €\nMAKLÉR: Tomáš Ondriska\n+421 918 737 430\nondriska@bosen.sk\nRealitná kancelária BOSEN Group je členom Realitnej únie SR a NARKS a svojim klientom poskytuje profesionálny servis počas celého procesu kúpy alebo predaja nehnuteľnosti. Cena zahŕňa kompletný právny servis a vypracovanie všetkých zmluvných dokumentov zabezpečovaný advokátskou kanceláriou, poplatky spojené s prevodom vlastníckeho práva na katastri nehnuteľností, ako aj poradenstvo počas celého procesu. Samozrejmosťou je aj bezplatné sprostredkovanie hypotekárneho financovania prostredníctvom overených partnerov. Text a fotografie sú autorským dielom a majetkom realitnej kancelárie BOSEN GROUP. Pri vybraných fotografiách a vizualizáciách mohla byť použitá AI.\n268 000 €\n3 848,92 €/m²\nBosen Group s.r.o.\n3 izbový byt Slovensko Predaj\n268 000 €\n3 848,92 €/m²",
+   "card_text": "PREMIUM\nBOSEN | Tichý 3,5 izbový byt, 1 stena so susedom, OC Retro\nSedmokrásková, Bratislava-Ružinov, okres Bratislava II\n3 izbový byt\n69.63 m²\nBosen Group Vám ponúka na predaj 3,5 izbový byt s výmerou 69 m² na Sedmokráskovej ulici 2 v Ružinove, vo vyhľadávanej rodinnej lokalite v tesnej blízkosti OC Retro a jazera Rohlík. Byt je v peknom stave a pripravený na okamžité nasťahovanie.\nBYT: Byt s výmerou 69 m² sa nachádza na 12. poschodí. Pôvodná loggia bola pripojená k obytnému priestoru, vďaka čomu je byt priestrannejší a získal viac využiteľnej plochy. Je v dobrom stave a nevyžaduje žiadne investície, takže sa doň môžete nasťahovať hneď. Vďaka praktickému rozloženiu s pracovňou a samostatnou detskou izbou je ideálny pre rodinu s deťmi aj pre ľudí, ktorí pracujú z domu.\nDISPOZÍCIA: Vstupná chodba, samostatná toaleta, kúpeľňa a priestranná obývacia izba, z ktorej je prístup do kuchyne, pracovne, detskej izby a spálne.\nLOKALITA: Sedmokrásková ulica patrí k najobľúbenejším adresám v Ružinove. Hneď vedľa je OC Retro s obchodmi, službami, reštauráciami a športovým centrom s fitnes a wellness. Pár minút pešo je jazero Rohlík, ktorého okolie mesto revitalizuje na oddychovú zónu pre rodičov s deťmi, športovcov aj seniorov. Pešo sa dostanete do obchodov, materských aj základných škôl a k zastávkam MHD, ktoré vás rýchlo dovezú do centra mesta. Je to pokojná a zelená lokalita s kompletnou občianskou vybavenosťou, ktorú vyhľadávajú najmä rodiny.\nCENA: 274.000 €\nMAKLÉR: Tomáš Ondriska\n+421 918 737 430\nondriska@bosen.sk\nRealitná kancelária BOSEN Group je členom Realitnej únie SR a NARKS a svojim klientom poskytuje profesionálny servis počas celého procesu kúpy alebo predaja nehnuteľnosti. Cena zahŕňa kompletný právny servis a vypracovanie všetkých zmluvných dokumentov zabezpečovaný advokátskou kanceláriou, poplatky spojené s prevodom vlastníckeho práva na katastri nehnuteľností, ako aj poradenstvo počas celého procesu. Samozrejmosťou je aj bezplatné sprostredkovanie hypotekárneho financovania prostredníctvom overených partnerov. Text a fotografie sú autorským dielom a majetkom realitnej kancelárie BOSEN GROUP. Pri vybraných fotografiách a vizualizáciách mohla byť použitá AI.\n268 000 €\n3 848,92 €/m²\nBosen Group s.r.o.\n3 izbový byt Slovensko Predaj\n268 000 €\n3 848,92 €/m²",
    "category": 3,
    "price": 268000.0,
    "area": 69.63,
@@ -26851,7 +26873,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuwRXR6VVQh",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -27176,9 +27198,9 @@
    ],
    "group": "nehnutelnosti:JuNOozjQXFi",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuzjxbnWaF_": {
    "id": "nehnutelnosti:JuzjxbnWaF_",
@@ -27239,7 +27261,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juea3kjK0Hf",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -27512,7 +27534,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju7gbIUPJM4",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -27567,9 +27589,9 @@
    ],
    "group": "nehnutelnosti:Ju0pAGEN7eg",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuUL2kUWz5b": {
    "id": "nehnutelnosti:JuUL2kUWz5b",
@@ -27841,7 +27863,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuqXgvaOcfx",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -28008,7 +28030,7 @@
     ]
    ],
    "group": "nehnutelnosti:JujUNE5zfKH",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -28070,7 +28092,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jua0PGxQ4RX",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -28181,7 +28203,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuJgebWSYny",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -28245,7 +28267,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuHfHC_90bH",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -28310,9 +28332,9 @@
    ],
    "group": "nehnutelnosti:JulsBWy840-",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:Jun4wPWv02e": {
    "id": "nehnutelnosti:Jun4wPWv02e",
@@ -28532,7 +28554,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuxVszb2M7a",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -29116,7 +29138,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuKSPGRcoKH",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -29221,9 +29243,9 @@
    ],
    "group": "nehnutelnosti:JuJ8x5nAROE",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuGU8uvSblZ": {
    "id": "nehnutelnosti:JuGU8uvSblZ",
@@ -29281,7 +29303,7 @@
     ]
    ],
    "group": "nehnutelnosti:JubqyW4DRCS",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -29339,7 +29361,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuS-ACj0hJo",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -29397,7 +29419,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jugw-xjaWjA",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -29510,7 +29532,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juudr64luOf",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -29736,9 +29758,9 @@
    "url": "https://www.nehnutelnosti.sk/detail/Ju4__zGsyYV/na-predaj-3-izbovy-byt-v-bratislave-petrzalka-smolenicka-ulica",
    "title": "TOP CENA: Na predaj 3-izbový byt v Bratislave – Petržalka, Smolenická ulica",
    "location": "Smolenická 3135/3, Bratislava-Petržalka, okres Bratislava V",
-   "card_text": "TOP CENA: Na predaj 3-izbový byt v Bratislave – Petržalka, Smolenická ulica\nSmolenická 3135/3, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n72 m²\nPopis:\nModerný maklér ponúka na predaj príjemný, svetlý a moderne zariadený 3-izbový byt, situovaný na Smolenickej ulici v mestskej časti Bratislava – Petržalka. Byt zaujme praktickou dispozíciou s tromi samostatnými nepriechodnými izbami, samostatnou kuchyňou, modernizovanou kúpeľňou a udržiavaným interiérom. Je ideálnou voľbou pre rodiny, páry alebo záujemcov, ktorí hľadajú komfortné mestské bývanie bez potreby rozsiahlej rekonštrukcie.\nZákladné údaje:\nÚžitková plocha: 72 m²\nPivnica: 1,66 m²\nPoschodie: 3. poschodie z 8\nStav: udržiavaný byt s čiastočnými modernizáciami\nBytový dom: panelový, zateplený\nRok zateplenia bytového domu: 2020\nParkovanie: verejné parkovacie možnosti v okolí bytového domu\nPraktická dispozícia a komfortné využitie:\nByt disponuje premysleným dispozičným riešením, ktoré zabezpečuje dostatok súkromia a komfortu pre každého člena domácnosti. Pozostáva z troch samostatných nepriechodných izieb, samostatnej kuchyne a príslušenstva.\nV roku 2021 boli v byte vymenené plastové okná a v roku 2026 prebehla rekonštrukcia kúpeľne spolu s čiastočnou obnovou elektrických rozvodov. Interiér je čerstvo vymaľovaný a doplnený o nové podlahové lišty, vďaka čomu pôsobí sviežo, čisto a príjemne.\nTri samostatné izby ponúkajú variabilné využitie podľa potrieb budúcich majiteľov – ako spálne, detské izby, pracovňa alebo kombinácia oddychového a pracovného priestoru. Samostatná kuchyňa poskytuje praktické zázemie na každodenné fungovanie domácnosti.\nPríjemný a svetlý interiér, funkčná dispozícia a realizované modernizácie vytvárajú komfortné bývanie s možnosťou prispôsobenia podľa vlastných predstáv.\nVýhody nehnuteľnosti:\n- tri samostatné nepriechodné izby\n- samostatná kuchyňa\n- pivnica\n- rekonštrukcia kúpeľne v roku 2026\n- čiastočná obnova elektrických rozvodov\n- plastové okná vymenené v roku 2021\n- čerstvo vymaľovaný interiér a nové podlahové lišty\n- zateplený bytový dom s energetickou triedou B\n- kompletná občianska vybavenosť v okolí\n- vhodné na vlastné využitie aj ako investícia\nLokalita:\nByt sa nachádza na Smolenickej ulici v mestskej časti Bratislava – Petržalka, v etablovanej lokalite s kompletnou občianskou vybavenosťou a výbornou dostupnosťou každodenných služieb. V blízkom okolí nájdete potraviny Tesco, obchody, služby a zastávky mestskej hromadnej dopravy. Lokalita ponúka dobrú dopravnú dostupnosť a praktické zázemie pre každodenný život, pričom spája dynamiku mestského prostredia s príjemným rodinným bývaním.\nCena:\n249.900 €\nMesačné náklady sú približne 230 € pre 5-člennú rodinu vrátane zálohových platieb za elektrinu, plyn a príspevku do fondu opráv.\nV cene je zahrnuté:\nProvízia realitnej kancelárie a kompletný právny servis vrátane vypracovania Rezervačnej zmluvy a Kúpnej zmluvy s návrhom na vklad, poplatku za overenie podpisov u notára a poplatku za elektronický vklad do katastra nehnuteľností. V prípade záujmu zabezpečíme rýchle a nezávislé poradenstvo v oblasti financovania kúpy a získanie najvýhodnejších podmienok pre hypotekárny úver podľa podmienok kupujúceho. Všetky ďalšie informácie Vám radi poskytneme pri osobnej prehliadke alebo telefonicky.\nMgr. Lucia Tóthová - 0905 202 257\nInformácie o nehnuteľnosti sú zverejnené so súhlasom a vedomím vlastníka.\n249 900 €\n3 470,83 €/m²\nModerný maklér s.r.o.\n3 izbový byt Slovensko Predaj\n249 900 €\n3 470,83 €/m²",
+   "card_text": "TOP\nTOP CENA: Na predaj 3-izbový byt v Bratislave – Petržalka, Smolenická ulica\nSmolenická 3135/3, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n72 m²\nPopis:\nModerný maklér ponúka na predaj príjemný, svetlý a moderne zariadený 3-izbový byt, situovaný na Smolenickej ulici v mestskej časti Bratislava – Petržalka. Byt zaujme praktickou dispozíciou s tromi samostatnými nepriechodnými izbami, samostatnou kuchyňou, modernizovanou kúpeľňou a udržiavaným interiérom. Je ideálnou voľbou pre rodiny, páry alebo záujemcov, ktorí hľadajú komfortné mestské bývanie bez potreby rozsiahlej rekonštrukcie.\nZákladné údaje:\nÚžitková plocha: 72 m²\nPivnica: 1,66 m²\nPoschodie: 3. poschodie z 8\nStav: udržiavaný byt s čiastočnými modernizáciami\nBytový dom: panelový, zateplený\nRok zateplenia bytového domu: 2020\nParkovanie: verejné parkovacie možnosti v okolí bytového domu\nPraktická dispozícia a komfortné využitie:\nByt disponuje premysleným dispozičným riešením, ktoré zabezpečuje dostatok súkromia a komfortu pre každého člena domácnosti. Pozostáva z troch samostatných nepriechodných izieb, samostatnej kuchyne a príslušenstva.\nV roku 2021 boli v byte vymenené plastové okná a v roku 2026 prebehla rekonštrukcia kúpeľne spolu s čiastočnou obnovou elektrických rozvodov. Interiér je čerstvo vymaľovaný a doplnený o nové podlahové lišty, vďaka čomu pôsobí sviežo, čisto a príjemne.\nTri samostatné izby ponúkajú variabilné využitie podľa potrieb budúcich majiteľov – ako spálne, detské izby, pracovňa alebo kombinácia oddychového a pracovného priestoru. Samostatná kuchyňa poskytuje praktické zázemie na každodenné fungovanie domácnosti.\nPríjemný a svetlý interiér, funkčná dispozícia a realizované modernizácie vytvárajú komfortné bývanie s možnosťou prispôsobenia podľa vlastných predstáv.\nVýhody nehnuteľnosti:\n- tri samostatné nepriechodné izby\n- samostatná kuchyňa\n- pivnica\n- rekonštrukcia kúpeľne v roku 2026\n- čiastočná obnova elektrických rozvodov\n- plastové okná vymenené v roku 2021\n- čerstvo vymaľovaný interiér a nové podlahové lišty\n- zateplený bytový dom s energetickou triedou B\n- kompletná občianska vybavenosť v okolí\n- vhodné na vlastné využitie aj ako investícia\nLokalita:\nByt sa nachádza na Smolenickej ulici v mestskej časti Bratislava – Petržalka, v etablovanej lokalite s kompletnou občianskou vybavenosťou a výbornou dostupnosťou každodenných služieb. V blízkom okolí nájdete potraviny Tesco, obchody, služby a zastávky mestskej hromadnej dopravy. Lokalita ponúka dobrú dopravnú dostupnosť a praktické zázemie pre každodenný život, pričom spája dynamiku mestského prostredia s príjemným rodinným bývaním.\nCena:\n245.000 €\nMesačné náklady sú približne 230 € pre 5-člennú rodinu vrátane zálohových platieb za elektrinu, plyn a príspevku do fondu opráv.\nV cene je zahrnuté:\nProvízia realitnej kancelárie a kompletný právny servis vrátane vypracovania Rezervačnej zmluvy a Kúpnej zmluvy s návrhom na vklad, poplatku za overenie podpisov u notára a poplatku za elektronický vklad do katastra nehnuteľností. V prípade záujmu zabezpečíme rýchle a nezávislé poradenstvo v oblasti financovania kúpy a získanie najvýhodnejších podmienok pre hypotekárny úver podľa podmienok kupujúceho. Všetky ďalšie informácie Vám radi poskytneme pri osobnej prehliadke alebo telefonicky.\nMgr. Lucia Tóthová - 0905 202 257\nInformácie o nehnuteľnosti sú zverejnené so súhlasom a vedomím vlastníka.\n245 000 €\n3 402,78 €/m²\nModerný maklér s.r.o.\n3 izbový byt Slovensko Predaj\n245 000 €\n3 402,78 €/m²",
    "category": 3,
-   "price": 249900.0,
+   "price": 245000.0,
    "area": 72.0,
    "room_line": "3 izbový byt",
    "price_on_request": false,
@@ -29761,8 +29783,8 @@
     "district": "Petržalka",
     "rooms": 3,
     "area": 72.0,
-    "price": 249900.0,
-    "ppm2": 3471,
+    "price": 245000.0,
+    "ppm2": 3403,
     "floor": 2,
     "floors_total": 8,
     "balcony": null,
@@ -29784,10 +29806,14 @@
     [
      "2026-12-03",
      249900.0
+    ],
+    [
+     "2026-12-27",
+     245000.0
     ]
    ],
    "group": "nehnutelnosti:Ju4__zGsyYV",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -29845,7 +29871,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju69YrIa5ds",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -30499,7 +30525,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju1Hq9mRerB",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -30558,7 +30584,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju9yrGF8Qwd",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -30782,7 +30808,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuJ95WoCE6I",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -31160,7 +31186,7 @@
    ],
    "group": "nehnutelnosti:JuzDm3g4aLD",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -31277,7 +31303,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju8LpxkLedm",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -31388,7 +31414,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuyfBaLwkPB",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -31554,7 +31580,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju6FznZJr5H",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -31669,7 +31695,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuG-Ch-onUL",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -31735,7 +31761,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuRyUBHSyPD",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -31794,9 +31820,9 @@
    ],
    "group": "nehnutelnosti:JufYhWbwl-D",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuiXW14iRy9": {
    "id": "nehnutelnosti:JuiXW14iRy9",
@@ -31901,7 +31927,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju54yOEH_zH",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32065,7 +32091,7 @@
     ]
    ],
    "group": "nehnutelnosti:JukuKuDnE4h",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32131,7 +32157,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuXFXgOZ3DV",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32194,7 +32220,7 @@
     ]
    ],
    "group": "nehnutelnosti:JupPwF6OnXX",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32348,7 +32374,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuJ8x5nAROE",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32408,7 +32434,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuV63PNnG3z",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32463,7 +32489,7 @@
    ],
    "group": "nehnutelnosti:JuaRTwIL4yV",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -32583,7 +32609,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuP2eKalZa3",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32643,7 +32669,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuIsUvRRA_V",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32705,7 +32731,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju7Z7y3dobf",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32819,7 +32845,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju_bg7ci-OW",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32881,7 +32907,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juoap8PQDtf",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -32937,7 +32963,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuV310cUl8a",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -33001,7 +33027,7 @@
     ]
    ],
    "group": "nehnutelnosti:JufQ6XOTnyR",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -33066,7 +33092,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuvkOfSoHHP",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -33181,7 +33207,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jux61iwlzpQ",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -33355,9 +33381,9 @@
    ],
    "group": "nehnutelnosti:JukCNDvJ2Zv",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuwTJHZDG2i": {
    "id": "nehnutelnosti:JuwTJHZDG2i",
@@ -33623,7 +33649,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuzOso5fOpm",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -33737,7 +33763,7 @@
    ],
    "group": "nehnutelnosti:JugO2EU2cR_",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -33793,7 +33819,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuF7sn5sxvD",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -33853,7 +33879,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jud_COcFNET",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -33969,7 +33995,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jus8uFN8Lym",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -34032,7 +34058,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju6YtBbtjne",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -34202,7 +34228,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuxNLBWFcSm",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -34366,7 +34392,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuG0HPzOge-",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -34430,9 +34456,9 @@
    ],
    "group": "nehnutelnosti:JutxTONG6ME",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuB8Mn8etKo": {
    "id": "nehnutelnosti:JuB8Mn8etKo",
@@ -34713,7 +34739,7 @@
     ]
    ],
    "group": "nehnutelnosti:JufEo_ihVS5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -35040,7 +35066,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juxw3SSjytx",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -35210,7 +35236,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuhBlG2ZnuB",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -35584,7 +35610,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuoIiRvrU2j",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -35642,9 +35668,9 @@
    ],
    "group": "nehnutelnosti:JuRSgGBV3rf",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuLg7mivUmg": {
    "id": "nehnutelnosti:JuLg7mivUmg",
@@ -35699,9 +35725,9 @@
    ],
    "group": "nehnutelnosti:JuLg7mivUmg",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuVFLGLKwEQ": {
    "id": "nehnutelnosti:JuVFLGLKwEQ",
@@ -35758,7 +35784,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuVFLGLKwEQ",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -35819,7 +35845,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuBTflFZ3AT",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -35874,7 +35900,7 @@
    ],
    "group": "nehnutelnosti:Jukwrj27AeI",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -35928,9 +35954,9 @@
    ],
    "group": "nehnutelnosti:JuyljefKsf2",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuRgmKgZ1mT": {
    "id": "nehnutelnosti:JuRgmKgZ1mT",
@@ -35991,7 +36017,7 @@
    ],
    "group": "nehnutelnosti:JuRgmKgZ1mT",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -36050,7 +36076,7 @@
     ]
    ],
    "group": "nehnutelnosti:JujdoV5aPEA",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36164,7 +36190,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuSv9Rxvx2Q",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36324,7 +36350,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju1clrtWOi-",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36374,7 +36400,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juo_RELCYvX",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36424,7 +36450,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuQ1uq-JVOi",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36484,7 +36510,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju4NNZHeEvl",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36542,9 +36568,9 @@
    ],
    "group": "nehnutelnosti:JuLg7mivUmg",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:Ju-MksVBbvm": {
    "id": "nehnutelnosti:Ju-MksVBbvm",
@@ -36603,7 +36629,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju-MksVBbvm",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36663,7 +36689,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju4U0YI8Nr5",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36724,9 +36750,9 @@
    ],
    "group": "nehnutelnosti:JuoDzvSIJEs",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:Juc6bXpQO5b": {
    "id": "nehnutelnosti:Juc6bXpQO5b",
@@ -36786,7 +36812,7 @@
     ]
    ],
    "group": "nehnutelnosti:Juc6bXpQO5b",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36846,7 +36872,7 @@
     ]
    ],
    "group": "nehnutelnosti:JurHmWxCW5J",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36857,7 +36883,7 @@
    "url": "https://www.nehnutelnosti.sk/detail/JuT-IJnOyNV/halo-reality-predaj-trojizbovy-byt-bratislava-petrzalka-luky-jasovska",
    "title": "HALO reality - Predaj, trojizbový byt Bratislava Petržalka, Lúky, Jasovská",
    "location": "Bratislava-Petržalka, okres Bratislava V",
-   "card_text": "HALO reality - Predaj, trojizbový byt Bratislava Petržalka, Lúky, Jasovská\nBratislava-Petržalka, okres Bratislava V\n3 izbový byt\n66 m²\nRealitná kancelária HALO reality a Marián Matušek, kontakt: 0911 107 429, nehnuteľnosť s ID: BA-74643:\nPonúkame na predaj trojizbový byt s výmerou 66 m2 (bez plochy loggie), nachádzajúci sa na Jasovskej ulici v bratislavskej Petržalke, na sídlisku Lúky. Byt je situovaný na 8. poschodí z 12 v zateplenom bytovom dome s dvoma novými výťahmi – osobným a nákladným. Na poschodí sa nachádzajú iba štyri byty. Vstup do bytového domu je zabezpečený elektronickým čipom a kamerovým systémom. K bytu prislúcha zasklená loggia a pivnica na prízemí bytového domu.\nDISPOZÍCIA: Byt pozostáva zo vstupnej chodby, samostatného WC a kúpeľne s vaňou. Priestranná hala je prepojená s obývacou izbou, čím vzniká veľkorysý a vzdušný obytný priestor, z ktorého sa vstupuje do dvoch samostatných izieb a samostatnej kuchyne so vstupom na zasklenú loggiu.\nSTAV NEHNUTEĽNOSTI: Byt prešiel čiastočnou rekonštrukciou, v rámci ktorej bolo zrekonštruované bytové jadro a vymenené elektrické rozvody. V byte sú plastové okná, plávajúce podlahy a vstavané skrine poskytujúce dostatok úložného priestoru.\nSúčasný stav nehnuteľnosti umožňuje novému majiteľovi modernizáciu interiéru podľa vlastných predstáv a potrieb.\nZaujímavým benefitom je ochota súčasného majiteľa v prípade rýchlej dohody zabezpečiť výmenu plávajúcich podláh v rámci kúpnej ceny.\nSúčasťou fotodokumentácie sú aj vizualizácie, ktoré približujú možnosti modernizácie jednotlivých miestností a poukazujú na potenciál tejto nehnuteľnosti.\nBYTOVÝ DOM: Bytový dom je zateplený, má vymenené stúpacie rozvody a disponuje dvoma novými výťahmi – osobným a nákladným. Vstup do bytového domu je zabezpečený čipovým systémom a monitorovaný kamerovým systémom. Na poschodí sa nachádzajú iba štyri byty, pričom prístup k nim je zabezpečený samostatnými uzamykateľnými dverami, čo poskytuje obyvateľom vyššiu mieru súkromia a bezpečnosti.\nVÝHODY: - Praktická dispozícia s priestrannou obývacou halou\n- Zasklená loggia so vstupom z kuchyne\n- Zrekonštruované bytové jadro a elektrické rozvody\n- Možnosť výmeny plávajúcich podláh v rámci kúpnej ceny pri rýchlej dohode\n- Pivnica na prízemí bytového domu\n- Zateplený bytový dom s dvoma novými výťahmi\n- Uzamykateľná chodba so štyrmi bytmi\n- Výborná občianska vybavenosť v pešej dostupnosti\n- Výborná dostupnosť MHD a novej električkovej trate\n- Rýchle napojenie na obchvat Bratislavy\n- Blízkosť jazera Veľký Draždiak a petržalskej hrádze\n- Možnosť modernizácie interiéru podľa vlastných predstáv\nMESAČNÉ NÁKLADY: Budú doplnené po upresnení údajov od majiteľa nehnuteľnosti.\nLOKALITA: Jasovská ulica sa nachádza v južnej časti bratislavskej Petržalky, na sídlisku Lúky. Lokalita ponúka výbornú občiansku vybavenosť, dopravnú dostupnosť a množstvo možností na športové vyžitie, rekreáciu a oddych.\nV pešej dostupnosti sa nachádzajú potraviny, školy, materské školy, zdravotné stredisko, nemocnica a ďalšie služby potrebné pre každodenný život.\nPriamo pri bytovom dome sa nachádza zastávka MHD s výborným napojením na novú električkovú trať, ktorá zabezpečuje pohodlné spojenie s centrom Bratislavy. Veľkou výhodou pre motoristov je napojenie na obchvat Bratislavy približne do jednej minúty jazdy autom.\nV pešej dostupnosti sa nachádza obľúbené jazero Veľký Draždiak, ktoré ponúka možnosti na kúpanie, plávanie, beh, rekreačné prechádzky či príjemné posedenie v miestnych bufetoch, z ktorých niektoré sú otvorené celoročne.\nMilovníci športu a aktívneho oddychu určite ocenia aj blízkosť petržalskej hrádze, ktorá poskytuje výborné podmienky na cyklistiku, kolieskové korčuľovanie, beh či prechádzky.\nLokalita tak spája komfort mestského bývania s možnosťou trávenia voľného času v prírode bez nutnosti využívať automobil.\nNÁZOR MAKLÉRA: Na tomto byte oceňujem predovšetkým jeho dispozíciu a polohu. Prepojením haly s obývacou izbou vznikol príjemný a priestranný obytný priestor, v ktorom môže rodina spoločne tráviť čas.\nNehnuteľnosť má veľký potenciál a svojmu budúcemu majiteľovi ponúka možnosť vytvoriť si domov podľa vlastných predstáv. Pozitívne hodnotím aj stav bytového domu a ústretový prístup majiteľa, ktorý je pri rýchlej dohode ochotný zabezpečiť výmenu plávajúcich podláh v rámci kúpnej ceny.\nOsobne by som tento byt odporučil najmä mladým rodinám s deťmi. Všetko potrebné pre každodenný život máte v pešej dostupnosti a zároveň nemusíte cestovať za športom, prírodou či oddychom. Práve v tom vidím veľkú výhodu bývania v tejto lokalite.\n.\nCena za nehnuteľnosť je KONEČNÁ, vrátane provízie, právneho servisu zabezpečeného advokátom, poradenstva, základného správneho poplatku na katastri a hypotekárnych služieb (viac na našej webovej stránke).\nU NÁS MÁTE ISTOTU: --------------------------------------------------------\n- sme JEDNOTKA na SLOVENSKOM REALITNOM TRHU, predávame 1 000 nehnuteľností ročne\n- prvotriedny servis a služby po celom Slovensku, predávali sme už viac ako 70 000 NEHNUTEĽNOSTÍ\n- na našom webe nájdete už viac ako 5500 recenzií aj s fotkami našich spokojných klientov\n- pre vašu bezpečnosť sme nestranná strana pri prevode nehnuteľnosti\n- profesionálne obhliadky s pravidelne preškolovanými profesionálnymi maklérmi\n- už vo väčšine lokalít robíme aj 3D skeny, videoobhliadky a pôdorysy nehnuteľnosti\n- zmluvy garantované právnikom, dohľad nad prevodom nehnuteľnosti podľa zákona\n- poradíme vám ako najlepšie predať/kúpiť nehnuteľnosť\n- bezplatné hypotekárne služby našich partnerov\n- sme členom ZDRUŽENIA REALITNÝCH KANCELÁRIÍ SLOVENSKA - ZRKS\n-----------------------------------------------------------------------------\nNehnuteľnosť predávate/kupujete jeden-dvakrát za život, nechajte to na profesionálov v realitách, ktorým DÔVERUJÚ TISÍCE PREDÁVAJÚCICH PO CELOM SLOVENSKU.\n267 500 €\n4 053,03 €/m²\nHALO reality, s.r.o.\n3 izbový byt Bratislava-Petržalka Predaj\n267 500 €\n4 053,03 €/m²",
+   "card_text": "HALO reality - Predaj, trojizbový byt Bratislava Petržalka, Lúky, Jasovská\nBratislava-Petržalka, okres Bratislava V\n3 izbový byt\n66 m²\nRealitná kancelária HALO reality a Marián Matušek, kontakt: 0911 107 429, nehnuteľnosť s ID: BA-74643:\nPonúkame na predaj trojizbový byt s výmerou 66 m2 (bez plochy loggie), nachádzajúci sa na Jasovskej ulici v bratislavskej Petržalke, na sídlisku Lúky. Byt je situovaný na 8. poschodí z 12 v zateplenom bytovom dome s dvoma novými výťahmi – osobným a nákladným. Na poschodí sa nachádzajú iba štyri byty. Vstup do bytového domu je zabezpečený elektronickým čipom a kamerovým systémom. K bytu prislúcha zasklená loggia a pivnica na prízemí bytového domu.\nDISPOZÍCIA: Byt pozostáva zo vstupnej chodby, samostatného WC a kúpeľne s vaňou. Priestranná hala je prepojená s obývacou izbou, čím vzniká veľkorysý a vzdušný obytný priestor, z ktorého sa vstupuje do dvoch samostatných izieb a samostatnej kuchyne so vstupom na zasklenú loggiu.\nSTAV NEHNUTEĽNOSTI: Byt prešiel čiastočnou rekonštrukciou, v rámci ktorej bolo zrekonštruované bytové jadro a vymenené elektrické rozvody. V byte sú plastové okná, plávajúce podlahy a vstavané skrine poskytujúce dostatok úložného priestoru.\nSúčasný stav nehnuteľnosti umožňuje novému majiteľovi modernizáciu interiéru podľa vlastných predstáv a potrieb.\nZaujímavým benefitom je ochota súčasného majiteľa v prípade rýchlej dohody zabezpečiť výmenu plávajúcich podláh v rámci kúpnej ceny.\nSúčasťou fotodokumentácie sú aj vizualizácie, ktoré približujú možnosti modernizácie jednotlivých miestností a poukazujú na potenciál tejto nehnuteľnosti.\nBYTOVÝ DOM: Bytový dom je zateplený, má vymenené stúpacie rozvody a disponuje dvoma novými výťahmi – osobným a nákladným. Vstup do bytového domu je zabezpečený čipovým systémom a monitorovaný kamerovým systémom. Na poschodí sa nachádzajú iba štyri byty, pričom prístup k nim je zabezpečený samostatnými uzamykateľnými dverami, čo poskytuje obyvateľom vyššiu mieru súkromia a bezpečnosti.\nVÝHODY: - Praktická dispozícia s priestrannou obývacou halou\n- Zasklená loggia so vstupom z kuchyne\n- Zrekonštruované bytové jadro a elektrické rozvody\n- Možnosť výmeny plávajúcich podláh v rámci kúpnej ceny pri rýchlej dohode\n- Pivnica na prízemí bytového domu\n- Zateplený bytový dom s dvoma novými výťahmi\n- Uzamykateľná chodba so štyrmi bytmi\n- Výborná občianska vybavenosť v pešej dostupnosti\n- Výborná dostupnosť MHD a novej električkovej trate\n- Rýchle napojenie na obchvat Bratislavy\n- Blízkosť jazera Veľký Draždiak a petržalskej hrádze\n- Možnosť modernizácie interiéru podľa vlastných predstáv\nMESAČNÉ NÁKLADY: Budú doplnené po upresnení údajov od majiteľa nehnuteľnosti.\nLOKALITA: Jasovská ulica sa nachádza v južnej časti bratislavskej Petržalky, na sídlisku Lúky. Lokalita ponúka výbornú občiansku vybavenosť, dopravnú dostupnosť a množstvo možností na športové vyžitie, rekreáciu a oddych.\nV pešej dostupnosti sa nachádzajú potraviny, školy, materské školy, zdravotné stredisko, nemocnica a ďalšie služby potrebné pre každodenný život.\nPriamo pri bytovom dome sa nachádza zastávka MHD s výborným napojením na novú električkovú trať, ktorá zabezpečuje pohodlné spojenie s centrom Bratislavy. Veľkou výhodou pre motoristov je napojenie na obchvat Bratislavy približne do jednej minúty jazdy autom.\nV pešej dostupnosti sa nachádza obľúbené jazero Veľký Draždiak, ktoré ponúka možnosti na kúpanie, plávanie, beh, rekreačné prechádzky či príjemné posedenie v miestnych bufetoch, z ktorých niektoré sú otvorené celoročne.\nMilovníci športu a aktívneho oddychu určite ocenia aj blízkosť petržalskej hrádze, ktorá poskytuje výborné podmienky na cyklistiku, kolieskové korčuľovanie, beh či prechádzky.\nLokalita tak spája komfort mestského bývania s možnosťou trávenia voľného času v prírode bez nutnosti využívať automobil.\nNÁZOR MAKLÉRA: Na tomto byte oceňujem predovšetkým jeho dispozíciu a polohu. Prepojením haly s obývacou izbou vznikol príjemný a priestranný obytný priestor, v ktorom môže rodina spoločne tráviť čas.\nNehnuteľnosť má veľký potenciál a svojmu budúcemu majiteľovi ponúka možnosť vytvoriť si domov podľa vlastných predstáv. Pozitívne hodnotím aj stav bytového domu a ústretový prístup majiteľa, ktorý je pri rýchlej dohode ochotný zabezpečiť výmenu plávajúcich podláh v rámci kúpnej ceny.\nOsobne by som tento byt odporučil najmä mladým rodinám s deťmi. Všetko potrebné pre každodenný život máte v pešej dostupnosti a zároveň nemusíte cestovať za športom, prírodou či oddychom. Práve v tom vidím veľkú výhodu bývania v tejto lokalite.\n.\nCena za nehnuteľnosť je KONEČNÁ, vrátane provízie, právneho servisu zabezpečeného advokátom, poradenstva, základného správneho poplatku na katastri a hypotekárnych služieb (viac na našej webovej stránke).\nU NÁS MÁTE ISTOTU: --------------------------------------------------------\n- sme JEDNOTKA na SLOVENSKOM REALITNOM TRHU, predávame 1 000 nehnuteľností ročne\n- prvotriedny servis a služby po celom Slovensku, predávali sme už viac ako 70 000 NEHNUTEĽNOSTÍ\n- na našom webe nájdete už viac ako 5500 recenzií aj s fotkami našich spokojných klientov\n- pre vašu bezpečnosť sme nestranná strana pri prevode nehnuteľnosti\n- profesionálne obhliadky s pravidelne preškolovanými profesionálnymi maklérmi\n- už vo väčšine lokalít robíme aj 3D skeny, videoobhliadky a pôdorysy nehnuteľnosti\n- zmluvy garantované právnikom, dohľad nad prevodom nehnuteľnosti podľa zákona\n- poradíme vám ako najlepšie predať/kúpiť nehnuteľnosť\n- bezplatné hypotekárne služby našich partnerov\n- sme členom ZDRUŽENIA REALITNÝCH KANCELÁRIÍ SLOVENSKA - ZRKS\n-----------------------------------------------------------------------------\nNehnuteľnosť predávate/kupujete jeden-dvakrát za život, nechajte to na profesionálov v realitách, ktorým DÔVERUJÚ TISÍCE PREDÁVAJÚCICH PO CELOM SLOVENSKU - u nás nájdete viac ako 1 300 aktuálnych ponúk.\n267 500 €\n4 053,03 €/m²\nHALO reality, s.r.o.\n3 izbový byt Bratislava-Petržalka Predaj\n267 500 €\n4 053,03 €/m²",
    "category": 3,
    "price": 267500.0,
    "area": 66.0,
@@ -36908,7 +36934,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuT-IJnOyNV",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -36966,7 +36992,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuVz9CUlAub",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37026,7 +37052,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuQWY_-OhUU",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37141,7 +37167,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuTnCLdLTNB",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37250,7 +37276,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju-09UM0f4U",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37305,7 +37331,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuUCepUewlw",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37476,7 +37502,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jucad0ikXso",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37536,7 +37562,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuvTCzpHp1I",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37598,7 +37624,7 @@
     ]
    ],
    "group": "nehnutelnosti:JucZ_8CbP0f",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37662,7 +37688,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuirVvPFgOW",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37778,7 +37804,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuiDQbo1nwJ",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -37840,9 +37866,9 @@
    ],
    "group": "nehnutelnosti:JuzU30JJopu",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuPiQHl0Omh": {
    "id": "nehnutelnosti:JuPiQHl0Omh",
@@ -37901,9 +37927,9 @@
    ],
    "group": "nehnutelnosti:JuyJL3pgpcZ",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuK0ZFjVUEj": {
    "id": "nehnutelnosti:JuK0ZFjVUEj",
@@ -37959,7 +37985,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuK0ZFjVUEj",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -38074,7 +38100,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuK07NYZgqp",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -38133,7 +38159,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju4NgHc_S_y",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -38195,7 +38221,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuQKPH7n3bl",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -38310,7 +38336,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jugu756xXqy",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -38371,7 +38397,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jugu756xXqy",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -38746,7 +38772,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuG_c2eS92_",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -38805,7 +38831,7 @@
     ]
    ],
    "group": "nehnutelnosti:JujMbuD4S08",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -38869,9 +38895,9 @@
    ],
    "group": "nehnutelnosti:Ju72qrSwppR",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JufxoTgc-8E": {
    "id": "nehnutelnosti:JufxoTgc-8E",
@@ -38930,7 +38956,7 @@
     ]
    ],
    "group": "nehnutelnosti:JukFpMP4-WU",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -38980,7 +39006,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuJQt7klCt3",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39038,7 +39064,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuZ3LL9XM4P",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39101,9 +39127,9 @@
    ],
    "group": "nehnutelnosti:JuZwbnkGzz7",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuleK0cT9Db": {
    "id": "nehnutelnosti:JuleK0cT9Db",
@@ -39162,7 +39188,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuleK0cT9Db",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39218,7 +39244,7 @@
     ]
    ],
    "group": "nehnutelnosti:Jurc3moK9MQ",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39282,9 +39308,9 @@
    ],
    "group": "nehnutelnosti:JuIrY09LDhX",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JubFaxoDgUN": {
    "id": "nehnutelnosti:JubFaxoDgUN",
@@ -39343,7 +39369,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuxNLBWFcSm",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39402,7 +39428,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju9e6lAX5Rb",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39462,9 +39488,9 @@
    ],
    "group": "nehnutelnosti:JueTX9nLrub",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuWgfIFl-LD": {
    "id": "nehnutelnosti:JuWgfIFl-LD",
@@ -39522,9 +39548,9 @@
    ],
    "group": "nehnutelnosti:JuyHXPbTd4n",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuT0PFSHARw": {
    "id": "nehnutelnosti:JuT0PFSHARw",
@@ -39584,9 +39610,9 @@
    ],
    "group": "nehnutelnosti:JuT0PFSHARw",
    "last_seen": "2026-12-21",
-   "missed_runs": 1,
-   "active": true,
-   "removed_on": null
+   "missed_runs": 2,
+   "active": false,
+   "removed_on": "2026-12-27"
   },
   "nehnutelnosti:JuhFrpA-dSS": {
    "id": "nehnutelnosti:JuhFrpA-dSS",
@@ -39642,7 +39668,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuuGLBZvbqR",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39704,7 +39730,7 @@
     ]
    ],
    "group": "nehnutelnosti:JurtEDIBOkP",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39764,7 +39790,7 @@
     ]
    ],
    "group": "nehnutelnosti:Junxv1s7U95",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39821,7 +39847,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuUIhw1unPV",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39880,7 +39906,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuwGOOQhxCh",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -39940,7 +39966,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuUP0uIlyIA",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40000,7 +40026,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuBsVuOYxJa",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40061,7 +40087,7 @@
     ]
    ],
    "group": "nehnutelnosti:JumxncElEnq",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40122,7 +40148,7 @@
     ]
    ],
    "group": "nehnutelnosti:JumxncElEnq",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40176,7 +40202,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuNOozjQXFi",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40230,7 +40256,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuyljefKsf2",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40290,7 +40316,7 @@
     ]
    ],
    "group": "nehnutelnosti:JukCNDvJ2Zv",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40351,7 +40377,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuyJL3pgpcZ",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40411,7 +40437,7 @@
    ],
    "group": "nehnutelnosti:JueTX9nLrub",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -40471,7 +40497,7 @@
    ],
    "group": "nehnutelnosti:JuyHXPbTd4n",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -40529,7 +40555,7 @@
    ],
    "group": "nehnutelnosti:Ju_IZftPGpS",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -40586,7 +40612,7 @@
    ],
    "group": "nehnutelnosti:JuSGDsdrs2X",
    "last_seen": "2026-12-24",
-   "missed_runs": 0,
+   "missed_runs": 1,
    "active": true,
    "removed_on": null
   },
@@ -40646,7 +40672,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuzU30JJopu",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40709,7 +40735,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuVvFJ_5f24",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40768,7 +40794,7 @@
     ]
    ],
    "group": "nehnutelnosti:JuIeofPvbYu",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40825,7 +40851,7 @@
     ]
    ],
    "group": "nehnutelnosti:Ju-AY0-hCQy",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40882,7 +40908,464 @@
     ]
    ],
    "group": "nehnutelnosti:Juitr7m60yE",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
+  },
+  "nehnutelnosti:JuYM-H5_M42": {
+   "id": "nehnutelnosti:JuYM-H5_M42",
+   "source": "nehnutelnosti",
+   "url": "https://www.nehnutelnosti.sk/detail/JuYM-H5_M42/predam-byt-po-komoletnej-rekonstrukcii",
+   "title": "Predam Byt po komoletnej rekonstrukcii",
+   "location": "Súmračná, Bratislava-Ružinov, okres Bratislava II",
+   "card_text": "PREMIUM\nPredam Byt po komoletnej rekonstrukcii\nSúmračná, Bratislava-Ružinov, okres Bratislava II\n3 izbový byt\n69 m²\nCena 284 990€Predam kompletne zrekonstruovany 3 izbovy byt na Sumracnej ulici v Ruzinove . Celkova rozloha bytu aj s prislusenstvom a loggiou je 69,23 m2 a nachadza sa na 4.poschodi bytoveho domu s vytahom. Byt je otoceny na dve svetove strany.\nByt presiel kompletnou rekonstrukciou pri ktorej boli menene rozvody elektriny vratane vypinacov a zasuviek, poistkovej skrine, rozvody vody a odpadu,  nove zaluzie, nove stierky a farebne umyvatelne malovky, plavajuce podlahy, interierove dvere a bezpecnostne vchodove dvere , nove radiatory, znizene sadrokartonove stropy v celom byte, klimatizacia v obyvacke.\nByt pozostava z velkej vstupnej chodby v ktorej je na mieru vyrobeny nabytok, dalej z veľkej izby v ktorej je vstavaná skrina na mieru, z dalsej samostatnej izby v ktorej je tiez skrina na mieru, z kupelni v ktorej sa nachadza vana a umyvadlo so skrinkou. Kuchyna  v ktorej je kuchynska linka vyrobena na mieru je prepojena s obyvackou(kvalitne znackove spotrebice).\nV blizkosti je vyborna obcianska vybavenost, vyborne dopravne spojenie\nRK volat iba v pripade konkretneho klienta\n284 990 €\n4 130,29 €/m²\n3 izbový byt Slovensko Predaj\n284 990 €\n4 130,29 €/m²",
+   "category": 3,
+   "price": 284990.0,
+   "area": 69.0,
+   "room_line": "3 izbový byt",
+   "price_on_request": false,
+   "detail_text": "Plocha bytu: 69 m²\nZastavaná plocha: 69 m²\nCena 284 990€Predam kompletne zrekonstruovany 3 izbovy byt na Sumracnej ulici v Ruzinove . Celkova rozloha bytu aj s prislusenstvom a loggiou je 69,23 m2 a nachadza sa na 4.poschodi bytoveho domu s vytahom. Byt je otoceny na dve svetove strany.\nByt presiel kompletnou rekonstrukciou pri ktorej boli menene rozvody elektriny vratane vypinacov a zasuviek, poistkovej skrine, rozvody vody a odpadu,  nove zaluzie, nove stierky a farebne umyvatelne malovky, plavajuce podlahy, interierove dvere a bezpecnostne vchodove dvere , nove radiatory, znizene sadrokartonove stropy v celom byte, klimatizacia v obyvacke.\nByt pozostava z velkej vstupnej chodby v ktorej je na mieru vyrobeny nabytok, dalej z veľkej izby v ktorej je vstavaná skrina na mieru, z dalsej samostatnej izby v ktorej je tiez skrina na mieru, z kupelni v ktorej sa nachadza vana a umyvadlo so skrinkou. Kuchyna  v ktorej je kuchynska linka vyrobena na mieru je prepojena s obyvackou(kvalitne znackove spotrebice).\nV blizkosti je vyborna obcianska vybavenost, vyborne dopravne spojenie\nRK volat iba v pripade konkretneho klienta",
+   "params": {
+    "Plocha bytu": "69 m²",
+    "Zastavaná plocha": "69 m²"
+   },
+   "structured_condition": "Kompletná rekonštrukcia",
+   "detail_price": 284990.0,
+   "inactive": false,
+   "parser_version": 2,
+   "eval": {
+    "status": "near",
+    "district": "Ružinov",
+    "rooms": 3,
+    "area": 69.0,
+    "price": 284990.0,
+    "ppm2": 4130,
+    "floor": 4,
+    "floors_total": null,
+    "balcony": true,
+    "cellar": null,
+    "condition": "renovated",
+    "excluded": [],
+    "unknown": [],
+    "flags": []
+   },
+   "fp": "2a84c8e468765947",
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     284990.0
+    ]
+   ],
+   "group": "nehnutelnosti:JuJ8x5nAROE",
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
+  },
+  "nehnutelnosti:JuXdG6Rr0le": {
+   "id": "nehnutelnosti:JuXdG6Rr0le",
+   "source": "nehnutelnosti",
+   "url": "https://www.nehnutelnosti.sk/detail/JuXdG6Rr0le/na-predaj-3-izbovy-byt-6801-m2-pribosova-karlova-ves",
+   "title": "NA PREDAJ -3 IZBOVÝ BYT -68,01 m2- PRIBIŠOVÁ -Karlová ves",
+   "location": "Pribišova, Bratislava-Karlova Ves, okres Bratislava IV",
+   "card_text": "TOP\nNA PREDAJ -3 IZBOVÝ BYT -68,01 m2- PRIBIŠOVÁ -Karlová ves\nPribišova, Bratislava-Karlova Ves, okres Bratislava IV\n3 izbový byt\n68.01 m²\nPonúkame na predaj 3-izbový byt na Pribišovej ulici v obľúbenej lokalite Bratislava – Karlova Ves, Dlhé diely.\nByt sa nachádza na 6. poschodí zo 7 v bytovom dome s výťahom.\nByt má praktickú dispozíciu, tri samostatné nepriechodné izby a loggiu s orientáciou na východ. Vďaka svojej polohe a dispozícii predstavuje príjemné bývanie pre rodinu, pár alebo aj ako investičnú príležitosť.\nZÁKLADNÉ INFORMÁCIE\n* 3-izbový byt\n* Ulica: Pribišova , Bratislava – Karlova Ves\n* Poschodie: 6. z 7\n* Výťah\n* Podlahová plocha bytu: 63,73 m²\n* Loggia: 2,61 m²\n* Pivnica: 1,67 m²\n* Celková výmera vrátane loggie a pivnice: 68,01 m²\n* kočikáreň\nDISPOZÍCIA\nByt pozostáva z troch samostatných, nepriechodných izieb – obývacej izby, spálne a detskej izby. Ďalej ho tvorí samostatná kuchyňa s priamym vstupom na loggiu, vstupná chodba a kúpeľňa spojená s WC, vybavená vaňou.\nORIENTÁCIA A STAV BYTU\nObývacia izba a spálňa sú orientované na západ, detská izba a kuchyňa s loggiou na východ.\nByt prešiel Kompletnou rekonštrukciou približne pred 28 rokmi a odvtedy bol priebežne udržiavaný. V roku 2015 bola v celom byte obnovená stierka a realizovaná nová maľovka. Súčasťou úprav bolo aj obloženie steny za sporákom, výmena elektrických vypínačov a zásuviek a osadenie nových parapetných dosiek v obývacej izbe a spálni. V roku 2023 bol byt opätovne vymaľovaný.\nByt je obývateľný bez nutnosti okamžitej rekonštrukcie.\nBytový dom má zrekonštruované spoločné priestory vrátane výťahu a vymenené stúpačky.\nOBČIANSKA VYBAVENOSŤ A LOKALITA\nLokalita Dlhých dielov ponúka príjemné bývanie s dobrou občianskou vybavenosťou a blízkosťou zelene. V pešej dostupnosti od bytového domu sa nachádza:\n* Autobusová zastávka Matejkova – cca 2 minúty\n* BILLA – cca 4 minúty\n* Drogéria dm – cca 4 minúty\n* Základná škola Alexandra Dubčeka – cca 4 minúty\nV okolí sa nachádzajú aj materské školy, detské ihriská, ďalšie obchody a služby. Na oddych a prechádzky v prírode je k dispozícii neďaleký lesík.\nCena nehnuteľnosti je 234 900 €.\nCena zahŕňa províziu realitnej kancelárie, vypracovanie rezervačnej a kúpnej zmluvy a kompletný servis spojený s prevodom nehnuteľnosti.\nAk vás táto nehnuteľnosť zaujala a hľadáte bývanie v príjemnej lokalite s dobrou občianskou vybavenosťou, neváhajte ma kontaktovať.\n234 900 €\n3 453,9 €/m²\n3 izbový byt Slovensko Predaj\n234 900 €\n3 453,9 €/m²",
+   "category": 3,
+   "price": 234900.0,
+   "area": 68.01,
+   "room_line": "3 izbový byt",
+   "price_on_request": false,
+   "detail_text": "Plocha bytu: 68 m²\nPonúkame na predaj 3-izbový byt na Pribišovej ulici v obľúbenej lokalite Bratislava – Karlova Ves, Dlhé diely.\nByt sa nachádza na 6. poschodí zo 7 v bytovom dome s výťahom.\nByt má praktickú dispozíciu, tri samostatné nepriechodné izby a loggiu s orientáciou na východ. Vďaka svojej polohe a dispozícii predstavuje príjemné bývanie pre rodinu, pár alebo aj ako investičnú príležitosť.\nZÁKLADNÉ INFORMÁCIE\n* 3-izbový byt\n* Ulica: Pribišova , Bratislava – Karlova Ves\n* Poschodie: 6. z 7\n* Výťah\n* Podlahová plocha bytu: 63,73 m²\n* Loggia: 2,61 m²\n* Pivnica: 1,67 m²\n* Celková výmera vrátane loggie a pivnice: 68,01 m²\n* kočikáreň\nDISPOZÍCIA\nByt pozostáva z troch samostatných, nepriechodných izieb – obývacej izby, spálne a detskej izby. Ďalej ho tvorí samostatná kuchyňa s priamym vstupom na loggiu, vstupná chodba a kúpeľňa spojená s WC, vybavená vaňou.\nORIENTÁCIA A STAV BYTU\nObývacia izba a spálňa sú orientované na západ, detská izba a kuchyňa s loggiou na východ.\nByt prešiel Kompletnou rekonštrukciou približne pred 28 rokmi a odvtedy bol priebežne udržiavaný. V roku 2015 bola v celom byte obnovená stierka a realizovaná nová maľovka. Súčasťou úprav bolo aj obloženie steny za sporákom, výmena elektrických vypínačov a zásuviek a osadenie nových parapetných dosiek v obývacej izbe a spálni. V roku 2023 bol byt opätovne vymaľovaný.\nByt je obývateľný bez nutnosti okamžitej rekonštrukcie.\nBytový dom má zrekonštruované spoločné priestory vrátane výťahu a vymenené stúpačky.\nOBČIANSKA VYBAVENOSŤ A LOKALITA\nLokalita Dlhých dielov ponúka príjemné bývanie s dobrou občianskou vybavenosťou a blízkosťou zelene. V pešej dostupnosti od bytového domu sa nachádza:\n* Autobusová zastávka Matejkova – cca 2 minúty\n* BILLA – cca 4 minúty\n* Drogéria dm – cca 4 minúty\n* Základná škola Alexandra Dubčeka – cca 4 minúty\nV okolí sa nachádzajú aj materské školy, detské ihriská, ďalšie obchody a služby. Na oddych a prechádzky v prírode je k dispozícii neďaleký lesík.\nCena nehnuteľnosti je 234 900 €.\nCena zahŕňa províziu realitnej kancelárie, vypracovanie rezervačnej a kúpnej zmluvy a kompletný servis spojený s prevodom nehnuteľnosti.\nAk vás táto nehnuteľnosť zaujala a hľadáte bývanie v príjemnej lokalite s dobrou občianskou vybavenosťou, neváhajte ma kontaktovať.",
+   "params": {
+    "Plocha bytu": "68 m²"
+   },
+   "structured_condition": "Čiastočná rekonštrukcia",
+   "detail_price": 234900.0,
+   "inactive": false,
+   "parser_version": 2,
+   "eval": {
+    "status": "match",
+    "district": "Karlova Ves",
+    "rooms": 3,
+    "area": 68.01,
+    "price": 234900.0,
+    "ppm2": 3454,
+    "floor": 6,
+    "floors_total": 7,
+    "balcony": true,
+    "cellar": true,
+    "condition": "partial",
+    "excluded": [],
+    "unknown": [],
+    "flags": []
+   },
+   "fp": "6d40ffa3222b31d8",
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     234900.0
+    ]
+   ],
+   "group": "nehnutelnosti:JuXdG6Rr0le",
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
+  },
+  "nehnutelnosti:JuZquW893gG": {
+   "id": "nehnutelnosti:JuZquW893gG",
+   "source": "nehnutelnosti",
+   "url": "https://www.nehnutelnosti.sk/detail/JuZquW893gG/velkometrazny-3-izbovy-byt-s-2-loggiou-76-m2-namestie-hraniciarov-petrzalka",
+   "title": "Veľkometrážny 3-izbový byt s 2× loggiou, 76 m² – Námestie hraničiarov, Petržalka",
+   "location": "Námestie hraničiarov, Bratislava-Petržalka, okres Bratislava V",
+   "card_text": "Veľkometrážny 3-izbový byt s 2× loggiou, 76 m² – Námestie hraničiarov, Petržalka\nNámestie hraničiarov, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n76 m²\nNOVINKA NA TRHU\nHľadáte priestranný byt v etablovanom centre Petržalky, ktorý si môžete prerobiť presne podľa vlastného vkusu – bez toho, aby ste platili za cudziu rekonštrukciu? Realitná kancelária EPIC HOME ponúka na predaj veľkometrážny 3-izbový byt s úžitkovou plochou 76 m², dvoma loggiami a pivničnou kobkou (1,5 m²) na prízemí. Byt sa nachádza na 2. poschodí v bytovom dome s výťahom vo vyhľadávanej lokalite, v samotnom srdci Petržalky na obľúbenom Námestí hraničiarov v Bratislave.\nIde o pekný pôvodný stav, ktorý však už má za sebou dôležitý krok – vymenené plastové okná a novšiu elektrickú poistkovú skriňu. Všetko ostatné je čisté plátno pripravené na modernú rekonštrukciu podľa vašich predstáv. Celý dom má vymenené stupačky.\nHLAVNÉ VÝHODY\nVeľkorysá výmera 76 m² + 2× loggia + 1,5 m² pivničná kobka na prízemí\nIdeálna orientácia na dve svetové strany (V/Z) – byt je krásne presvetlený a prirodzene vetrateľný\nVymenené plastové okná + elektrická poistková skriňa\nVariabilný pôvodný stav – možnosť dispozičných úprav a vytvorenia moderného otvoreného priestoru\nVýťah v bytovom dome priamo na poschodí\nVymenené stupačky\nTop adresa strednej Petržalky – školy, škôlky, gymnáziá, potraviny aj MHD doslova na pár krokov\nDISPOZÍCIA A VÝMERY\nByt má veľmi logické a vzdušné usporiadanie s veľkou vstupnou chodbou a mimoriadne priestrannou obývacou izbou, ktorá tvorí prirodzené srdce domova. Z obývačky sa dostanete priamo na zasklennú loggiu, ktorá je orientovaná na západ smerom do vnútrobloku. V byte nájdete ešte dve samostatné izby, zo spálne je tiež výstup na druhú loggiu, samostatnú kuchyňu, samostatnú kúpeľňu a WC.\nPozostáva z:\nVeľkorysá chodba / predsieň (cca 12,2 m² + druhá chodba cca 6,5 m²) – dostatok priestoru na vstavané skrine a úložné systémy\nObrovská obývacia izba (cca 21,8 m²) – s výstupom na 1. loggiu (cca 4,3 m²) a možnosťou dispozičného prepojenia či prerábky podľa vlastného konceptu\nSamostatná spálňa (cca 13,1 m²) – s výstupom na 2. loggiu (cca 4,3 m²)\nDruhá nepriechodná izba / detská izba alebo pracovňa (cca 12,4 m²)\nSamostatná kuchyňa (cca 6,8 m²)\nKúpeľňa (cca 2,6 m²) a samostatné WC (cca 0,9 m²)\nPivničná kobka (1,5 m²) – klasická latková, nachádza sa na prízemí\n(Poznámka: Výmery jednotlivých miestností sú orientačné podľa pôdorysu – celková plocha bytu je 76 m² + 2× loggia + 1,5 m² pivničná kobka.)\nTECHNICKÝ STAV A MOŽNOSŤ PRERÁBKY\nByt je v pôvodnom stave, určený na kompletnú rekonštrukciu (elektroinštalácia v byte, jadro, podlahy, kuchynská linka aj dvere sú pôvodné). Veľkou výhodou však je, že plastové okná sú už vymenené, rovnako aj elektrická poistková skriňa.\nPráve pôvodný stav v kombinácii s 76 m² plochy dáva budúcemu majiteľovi úplnú slobodu – môžete si navrhnúť moderný byt pre rodinu s troma plnohodnotnými izbami, alebo využiť potenciál obrovského obývacieho priestoru a vytvoriť si reprezentatívne mestské bývanie presne na mieru.\nBytový dom je zateplený, vstupná brána je na magneický čip, prízemie má dva vstupy, chránený kamerovým systémom, nové výťahy.\nODPORÚČANIE MAKLÉRA\nTento byt odporúčam predovšetkým rodinám s deťmi, ktoré ocenia nielen veľkorysé metre štvorcové a dve loggie, ale najmä pešiu dostupnosť základných škôl, gymnázií a škôlok bez ranného stresu v aute. Rovnako je to skvelá príležitosť pre páry alebo investorov, ktorí vedia oceniť hodnotu poctivej rekonštrukcie v lokalite, po ktorej bude v Bratislave vždy silný dopyt – či už na vlastné bývanie, alebo na dlhodobý prenájom.\nLOKALITA – STRED PETRŽALKY (NÁMESTIE HRANIČIAROV)\nNámestie hraničiarov patrí medzi najvyhľadávanejšie a najpraktickejšie časti Petržalky s kompletnou občianskou vybavenosťou priamo pod oknami:\nŠkoly a vzdelávanie: V pešom okolí sa nachádza hustá sieť materských, základných aj stredných škôl vrátane gymnázií a dobrá dostupnosť k vysokým školám.\nObchody a služby: Potraviny, menšie prevádzky, lekárne, pošta a služby pre každodenný život sú dostupné bez nutnosti cestovania.\nMHD a doprava: Priamo pri dome sa nachádzajú zastávky MHD s rýchlym a pohodlným napojením do centra mesta (Staré Mesto) aj do ostatných mestských častí.\nPetržalka pre voľný čas: V okolí nechýba zeleň, cyklotrasy, detské ihriská ani priestor na prechádzky či športovanie – všetko, čo robí z Petržalky funkčnú a plnohodnotnú mestskú časť pre život.\nCENA\n259.000 €\n(Cena je vrátane kompletného právneho servisu, vypracovania zmlúv a poplatkov spojených s prevodom vlastníckeho práva.)\nKONTAKT\nZaujala vás táto ponuka? Radi vám byt osobne predstavíme a ukážeme jeho potenciál priamo na mieste.\nVolajte, píšte – tešíme sa na vás na obhliadke!\nMgr. Michal Gró, RSc.\nTelefón: 0911 667 988\nE-mail: grof@epichome.sk\n259 000 €\n3 407,89 €/m²\nRealitné kancelárie Slovenska\n3 izbový byt Bratislava-Petržalka Predaj\n259 000 €\n3 407,89 €/m²",
+   "category": 3,
+   "price": 259000.0,
+   "area": 76.0,
+   "room_line": "3 izbový byt",
+   "price_on_request": false,
+   "detail_text": "Plocha bytu: 76 m²\nPodlažie: 2/12 + výťah\nRok výstavby: 1976\nEnergetický certifikát: nie je\nVybavenie: Výťah\nUmiestnenie: Ďalšie nadzemné podlažie\nOrientácia: Západná, Východná\nVlastníctvo: Osobné\nVykurovanie: Ústredné\nNOVINKA NA TRHU\nHľadáte priestranný byt v etablovanom centre Petržalky, ktorý si môžete prerobiť presne podľa vlastného vkusu – bez toho, aby ste platili za cudziu rekonštrukciu? Realitná kancelária EPIC HOME ponúka na predaj veľkometrážny 3-izbový byt s úžitkovou plochou 76 m², dvoma loggiami a pivničnou kobkou (1,5 m²) na prízemí. Byt sa nachádza na 2. poschodí v bytovom dome s výťahom vo vyhľadávanej lokalite, v samotnom srdci Petržalky na obľúbenom Námestí hraničiarov v Bratislave.\nIde o pekný pôvodný stav, ktorý však už má za sebou dôležitý krok – vymenené plastové okná a novšiu elektrickú poistkovú skriňu. Všetko ostatné je čisté plátno pripravené na modernú rekonštrukciu podľa vašich predstáv. Celý dom má vymenené stupačky.\nHLAVNÉ VÝHODY\nVeľkorysá výmera 76 m² + 2× loggia + 1,5 m² pivničná kobka na prízemí\nIdeálna orientácia na dve svetové strany (V/Z) – byt je krásne presvetlený a prirodzene vetrateľný\nVymenené plastové okná + elektrická poistková skriňa\nVariabilný pôvodný stav – možnosť dispozičných úprav a vytvorenia moderného otvoreného priestoru\nVýťah v bytovom dome priamo na poschodí\nVymenené stupačky\nTop adresa strednej Petržalky – školy, škôlky, gymnáziá, potraviny aj MHD doslova na pár krokov\nDISPOZÍCIA A VÝMERY\nByt má veľmi logické a vzdušné usporiadanie s veľkou vstupnou chodbou a mimoriadne priestrannou obývacou izbou, ktorá tvorí prirodzené srdce domova. Z obývačky sa dostanete priamo na zasklennú loggiu, ktorá je orientovaná na západ smerom do vnútrobloku. V byte nájdete ešte dve samostatné izby, zo spálne je tiež výstup na druhú loggiu, samostatnú kuchyňu, samostatnú kúpeľňu a WC.\nPozostáva z:\nVeľkorysá chodba / predsieň (cca 12,2 m² + druhá chodba cca 6,5 m²) – dostatok priestoru na vstavané skrine a úložné systémy\nObrovská obývacia izba (cca 21,8 m²) – s výstupom na 1. loggiu (cca 4,3 m²) a možnosťou dispozičného prepojenia či prerábky podľa vlastného konceptu\nSamostatná spálňa (cca 13,1 m²) – s výstupom na 2. loggiu (cca 4,3 m²)\nDruhá nepriechodná izba / detská izba alebo pracovňa (cca 12,4 m²)\nSamostatná kuchyňa (cca 6,8 m²)\nKúpeľňa (cca 2,6 m²) a samostatné WC (cca 0,9 m²)\nPivničná kobka (1,5 m²) – klasická latková, nachádza sa na prízemí\n(Poznámka: Výmery jednotlivých miestností sú orientačné podľa pôdorysu – celková plocha bytu je 76 m² + 2× loggia + 1,5 m² pivničná kobka.)\nTECHNICKÝ STAV A MOŽNOSŤ PRERÁBKY\nByt je v pôvodnom stave, určený na kompletnú rekonštrukciu (elektroinštalácia v byte, jadro, podlahy, kuchynská linka aj dvere sú pôvodné). Veľkou výhodou však je, že plastové okná sú už vymenené, rovnako aj elektrická poistková skriňa.\nPráve pôvodný stav v kombinácii s 76 m² plochy dáva budúcemu majiteľovi úplnú slobodu – môžete si navrhnúť moderný byt pre rodinu s troma plnohodnotnými izbami, alebo využiť potenciál obrovského obývacieho priestoru a vytvoriť si reprezentatívne mestské bývanie presne na mieru.\nBytový dom je zateplený, vstupná brána je na magneický čip, prízemie má dva vstupy, chránený kamerovým systémom, nové výťahy.\nODPORÚČANIE MAKLÉRA\nTento byt odporúčam predovšetkým rodinám s deťmi, ktoré ocenia nielen veľkorysé metre štvorcové a dve loggie, ale najmä pešiu dostupnosť základných škôl, gymnázií a škôlok bez ranného stresu v aute. Rovnako je to skvelá príležitosť pre páry alebo investorov, ktorí vedia oceniť hodnotu poctivej rekonštrukcie v lokalite, po ktorej bude v Bratislave vždy silný dopyt – či už na vlastné bývanie, alebo na dlhodobý prenájom.\nLOKALITA – STRED PETRŽALKY (NÁMESTIE HRANIČIAROV)\nNámestie hraničiarov patrí medzi najvyhľadávanejšie a najpraktickejšie časti Petržalky s kompletnou občianskou vybavenosťou priamo pod oknami:\nŠkoly a vzdelávanie: V pešom okolí sa nachádza hustá sieť materských, základných aj stredných škôl vrátane gymnázií a dobrá dostupnosť k vysokým školám.\nObchody a služby: Potraviny, menšie prevádzky, lekárne, pošta a služby pre každodenný život sú dostupné bez nutnosti cestovania.\nMHD a doprava: Priamo pri dome sa nachádzajú zastávky MHD s rýchlym a pohodlným napojením do centra mesta (Staré Mesto) aj do ostatných mestských častí.\nPetržalka pre voľný čas: V okolí nechýba zeleň, cyklotrasy, detské ihriská ani priestor na prechádzky či športovanie – všetko, čo robí z Petržalky funkčnú a plnohodnotnú mestskú časť pre život.\nCENA\n259.000 €\n(Cena je vrátane kompletného právneho servisu, vypracovania zmlúv a poplatkov spojených s prevodom vlastníckeho práva.)\nKONTAKT\nZaujala vás táto ponuka? Radi vám byt osobne predstavíme a ukážeme jeho potenciál priamo na mieste.\nVolajte, píšte – tešíme sa na vás na obhliadke!\nMgr. Michal Gró, RSc.\nTelefón:\n...\nE-mail:\n...",
+   "params": {
+    "Plocha bytu": "76 m²",
+    "Podlažie": "2/12 + výťah",
+    "Rok výstavby": "1976",
+    "Energetický certifikát": "nie je",
+    "Vybavenie": "Výťah",
+    "Umiestnenie": "Ďalšie nadzemné podlažie",
+    "Orientácia": "Západná, Východná",
+    "Vlastníctvo": "Osobné",
+    "Vykurovanie": "Ústredné"
+   },
+   "structured_condition": "Pôvodný stav",
+   "detail_price": 259000.0,
+   "is_agency": true,
+   "inactive": false,
+   "parser_version": 2,
+   "eval": {
+    "status": "excluded",
+    "district": "Petržalka",
+    "rooms": 3,
+    "area": 76.0,
+    "price": 259000.0,
+    "ppm2": 3408,
+    "floor": 0,
+    "floors_total": 11,
+    "balcony": true,
+    "cellar": true,
+    "condition": "original",
+    "excluded": [
+     "prízemie",
+     "original condition (pôvodný stav)"
+    ],
+    "unknown": [],
+    "flags": []
+   },
+   "fp": "b73768d1ad6ed2f2",
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     259000.0
+    ]
+   ],
+   "group": "nehnutelnosti:JuZquW893gG",
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
+  },
+  "nehnutelnosti:JuTJW_vjTAv": {
+   "id": "nehnutelnosti:JuTJW_vjTAv",
+   "source": "nehnutelnosti",
+   "url": "https://www.nehnutelnosti.sk/detail/JuTJW_vjTAv/rebsk-3-izbovy-byt-po-modernej-rekonstrukcii-ovsiste",
+   "title": "REB.sk 3 izbový byt po modernej rekonštrukcii Ovsište",
+   "location": "Mamateyova, Bratislava-Petržalka, okres Bratislava V",
+   "card_text": "REB.sk 3 izbový byt po modernej rekonštrukcii Ovsište\nMamateyova, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n74 m²\nREB.sk ponúka s poverením majiteľa na predaj krásny, moderne štýlovo zrekonštruovaný 3 izbový byt na Mamateyovej ulici v Petržalke.\nByt má rozlohu 74 m2 a nachádza sa na treťom poschodí 13 poschodového panelového domu (nie terasový dom). Byt je svetlý a slnečný a má veľmi dobrú klímu, keďže je otočený do dvora, kde sú stromy a zeleň.\nVšetky miestnosti sú priestranné a izby nepriechodné. Byt má výbornú dispozíciu s možnosťou množstva úložných priestorov na chodbe a aj v izbách. Obývacia miestnosť má takmer  20 m2, čo pri panelákových bytoch nie je úplne bežný rozmer.\nRekonštrukcia bola dokončená v decembri 2026 a bola vyhotovená profesionálnou stavebnou firmou s dôrazom na detail a kvalitu. Boli použité kvalitné materiály a precízna práca, ktorú vidieť na prvý pohľad.\n- kompletne menené rozvody,\n- nové kúrenie,\n- nová kuchynská linka na mieru so spotrebičmi,\n- kvalitné vinylové podlahy,\n- zrekonštruovaná kúpeľňa s veľkým sprchovým kútom a novou sanitou,\n- zrekonštruovaná toaleta s novou sanitou,\n- bezfalcové interiérové dvere,\n- protipožiarne vchodové dvere,\n- precízne vyhotovené rovné stierky,\n- namontované svietidlá dovezené z Talianska,\n- vypínače a zásuvky Legrand,\n- klimatizácia Samsung,...\nBytový dom je po staršej rekonštrukcii, je zateplený, má zrekonštruované výťahy, vchod na čip,...\nVýborná lokalita s kompletnou infraštruktúrou, v okolí sú všetky stupne vzdelávacích inštitúcií, od jasličiek po vysokú školu a univerzitu, kostoly, ihriská, športoviská. Rozmanité sú aj nákupné možnosti všetkých obchodných reťazcov.\nLen cez cestu sa nachádza hrádza, tenisové kurty, veľké fitnes centrum. V blízkosti je dostihová dráha, hokejový štadión, futbalové ihriská a futbalový klub.\nVýborné dopravné napojenie do celého mesta a aj na diaľnicu a obchvat. Zastávky autobusov hneď pred a za domom a električky neďaleko. Centrum Bratislavy v pešej dostupnosti.\nByt je vhodný ako bývanie pre rodiny, aj ako investičná príležitosť vzhľadom na blízkosť centra mesta a na to, že Ekonomická univerzita sa nachádza minútku do domu, len cez cestu.\n279 999 €\n3 783,77 €/m²\nREB - REAL PARTNERS, s. r. o.\n3 izbový byt Slovensko Predaj\n279 999 €\n3 783,77 €/m²",
+   "category": 3,
+   "price": 279999.0,
+   "area": 74.0,
+   "room_line": "3 izbový byt",
+   "price_on_request": false,
+   "detail_text": "Plocha bytu: 74 m²\nPodlažie: 3/13 + výťah\nRok výstavby: 1975\nEnergetický certifikát: nie je\nVybavenie: Výťah\nUmiestnenie: Ďalšie nadzemné podlažie\nOrientácia: Juhozápadná\nVlastníctvo: Osobné\nPlyn: Nedostupné\nVykurovanie: Ústredné\nREB.sk ponúka s poverením majiteľa na predaj krásny, moderne štýlovo zrekonštruovaný 3 izbový byt na Mamateyovej ulici v Petržalke.\nByt má rozlohu 74 m2 a nachádza sa na treťom poschodí 13 poschodového panelového domu (nie terasový dom). Byt je svetlý a slnečný a má veľmi dobrú klímu, keďže je otočený do dvora, kde sú stromy a zeleň.\nVšetky miestnosti sú priestranné a izby nepriechodné. Byt má výbornú dispozíciu s možnosťou množstva úložných priestorov na chodbe a aj v izbách. Obývacia miestnosť má takmer  20 m2, čo pri panelákových bytoch nie je úplne bežný rozmer.\nRekonštrukcia bola dokončená v decembri 2026 a bola vyhotovená profesionálnou stavebnou firmou s dôrazom na detail a kvalitu. Boli použité kvalitné materiály a precízna práca, ktorú vidieť na prvý pohľad.\n- kompletne menené rozvody,\n- nové kúrenie,\n- nová kuchynská linka na mieru so spotrebičmi,\n- kvalitné vinylové podlahy,\n- zrekonštruovaná kúpeľňa s veľkým sprchovým kútom a novou sanitou,\n- zrekonštruovaná toaleta s novou sanitou,\n- bezfalcové interiérové dvere,\n- protipožiarne vchodové dvere,\n- precízne vyhotovené rovné stierky,\n- namontované svietidlá dovezené z Talianska,\n- vypínače a zásuvky Legrand,\n- klimatizácia Samsung,...\nBytový dom je po staršej rekonštrukcii, je zateplený, má zrekonštruované výťahy, vchod na čip,...\nVýborná lokalita s kompletnou infraštruktúrou, v okolí sú všetky stupne vzdelávacích inštitúcií, od jasličiek po vysokú školu a univerzitu, kostoly, ihriská, športoviská. Rozmanité sú aj nákupné možnosti všetkých obchodných reťazcov.\nLen cez cestu sa nachádza hrádza, tenisové kurty, veľké fitnes centrum. V blízkosti je dostihová dráha, hokejový štadión, futbalové ihriská a futbalový klub.\nVýborné dopravné napojenie do celého mesta a aj na diaľnicu a obchvat. Zastávky autobusov hneď pred a za domom a električky neďaleko. Centrum Bratislavy v pešej dostupnosti.\nByt je vhodný ako bývanie pre rodiny, aj ako investičná príležitosť vzhľadom na blízkosť centra mesta a na to, že Ekonomická univerzita sa nachádza minútku do domu, len cez cestu.",
+   "params": {
+    "Plocha bytu": "74 m²",
+    "Podlažie": "3/13 + výťah",
+    "Rok výstavby": "1975",
+    "Energetický certifikát": "nie je",
+    "Vybavenie": "Výťah",
+    "Umiestnenie": "Ďalšie nadzemné podlažie",
+    "Orientácia": "Juhozápadná",
+    "Vlastníctvo": "Osobné",
+    "Plyn": "Nedostupné",
+    "Vykurovanie": "Ústredné"
+   },
+   "structured_condition": "Kompletná rekonštrukcia",
+   "detail_price": 279999.0,
+   "is_agency": true,
+   "inactive": false,
+   "parser_version": 2,
+   "eval": {
+    "status": "match",
+    "district": "Petržalka",
+    "rooms": 3,
+    "area": 74.0,
+    "price": 279999.0,
+    "ppm2": 3784,
+    "floor": 3,
+    "floors_total": 13,
+    "balcony": true,
+    "cellar": null,
+    "condition": "renovated",
+    "excluded": [],
+    "unknown": [],
+    "flags": []
+   },
+   "fp": "6f4ef0f8f36ecaab",
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     279999.0
+    ]
+   ],
+   "group": "nehnutelnosti:JuE95eBsoLR",
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
+  },
+  "nehnutelnosti:JuAYSH09evz": {
+   "id": "nehnutelnosti:JuAYSH09evz",
+   "source": "nehnutelnosti",
+   "url": "https://www.nehnutelnosti.sk/detail/JuAYSH09evz/priestranny-3-izbovy-byt-s-loggiou-v-povodnom-stave-salviova-ruzinov",
+   "title": "Priestranný 3-izbový byt s loggiou v pôvodnom stave | Šalviová, Ružinov",
+   "location": "Šalviová, Bratislava-Ružinov, okres Bratislava II",
+   "card_text": "Priestranný 3-izbový byt s loggiou v pôvodnom stave | Šalviová, Ružinov\nŠalviová, Bratislava-Ružinov, okres Bratislava II\n3 izbový byt\n72 m²\nREWIN reality Vám EXKLUZÍVNE ponúka 3-izbový byt s loggiou vo vyhľadávanej lokalite bratislavského Ružinova na Šalviovej ulici. Byt sa nachádza na ideálnom 3. poschodí a predstavuje výbornú príležitosť pre tých, ktorí si chcú vytvoriť bývanie presne podľa vlastných predstáv.\nChcete vidieť VIRTUÁLNU OBHLIADKU alebo viac fotografií? Pošlite nám mail na nehnutelnosti(zavinac)rewin(bodka)sk a obratom Vám zašleme všetky dodatočné informácie k bytu.\nZákladné informácie:\n- Celková výmera 66,90 m² byt + loggia + pivnica\n- 3 poschodie v bytovom dome s výťahom.\n- Vyhľadávaná lokalita Ružinov – Šalviová ulica.\n- Byt v pôvodnom stave s veľkým potenciálom na rekonštrukciu.\n- Praktická dispozícia s tromi nepriechodnými obytnými miestnosťami.\n- Samostatná kuchyňa.\n- Samostatná kúpeľňa a WC.\n- Priestranná loggia prístupná z obývacej izby.\n- K bytu prislúcha pivnica.\n- Pôvodné zariadenie.\nChcete vidieť pôdorys alebo presné mesačné náklady? Pošlite nám mail a radi Vám zašleme všetky podrobnosti.\nByt predstavuje ideálnu voľbu pre rodinu, mladý pár alebo investora, ktorý hľadá nehnuteľnosť vo výbornej lokalite s možnosťou rekonštrukcie podľa vlastných predstáv. Dispozícia ponúka dostatok priestoru, nepriechodné izby zabezpečujú súkromie a loggia vytvára príjemné miesto na oddych. Vďaka výbornej adrese ide o nehnuteľnosť s vysokým potenciálom do budúcnosti.\nBývanie na Šalviovej ulici:\nŠalviová ulica patrí medzi najobľúbenejšie adresy v Ružinove. Lokalita ponúka kompletnú občiansku vybavenosť vrátane škôl, škôlok, obchodov, reštaurácií, zdravotného strediska, lekární aj nákupného centra RETRO. V pešej dostupnosti sa nachádza viacero parkov, športovísk a detských ihrísk. Výborné spojenie MHD zabezpečuje rýchly prístup do centra mesta aj ostatných mestských častí. Ružinov je dlhodobo jednou z najvyhľadávanejších lokalít Bratislavy práve vďaka spojeniu kvalitného mestského života s množstvom zelene a oddychových zón.\nV prípade záujmu o viac informácií alebo obhliadku nás neváhajte kontaktovať aj počas víkendu na tel. č.: +421 2 3211 1770\nCena: 269.999€ vrátane provízie\nAj vďaka našej novej službe dokážete kúpiť novú nehnuteľnosť skôr, ako predáte tú svoju. Zistite viac informácií u makléra.\n269 999 €\n3 749,99 €/m²\nREWIN reality, s.r.o.\n3 izbový byt Bratislava-Ružinov Predaj\n269 999 €\n3 749,99 €/m²",
+   "category": 3,
+   "price": 269999.0,
+   "area": 72.0,
+   "room_line": "3 izbový byt",
+   "price_on_request": false,
+   "detail_text": "Plocha bytu: 72 m²\nPodlažie: 3/7\nRok výstavby: 1965\nEnergetický certifikát: B\nUmiestnenie: Ďalšie nadzemné podlažie\nVlastníctvo: Osobné\nPočet izieb / miestností: 3\nREWIN reality Vám EXKLUZÍVNE ponúka 3-izbový byt s loggiou vo vyhľadávanej lokalite bratislavského Ružinova na Šalviovej ulici. Byt sa nachádza na ideálnom 3. poschodí a predstavuje výbornú príležitosť pre tých, ktorí si chcú vytvoriť bývanie presne podľa vlastných predstáv.\nChcete vidieť VIRTUÁLNU OBHLIADKU alebo viac fotografií? Pošlite nám mail na\n...\na obratom Vám zašleme všetky dodatočné informácie k bytu.\nZákladné informácie:\n- Celková výmera 66,90 m² byt + loggia + pivnica\n- 3 poschodie v bytovom dome s výťahom.\n- Vyhľadávaná lokalita Ružinov – Šalviová ulica.\n- Byt v pôvodnom stave s veľkým potenciálom na rekonštrukciu.\n- Praktická dispozícia s tromi nepriechodnými obytnými miestnosťami.\n- Samostatná kuchyňa.\n- Samostatná kúpeľňa a WC.\n- Priestranná loggia prístupná z obývacej izby.\n- K bytu prislúcha pivnica.\n- Pôvodné zariadenie.\nChcete vidieť pôdorys alebo presné mesačné náklady? Pošlite nám mail a radi Vám zašleme všetky podrobnosti.\nByt predstavuje ideálnu voľbu pre rodinu, mladý pár alebo investora, ktorý hľadá nehnuteľnosť vo výbornej lokalite s možnosťou rekonštrukcie podľa vlastných predstáv. Dispozícia ponúka dostatok priestoru, nepriechodné izby zabezpečujú súkromie a loggia vytvára príjemné miesto na oddych. Vďaka výbornej adrese ide o nehnuteľnosť s vysokým potenciálom do budúcnosti.\nBývanie na Šalviovej ulici:\nŠalviová ulica patrí medzi najobľúbenejšie adresy v Ružinove. Lokalita ponúka kompletnú občiansku vybavenosť vrátane škôl, škôlok, obchodov, reštaurácií, zdravotného strediska, lekární aj nákupného centra RETRO. V pešej dostupnosti sa nachádza viacero parkov, športovísk a detských ihrísk. Výborné spojenie MHD zabezpečuje rýchly prístup do centra mesta aj ostatných mestských častí. Ružinov je dlhodobo jednou z najvyhľadávanejších lokalít Bratislavy práve vďaka spojeniu kvalitného mestského života s množstvom zelene a oddychových zón.\nV prípade záujmu o viac informácií alebo obhliadku nás neváhajte kontaktovať aj počas víkendu na tel. č.:\n...\nCena: 269.999€ vrátane provízie\nAj vďaka našej novej službe dokážete kúpiť novú nehnuteľnosť skôr, ako predáte tú svoju. Zistite viac informácií u makléra.",
+   "params": {
+    "Plocha bytu": "72 m²",
+    "Podlažie": "3/7",
+    "Rok výstavby": "1965",
+    "Energetický certifikát": "B",
+    "Umiestnenie": "Ďalšie nadzemné podlažie",
+    "Vlastníctvo": "Osobné",
+    "Počet izieb / miestností": "3"
+   },
+   "structured_condition": "Pôvodný stav",
+   "detail_price": 269999.0,
+   "is_agency": true,
+   "inactive": false,
+   "parser_version": 2,
+   "eval": {
+    "status": "excluded",
+    "district": "Ružinov",
+    "rooms": 3,
+    "area": 72.0,
+    "price": 269999.0,
+    "ppm2": 3750,
+    "floor": 3,
+    "floors_total": 7,
+    "balcony": true,
+    "cellar": true,
+    "condition": "original",
+    "excluded": [
+     "original condition (pôvodný stav)"
+    ],
+    "unknown": [],
+    "flags": []
+   },
+   "fp": "cdecd553fbda31e6",
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     269999.0
+    ]
+   ],
+   "group": "nehnutelnosti:JueTX9nLrub",
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
+  },
+  "nehnutelnosti:JuXZ5113AoP": {
+   "id": "nehnutelnosti:JuXZ5113AoP",
+   "source": "nehnutelnosti",
+   "url": "https://www.nehnutelnosti.sk/detail/JuXZ5113AoP/rewin-i-3-izbovy-byt-s-loggiou-a-vyhladom-bradacova-petrzalka",
+   "title": "REWIN I 3-IZBOVÝ BYT S LOGGIOU A VÝHĽADOM - BRADÁČOVA, PETRŽALKA",
+   "location": "Bradáčová 6, Bratislava-Petržalka, okres Bratislava V",
+   "card_text": "REWIN I 3-IZBOVÝ BYT S LOGGIOU A VÝHĽADOM - BRADÁČOVA, PETRŽALKA\nBradáčová 6, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n75.26 m²\nREWIN reality Vám ponúka na predaj priestranný 3-izbový byt na Bradáčovej ulici v Bratislave – Petržalke, ktorý zaujme predovšetkým veľkorysou výmerou, praktickou dispozíciou a umiestnením na 12. poschodí, vďaka čomu ponúka príjemný otvorený výhľad ponad okolitú zástavbu.\nCelková podlahová plocha bytu vrátane príslušenstva predstavuje 75,26 m². Dispozične pozostáva z troch obytných miestností, samostatnej kuchyne, haly, predsiene, kúpeľne a samostatného WC.\nSúčasťou bytu je taktiež loggia, pivničná kobka a spoločná komora na poschodí.\nByt pôsobí vzdušne a vďaka dobrej orientácii na základe vysokého podlažia má dostatok prirodzeného svetla. Veľkou výhodou je samostatná kuchyňa s jedálenskou časťou, priestranná obývacia izba a dve ďalšie samostatné izby, ktoré možno využiť ako spálňu, detskú izbu či pracovňu. Kúpeľňa je vybavená sprchovacím kútom a práčkou, WC je riešené samostatne.\nPríjemným bonusom je loggia, ktorá vytvára ďalší priestor na posedenie a oddych. Vďaka umiestneniu bytu na vyššom poschodí si nový majiteľ môže vychutnať aj pekný panoramatický výhľad na Petržalku a okolie.\nLOKALITA\nBradáčova ulica ponúka veľmi dobrú kombináciu pokojnejšieho rezidenčného bývania a kompletnej mestskej infraštruktúry. V pešej dostupnosti sa nachádzajú obchody, školy, materské školy, zdravotnícke zariadenia, služby, detské ihriská a možnosti športového vyžitia. Lokalita zároveň ponúka množstvo zelene.\nVýhodou Petržalky je aj dobré napojenie MHD a rýchla dostupnosť do ostatných častí Bratislavy. Samotná mestská časť medzi svoje silné stránky zaraďuje dobré pokrytie MHD, dopravné prepojenie so zvyškom Bratislavy a veľmi dobrú dostupnosť centra. Petržalka\nByt je tak vhodný nielen pre rodinu hľadajúcu komfortné bývanie s tromi izbami, ale vzhľadom na dispozíciu a lokalitu môže byť zaujímavý aj ako investičná nehnuteľnosť na dlhodobý prenájom.\nV prípade záujmu o viac informácií alebo obhliadku nás neváhajte kontaktovať aj počas víkendu na tel. č.: +421 2 3211 1773\nCena: 279900\nAj vďaka našej novej službe dokážete kúpiť novú nehnuteľnosť skôr, ako predáte tú svoju. Zistite viac informácií u makléra.\n279 900 €\n3 719,11 €/m²\nREWIN reality, s.r.o.\n3 izbový byt Bratislava-Petržalka Predaj\n279 900 €\n3 719,11 €/m²",
+   "category": 3,
+   "price": 279900.0,
+   "area": 75.26,
+   "room_line": "3 izbový byt",
+   "price_on_request": false,
+   "detail_text": "Plocha bytu: 75 m²\nPodlažie: 12/12\nRok výstavby: 1977\nEnergetický certifikát: nie je\nUmiestnenie: Posledné podlažie\nVlastníctvo: Osobné\nZariadenie: Čiastočne zariadené\nPočet izieb / miestností: 3\nREWIN reality Vám ponúka na predaj priestranný 3-izbový byt na Bradáčovej ulici v Bratislave – Petržalke, ktorý zaujme predovšetkým veľkorysou výmerou, praktickou dispozíciou a umiestnením na 12. poschodí, vďaka čomu ponúka príjemný otvorený výhľad ponad okolitú zástavbu.\nCelková podlahová plocha bytu vrátane príslušenstva predstavuje 75,26 m². Dispozične pozostáva z troch obytných miestností, samostatnej kuchyne, haly, predsiene, kúpeľne a samostatného WC.\nSúčasťou bytu je taktiež loggia, pivničná kobka a spoločná komora na poschodí.\nByt pôsobí vzdušne a vďaka dobrej orientácii na základe vysokého podlažia má dostatok prirodzeného svetla. Veľkou výhodou je samostatná kuchyňa s jedálenskou časťou, priestranná obývacia izba a dve ďalšie samostatné izby, ktoré možno využiť ako spálňu, detskú izbu či pracovňu. Kúpeľňa je vybavená sprchovacím kútom a práčkou, WC je riešené samostatne.\nPríjemným bonusom je loggia, ktorá vytvára ďalší priestor na posedenie a oddych. Vďaka umiestneniu bytu na vyššom poschodí si nový majiteľ môže vychutnať aj pekný panoramatický výhľad na Petržalku a okolie.\nLOKALITA\nBradáčova ulica ponúka veľmi dobrú kombináciu pokojnejšieho rezidenčného bývania a kompletnej mestskej infraštruktúry. V pešej dostupnosti sa nachádzajú obchody, školy, materské školy, zdravotnícke zariadenia, služby, detské ihriská a možnosti športového vyžitia. Lokalita zároveň ponúka množstvo zelene.\nVýhodou Petržalky je aj dobré napojenie MHD a rýchla dostupnosť do ostatných častí Bratislavy. Samotná mestská časť medzi svoje silné stránky zaraďuje dobré pokrytie MHD, dopravné prepojenie so zvyškom Bratislavy a veľmi dobrú dostupnosť centra. Petržalka\nByt je tak vhodný nielen pre rodinu hľadajúcu komfortné bývanie s tromi izbami, ale vzhľadom na dispozíciu a lokalitu môže byť zaujímavý aj ako investičná nehnuteľnosť na dlhodobý prenájom.\nV prípade záujmu o viac informácií alebo obhliadku nás neváhajte kontaktovať aj počas víkendu na tel. č.:\n...\nCena: 279900\nAj vďaka našej novej službe dokážete kúpiť novú nehnuteľnosť skôr, ako predáte tú svoju. Zistite viac informácií u makléra.",
+   "params": {
+    "Plocha bytu": "75 m²",
+    "Podlažie": "12/12",
+    "Rok výstavby": "1977",
+    "Energetický certifikát": "nie je",
+    "Umiestnenie": "Posledné podlažie",
+    "Vlastníctvo": "Osobné",
+    "Zariadenie": "Čiastočne zariadené",
+    "Počet izieb / miestností": "3"
+   },
+   "structured_condition": "Kompletná rekonštrukcia",
+   "detail_price": 279900.0,
+   "is_agency": true,
+   "inactive": false,
+   "parser_version": 2,
+   "eval": {
+    "status": "match",
+    "district": "Petržalka",
+    "rooms": 3,
+    "area": 75.26,
+    "price": 279900.0,
+    "ppm2": 3719,
+    "floor": 12,
+    "floors_total": 12,
+    "balcony": true,
+    "cellar": true,
+    "condition": "renovated",
+    "excluded": [],
+    "unknown": [],
+    "flags": []
+   },
+   "fp": "c11959430ea5fffa",
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     279900.0
+    ]
+   ],
+   "group": "nehnutelnosti:Ju_IZftPGpS",
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
+  },
+  "nehnutelnosti:Ju1eYpxUNzO": {
+   "id": "nehnutelnosti:Ju1eYpxUNzO",
+   "source": "nehnutelnosti",
+   "url": "https://www.nehnutelnosti.sk/detail/Ju1eYpxUNzO/velkorysa-vymera-3-izb-83-m2-s-loggiou-s-moznostou-prerobenia-na-4-izb-majernikova-ba",
+   "title": "VEĽKORYSÁ VÝMERA  - 3 izb. 83 m2 s LOGGIOU s možnosťou prerobenia na 4 izb. - Majerníkova, BA",
+   "location": "Majerníkova 20, Bratislava-Karlova Ves, okres Bratislava IV",
+   "card_text": "VEĽKORYSÁ VÝMERA  - 3 izb. 83 m2 s LOGGIOU s možnosťou prerobenia na 4 izb. - Majerníkova, BA\nMajerníkova 20, Bratislava-Karlova Ves, okres Bratislava IV\n3 izbový byt\n83 m²\nREWIN reality Vám VÝHRADNE ponúka na predaj priestranný 3-izbový byt na poslednom poschodí v lokalite Bratislava - Karlova Ves, s otvoreným západným výhľadom na Rakúsko.\n3-izbový byt o výmere 83 m²:\n• 78,92 m² interiérová plocha\n• 3,47 m² loggia\n• pôvodný zachovalý stav\n• 9. poschodie z 9 (posledné)\n• kompletne zariadený\n• pivnica 1,8 m²\nChcete vidieť VIAC FOTIEK alebo VIRTUÁLNU OBHLIADKU?\nPošlite mi mail na nehnutelnosti@rewin.sk a obratom Vám zašleme.\nByt ponúka veľkorysú výmeru a logické dispozičné riešenie. Orientácia aj na Západnú aj Východnú stranu, a z priestorov bytu sa otvára západný výhľad na Rakúsko, ktorý poteší najmä pri západe slnka. Poloha na poslednom poschodí prináša pokoj a súkromie. Dispozícia umožňuje prerobenie na 4-izbový byt, takže si ho môžete prispôsobiť vlastným predstavám. Pôvodný stav je vhodným základom pre moderné úpravy podľa Vášho vkusu.\nChcete vidieť pôdorys a poznať presné mesačné náklady?\nPošlite mi mail na nehnutelnosti@rewin.sk a obratom Vám zašlem kompletné podklady.\nBytový dom: Zateplený bytový dom s výťahom, príjmená poloha vo vnútrobloku - tichá lokalita.\nObčianska vybavenosť: Zastávka MHD ZŠ Majerníkova (100 m), Tománkova (500 m), Nad lúčkami (500 m). Obchody BILLA (300 m), Tesco Expres (400 m), Terno plus (450 m). Školy SZŠ a Gymnázium CENADA (100 m), ZŠ Majerníkova (150 m), ZŠ sv. Františka z Assisi (350 m). Škôlky MŠ Majerníkova (100 m), jasle Svetielko (350 m), HAPPY jasle a škôlka (400 m). Zdravotníctvo lekáreň BENU (350 m), lekáreň Libra (500 m), zubná ambulancia DENTARIUS (600 m). Šport školská plaváreň (150 m), SMART GYM Karlovka (600 m), Iron Gym (900 m). Detské ihrisko (200 m), park Kaskády (600 m), Park SNP (1 km), Kráľova hora (1,2 km).\nOdporúčanie maklera: Táto nehnuteľnosť je vhodná pre tých, ktorí si chcú vytvoriť bývanie podľa vlastných predstáv, s jedinečným výhľadom, pokojom posledného poschodia a kompletnou občianskou vybavenosťou v dosahu pár minút pešo.\nV prípade záujmu o viac informácií alebo obhliadku nás neváhajte kontaktovať aj počas víkendu na tel. č.: +421 2 3211 1771\nCena: 258 880 €\nAj vďaka našej novej službe dokážete kúpiť novú nehnuteľnosť skôr, ako predáte tú svoju. Zistite viac informácií u makléra.\n258 880 €\n3 119,04 €/m²\nREWIN reality, s.r.o.\n3 izbový byt Bratislava-Karlova Ves Predaj\n258 880 €\n3 119,04 €/m²",
+   "category": 3,
+   "price": 258880.0,
+   "area": 83.0,
+   "room_line": "3 izbový byt",
+   "price_on_request": false,
+   "detail_text": "Plocha bytu: 83 m²\nPodlažie: 9/9\nRok výstavby: 1974\nEnergetický certifikát: nie je\nUmiestnenie: Posledné podlažie\nVlastníctvo: Osobné\nZariadenie: Zariadené kompletne\nPočet izieb / miestností: 3\nREWIN reality Vám VÝHRADNE ponúka na predaj priestranný 3-izbový byt na poslednom poschodí v lokalite Bratislava - Karlova Ves, s otvoreným západným výhľadom na Rakúsko.\n3-izbový byt o výmere 83 m²:\n• 78,92 m² interiérová plocha\n• 3,47 m² loggia\n• pôvodný zachovalý stav\n• 9. poschodie z 9 (posledné)\n• kompletne zariadený\n• pivnica 1,8 m²\nChcete vidieť VIAC FOTIEK alebo VIRTUÁLNU OBHLIADKU?\nPošlite mi mail na\n...\na obratom Vám zašleme.\nByt ponúka veľkorysú výmeru a logické dispozičné riešenie. Orientácia aj na Západnú aj Východnú stranu, a z priestorov bytu sa otvára západný výhľad na Rakúsko, ktorý poteší najmä pri západe slnka. Poloha na poslednom poschodí prináša pokoj a súkromie. Dispozícia umožňuje prerobenie na 4-izbový byt, takže si ho môžete prispôsobiť vlastným predstavám. Pôvodný stav je vhodným základom pre moderné úpravy podľa Vášho vkusu.\nChcete vidieť pôdorys a poznať presné mesačné náklady?\nPošlite mi mail na\n...\na obratom Vám zašlem kompletné podklady.\nBytový dom: Zateplený bytový dom s výťahom, príjmená poloha vo vnútrobloku - tichá lokalita.\nObčianska vybavenosť: Zastávka MHD ZŠ Majerníkova (100 m), Tománkova (500 m), Nad lúčkami (500 m). Obchody BILLA (300 m), Tesco Expres (400 m), Terno plus (450 m). Školy SZŠ a Gymnázium CENADA (100 m), ZŠ Majerníkova (150 m), ZŠ sv. Františka z Assisi (350 m). Škôlky MŠ Majerníkova (100 m), jasle Svetielko (350 m), HAPPY jasle a škôlka (400 m). Zdravotníctvo lekáreň BENU (350 m), lekáreň Libra (500 m), zubná ambulancia DENTARIUS (600 m). Šport školská plaváreň (150 m), SMART GYM Karlovka (600 m), Iron Gym (900 m). Detské ihrisko (200 m), park Kaskády (600 m), Park SNP (1 km), Kráľova hora (1,2 km).\nOdporúčanie maklera: Táto nehnuteľnosť je vhodná pre tých, ktorí si chcú vytvoriť bývanie podľa vlastných predstáv, s jedinečným výhľadom, pokojom posledného poschodia a kompletnou občianskou vybavenosťou v dosahu pár minút pešo.\nV prípade záujmu o viac informácií alebo obhliadku nás neváhajte kontaktovať aj počas víkendu na tel. č.:\n...\nCena: 258 880 €\nAj vďaka našej novej službe dokážete kúpiť novú nehnuteľnosť skôr, ako predáte tú svoju. Zistite viac informácií u makléra.",
+   "params": {
+    "Plocha bytu": "83 m²",
+    "Podlažie": "9/9",
+    "Rok výstavby": "1974",
+    "Energetický certifikát": "nie je",
+    "Umiestnenie": "Posledné podlažie",
+    "Vlastníctvo": "Osobné",
+    "Zariadenie": "Zariadené kompletne",
+    "Počet izieb / miestností": "3"
+   },
+   "structured_condition": "Pôvodný stav",
+   "detail_price": 258880.0,
+   "is_agency": true,
+   "inactive": false,
+   "parser_version": 2,
+   "eval": {
+    "status": "excluded",
+    "district": "Karlova Ves",
+    "rooms": 3,
+    "area": 83.0,
+    "price": 258880.0,
+    "ppm2": 3119,
+    "floor": 9,
+    "floors_total": 9,
+    "balcony": true,
+    "cellar": true,
+    "condition": "original",
+    "excluded": [
+     "original condition (pôvodný stav)"
+    ],
+    "unknown": [],
+    "flags": []
+   },
+   "fp": "9820988fff6c52e2",
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     258880.0
+    ]
+   ],
+   "group": "nehnutelnosti:JuyHXPbTd4n",
+   "last_seen": "2026-12-27",
+   "missed_runs": 0,
+   "active": true,
+   "removed_on": null
+  },
+  "nehnutelnosti:Juc7RM4ws8z": {
+   "id": "nehnutelnosti:Juc7RM4ws8z",
+   "source": "nehnutelnosti",
+   "url": "https://www.nehnutelnosti.sk/detail/Juc7RM4ws8z/3-izbovy-byt-s-loggiou-vo-vybornej-casti-petrzalky-osuskeho-ulica",
+   "title": "3-izbový byt s loggiou vo výbornej časti Petržalky | Osuského ulica",
+   "location": "Osuského 46, Bratislava-Petržalka, okres Bratislava V",
+   "card_text": "3-izbový byt s loggiou vo výbornej časti Petržalky | Osuského ulica\nOsuského 46, Bratislava-Petržalka, okres Bratislava V\n3 izbový byt\n74.97 m²\nREWIN reality Vám exkluzívne ponúka na predaj priestranný 3-izbový byt na Osuského ulici v Bratislave – Petržalke, situovaný vo vyhľadávanej lokalite v bezprostrednej blízkosti Zrkadlového hája.\nByt sa nachádza na 5. podlaží bytového domu, je po rekonštrukcii a vďaka praktickej dispozícii ponúka dostatok priestoru pre rodinu, pár, ale aj ako investičná nehnuteľnosť.\nSamotný byt má podlahovú plochu 71,29 m², pričom k nemu patrí aj loggia s výmerou 2,43 m² a pivničná kobka o veľkosti 1,25 m². Dispozične pozostáva z troch obytných - nepriechodných miestností, kuchyne, predsiene, haly, kúpeľne a samostatného WC.\nByt prešiel rekonštrukciou – má plastové okná s izolačným dvojsklom, plávajúce podlahy, keramickú dlažbu v hygienických priestoroch a predsieni, murované bytové jadro, bezpečnostné vstupné dvere a vstavané skrine. Kuchyňa je vybavená kuchynskou linkou, sporákom, digestorom a nerezovým drezom.\nLokalita, ktorú si v Petržalke rýchlo obľúbite -\nVeľkou výhodou tejto nehnuteľnosti je práve Osuského ulica a okolie Zrkadlového hája. Ide o etablovanú časť Petržalky s kompletnou občianskou vybavenosťou a veľmi dobrou dostupnosťou do ostatných častí Bratislavy.\nV pešej dostupnosti nájdete školy, nákupné možnosti, športoviská, MHD aj Chorvátske rameno. Samozejmosťou je kompletná občianska vybavenosť lokality a dostupnosť do centra Bratislavy je približne 10 minút autom alebo MHD.\nBytový dom je zateplený, má opravenú strechu, upravené spoločné priestory a je vybavený dvomi výťahmi. Vstup do domu je zabezpečený elektrickým systémom.\nCena nehnuteľnosti: 254 900 €\nAk hľadáte priestranný 3-izbový byt v zabehnutej časti Petržalky, kde máte školy, služby, dopravu aj možnosti na voľný čas na dosah, Osuského ulica je výbornou voľbou.\nPre viac informácií alebo dohodnutie obhliadky ma neváhajte kontaktovať.\nV prípade záujmu o viac informácií alebo obhliadku nás neváhajte kontaktovať aj počas víkendu na tel. č.: +421 2 3211 1773\nCena: 254.900\nAj vďaka našej novej službe dokážete kúpiť novú nehnuteľnosť skôr, ako predáte tú svoju. Zistite viac informácií u makléra.\n254 900 €\n3 400,03 €/m²\nREWIN reality, s.r.o.\n3 izbový byt Slovensko Predaj\n254 900 €\n3 400,03 €/m²",
+   "category": 3,
+   "price": 254900.0,
+   "area": 74.97,
+   "room_line": "3 izbový byt",
+   "price_on_request": false,
+   "detail_text": "Plocha bytu: 75 m²\nPodlažie: 5/12\nRok výstavby: 1978\nEnergetický certifikát: nie je\nUmiestnenie: Ďalšie nadzemné podlažie\nVlastníctvo: Osobné\nPočet izieb / miestností: 3\nREWIN reality Vám exkluzívne ponúka na predaj priestranný 3-izbový byt na Osuského ulici v Bratislave – Petržalke, situovaný vo vyhľadávanej lokalite v bezprostrednej blízkosti Zrkadlového hája.\nByt sa nachádza na 5. podlaží bytového domu, je po rekonštrukcii a vďaka praktickej dispozícii ponúka dostatok priestoru pre rodinu, pár, ale aj ako investičná nehnuteľnosť.\nSamotný byt má podlahovú plochu 71,29 m², pričom k nemu patrí aj loggia s výmerou 2,43 m² a pivničná kobka o veľkosti 1,25 m². Dispozične pozostáva z troch obytných - nepriechodných miestností, kuchyne, predsiene, haly, kúpeľne a samostatného WC.\nByt prešiel rekonštrukciou – má plastové okná s izolačným dvojsklom, plávajúce podlahy, keramickú dlažbu v hygienických priestoroch a predsieni, murované bytové jadro, bezpečnostné vstupné dvere a vstavané skrine. Kuchyňa je vybavená kuchynskou linkou, sporákom, digestorom a nerezovým drezom.\nLokalita, ktorú si v Petržalke rýchlo obľúbite -\nVeľkou výhodou tejto nehnuteľnosti je práve Osuského ulica a okolie Zrkadlového hája. Ide o etablovanú časť Petržalky s kompletnou občianskou vybavenosťou a veľmi dobrou dostupnosťou do ostatných častí Bratislavy.\nV pešej dostupnosti nájdete školy, nákupné možnosti, športoviská, MHD aj Chorvátske rameno. Samozejmosťou je kompletná občianska vybavenosť lokality a dostupnosť do centra Bratislavy je približne 10 minút autom alebo MHD.\nBytový dom je zateplený, má opravenú strechu, upravené spoločné priestory a je vybavený dvomi výťahmi. Vstup do domu je zabezpečený elektrickým systémom.\nCena nehnuteľnosti: 254 900 €\nAk hľadáte priestranný 3-izbový byt v zabehnutej časti Petržalky, kde máte školy, služby, dopravu aj možnosti na voľný čas na dosah, Osuského ulica je výbornou voľbou.\nPre viac informácií alebo dohodnutie obhliadky ma neváhajte kontaktovať.\nV prípade záujmu o viac informácií alebo obhliadku nás neváhajte kontaktovať aj počas víkendu na tel. č.:\n...\nCena: 254.900\nAj vďaka našej novej službe dokážete kúpiť novú nehnuteľnosť skôr, ako predáte tú svoju. Zistite viac informácií u makléra.",
+   "params": {
+    "Plocha bytu": "75 m²",
+    "Podlažie": "5/12",
+    "Rok výstavby": "1978",
+    "Energetický certifikát": "nie je",
+    "Umiestnenie": "Ďalšie nadzemné podlažie",
+    "Vlastníctvo": "Osobné",
+    "Počet izieb / miestností": "3"
+   },
+   "structured_condition": "Čiastočná rekonštrukcia",
+   "detail_price": 254900.0,
+   "is_agency": true,
+   "inactive": false,
+   "parser_version": 2,
+   "eval": {
+    "status": "match",
+    "district": "Petržalka",
+    "rooms": 3,
+    "area": 74.97,
+    "price": 254900.0,
+    "ppm2": 3400,
+    "floor": 4,
+    "floors_total": 11,
+    "balcony": true,
+    "cellar": true,
+    "condition": "partial",
+    "excluded": [],
+    "unknown": [],
+    "flags": []
+   },
+   "fp": "a93d28adf2247066",
+   "first_seen": "2026-12-27",
+   "price_history": [
+    [
+     "2026-12-27",
+     254900.0
+    ]
+   ],
+   "group": "nehnutelnosti:JuSGDsdrs2X",
+   "last_seen": "2026-12-27",
    "missed_runs": 0,
    "active": true,
    "removed_on": null
@@ -40996,6 +41479,12 @@
    "cards": 1623,
    "complete": true,
    "details": 20
+  },
+  {
+   "date": "2026-12-27",
+   "cards": 1613,
+   "complete": true,
+   "details": 10
   }
  ],
  "notified": [
@@ -41190,6 +41679,7 @@
   "nehnutelnosti:JuXFXgOZ3DV",
   "nehnutelnosti:JuXJcv3Bh8p",
   "nehnutelnosti:JuXcI6iGyuu:check",
+  "nehnutelnosti:JuXdG6Rr0le",
   "nehnutelnosti:JuXmHpfzUUk:check",
   "nehnutelnosti:JuXs9XE0acl",
   "nehnutelnosti:JuY7Jane-He",
