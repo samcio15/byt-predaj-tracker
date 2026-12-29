@@ -13,8 +13,8 @@ MIN_FLOOR = 2                # 2. poschodie and higher (prízemie / zvýšené p
 STALE_DAYS = 45             # listed this long -> marked "negotiable" on the page
 
 # ---- Schedule (checked by tracker.gate, see .github/workflows/track.yml) ----
-RUN_EVERY_DAYS = 3
-RUN_AT_HOUR = 17             # local time, Europe/Bratislava
+RUN_EVERY_DAYS = 2
+RUN_AT_HOUR = 12             # local time, Europe/Bratislava
 
 # ---- Districts --------------------------------------------------------------
 # Regexes run on lowercase text with diacritics removed.
