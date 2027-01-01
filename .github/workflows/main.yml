@@ -2,11 +2,10 @@ name: Track flats
 
 on:
   schedule:
-    # GitHub only knows UTC. These two daily firings cover 17:00 Bratislava time
-    # in both summer (15:00 UTC) and winter (16:00 UTC). The "gate" step lets
-    # through only the first one at or after 17:00, every 3 days.
-    - cron: "0 15 * * *"
-    - cron: "0 16 * * *"
+    # Fires every hour; the "gate" step lets through only the first firing at or
+    # after RUN_AT_HOUR (Bratislava time) once RUN_EVERY_DAYS have passed.
+    # Both are set in tracker/config.py. Skipped firings take a few seconds.
+    - cron: "0 * * * *"
   workflow_dispatch:       # "Run workflow" button: always runs
 
 permissions:
