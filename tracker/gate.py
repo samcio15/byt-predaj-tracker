@@ -1,9 +1,9 @@
 """Decide whether this scheduled run should do the work.
 
 GitHub's scheduler only knows UTC and can't express "every 3 days" across
-month ends, so the workflow fires at 15:00 and 16:00 UTC every day and this
-gate lets through only the first firing at or after 17:00 Bratislava time,
-once at least RUN_EVERY_DAYS have passed since the last run.
+month ends, so the workflow fires every hour and this gate lets through only
+the first firing at or after RUN_AT_HOUR Bratislava time, once at least
+RUN_EVERY_DAYS have passed since the last run (both in config.py).
 Manual runs (the "Run workflow" button) always go through.
 
 Writes run=true|false to $GITHUB_OUTPUT.
